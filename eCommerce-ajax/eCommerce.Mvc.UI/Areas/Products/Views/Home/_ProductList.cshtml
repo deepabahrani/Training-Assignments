@@ -1,0 +1,91 @@
+@using eCommerce.Application.Models
+@model ProductListViewModel
+@{
+    var searching = !string.IsNullOrWhiteSpace(Model.Search);
+    var count = Model.TotalCount;
+    var summary = $"{count} {(count == 1 ? "product" : "products")}" + (searching ? $" for “{Model.Search}”" : "");
+
+    // Same filters, different page. Null values are left out of the URL, so links stay short.
+    string PageUrl(int page) => Url.Action("Index", "Home", new
+    {
+        area = "Products",
+        q = searching ? Model.Search : null,
+        categoryId = Model.CategoryId,
+        gender = string.IsNullOrWhiteSpace(Model.Gender) ? null : Model.Gender,
+        sort = Model.Sort == ProductSort.Featured ? (ProductSort?)null : Model.Sort,
+        page = page == 1 ? (int?)null : page
+    })!;
+
+    // 1 ... 4 5 6 ... 12  (0 means "gap")
+    var wanted = new SortedSet<int>(new[] { 1, Model.TotalPages, Model.Page - 1, Model.Page, Model.Page + 1 }
+        .Where(p => p >= 1 && p <= Model.TotalPages));
+    var pageItems = new List<int>();
+    foreach (var p in wanted)
+    {
+        if (pageItems.Count > 0 && p - pageItems.Last(x => x != 0) > 1) pageItems.Add(0);
+        pageItems.Add(p);
+    }
+}
+
+@* Read by shop-list.js after every AJAX swap (heading, summary for screen readers, real page number). *@
+<div hidden id="results-meta"
+     data-heading="@Model.Heading" data-lead="@Model.Lead"
+     data-summary="@summary" data-page="@Model.Page"></div>
+
+<p class="result-line">
+    <span>@summary</span>
+    @if (Model.HasFilters)
+    {
+        <a class="text-link" data-clear-filters asp-area="Products" asp-controller="Home" asp-action="Index">Clear filters</a>
+    }
+</p>
+
+@if (Model.Products.Any())
+{
+    <div class="product-grid" id="product-grid">
+        @foreach (var product in Model.Products)
+        {
+            <partial name="_ProductCard" model="product" />
+        }
+    </div>
+
+    @if (Model.TotalPages > 1)
+    {
+        <nav class="pagination" id="pagination" aria-label="Pagination">
+            <ul class="page-list">
+                <li>
+                    @if (Model.Page > 1) { <a class="page-link" href="@PageUrl(Model.Page - 1)" data-page="@(Model.Page - 1)">Previous</a> }
+                    else { <span class="page-link" aria-disabled="true">Previous</span> }
+                </li>
+                @foreach (var item in pageItems)
+                {
+                    <li>
+                        @if (item == 0) { <span class="page-gap">…</span> }
+                        else if (item == Model.Page) { <a class="page-link" href="@PageUrl(item)" data-page="@item" aria-current="page" aria-label="Page @item">@item</a> }
+                        else { <a class="page-link" href="@PageUrl(item)" data-page="@item" aria-label="Page @item">@item</a> }
+                    </li>
+                }
+                <li>
+                    @if (Model.Page < Model.TotalPages) { <a class="page-link" href="@PageUrl(Model.Page + 1)" data-page="@(Model.Page + 1)">Next</a> }
+                    else { <span class="page-link" aria-disabled="true">Next</span> }
+                </li>
+            </ul>
+            <p class="pagination-info">Showing @Model.FirstItem–@Model.LastItem of @Model.TotalCount</p>
+        </nav>
+    }
+}
+else if (Model.HasFilters)
+{
+    <div class="empty">
+        <p><strong>Nothing matches those filters.</strong></p>
+        <p class="muted">Try a shorter search, or clear the filters to see everything.</p>
+        <a class="btn btn-primary" data-clear-filters asp-area="Products" asp-controller="Home" asp-action="Index">Clear filters</a>
+    </div>
+}
+else
+{
+    <div class="empty">
+        <p><strong>No products yet.</strong></p>
+        <p class="muted">Add products to the database, or turn on <code>Seed:Enabled</code> in appsettings.Development.json for a starter catalogue.</p>
+    </div>
+}

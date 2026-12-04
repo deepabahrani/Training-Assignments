@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\PolymorphismExamples\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{92FB6EDF-A485-4EE2-952D-D415F9A9068B}|ShadowingExample\\ShadowingExample.csproj|c:\\users\\hp\\desktop\\.net\\c#\\oop example\\polymorphismexamples\\shadowingexample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92FB6EDF-A485-4EE2-952D-D415F9A9068B}|ShadowingExample\\ShadowingExample.csproj|solutionrelative:shadowingexample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92FB6EDF-A485-4EE2-952D-D415F9A9068B}|ShadowingExample\\ShadowingExample.csproj|c:\\users\\hp\\desktop\\.net\\c#\\oop example\\polymorphismexamples\\shadowingexample\\parent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92FB6EDF-A485-4EE2-952D-D415F9A9068B}|ShadowingExample\\ShadowingExample.csproj|solutionrelative:shadowingexample\\parent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA01722A-2C0D-42A1-BA44-C4A158EEF8E0}|PolymorphismExamples\\PolymorphismExamples.csproj|c:\\users\\hp\\desktop\\.net\\c#\\oop example\\polymorphismexamples\\polymorphismexamples\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA01722A-2C0D-42A1-BA44-C4A158EEF8E0}|PolymorphismExamples\\PolymorphismExamples.csproj|solutionrelative:polymorphismexamples\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA01722A-2C0D-42A1-BA44-C4A158EEF8E0}|PolymorphismExamples\\PolymorphismExamples.csproj|c:\\users\\hp\\desktop\\.net\\c#\\oop example\\polymorphismexamples\\polymorphismexamples\\bajajindiasales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA01722A-2C0D-42A1-BA44-C4A158EEF8E0}|PolymorphismExamples\\PolymorphismExamples.csproj|solutionrelative:polymorphismexamples\\bajajindiasales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Parent.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\PolymorphismExamples\\ShadowingExample\\Parent.cs",
+              "RelativeDocumentMoniker": "ShadowingExample\\Parent.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\PolymorphismExamples\\ShadowingExample\\Parent.cs",
+              "RelativeToolTip": "ShadowingExample\\Parent.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-13T05:39:01.092Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\PolymorphismExamples\\ShadowingExample\\Program.cs",
+              "RelativeDocumentMoniker": "ShadowingExample\\Program.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\PolymorphismExamples\\ShadowingExample\\Program.cs",
+              "RelativeToolTip": "ShadowingExample\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-13T05:36:04.28Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BajajIndiaSales.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\PolymorphismExamples\\PolymorphismExamples\\BajajIndiaSales.cs",
+              "RelativeDocumentMoniker": "PolymorphismExamples\\BajajIndiaSales.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\PolymorphismExamples\\PolymorphismExamples\\BajajIndiaSales.cs",
+              "RelativeToolTip": "PolymorphismExamples\\BajajIndiaSales.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAqwCkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-13T04:25:10.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\PolymorphismExamples\\PolymorphismExamples\\Program.cs",
+              "RelativeDocumentMoniker": "PolymorphismExamples\\Program.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\PolymorphismExamples\\PolymorphismExamples\\Program.cs",
+              "RelativeToolTip": "PolymorphismExamples\\Program.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAjwAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-13T04:23:07.726Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

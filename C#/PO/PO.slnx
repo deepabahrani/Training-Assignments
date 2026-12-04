@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Src/">
+    <Project Path="PO.Application/PO.Application.csproj" Id="fd093350-0871-4852-9b64-8828d31bd3c2" />
+    <Project Path="PO.Dal/PO.Dal.csproj" />
+    <Project Path="PO.Entites/PO.Entites.csproj" />
+  </Folder>
+  <Folder Name="/Src/Tests/" />
+</Solution>

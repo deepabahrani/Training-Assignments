@@ -1,0 +1,81 @@
+@model PayViewModel
+@{
+    ViewData["Title"] = "Payment";
+    var order = Model.Order;
+    var payError = TempData["PayError"] as string;
+}
+<section class="listing-hero compact">
+    <div class="container">
+        <span class="eyebrow">PAYMENT</span>
+        <h1>Complete your payment</h1>
+    </div>
+</section>
+<section class="container section-wrap">
+    <div class="cart-layout">
+        <div class="form-card">
+            @if (!string.IsNullOrEmpty(payError)) { <div class="alert-box">@payError</div> }
+
+            <h2 class="card-heading">Order #@order.OrderId</h2>
+            @foreach (var item in order.Items)
+            {
+                <div class="summary-row"><span>@item.ProductName × @item.Quantity</span><span>@StoreFormat.Price(item.LineTotal)</span></div>
+            }
+            <div class="summary-row total"><span>Amount to pay</span><span>@StoreFormat.PriceExact(order.Total)</span></div>
+
+            <div class="ship-to">
+                <strong>Delivering to</strong><br />
+                @order.FullName<br />@order.Address<br />@order.City - @order.PostalCode<br />Phone: @order.Phone
+            </div>
+
+            @if (Model.Unavailable)
+            {
+                <div class="alert-box">Online payments are not available right now. Please try again later.</div>
+            }
+            else if (Model.IsDemoMode)
+            {
+                <div class="demo-note">
+                    <strong>Demo mode.</strong> No Razorpay keys are set, so this button simulates a successful payment
+                    (Development only). Add your test keys in <code>appsettings.Development.json</code> to use real Razorpay.
+                </div>
+                <form method="post" asp-controller="Checkout" asp-action="SimulatePay">
+                    <input type="hidden" name="id" value="@order.OrderId" />
+                    <button class="btn-ink" type="submit">Simulate payment of @StoreFormat.PriceExact(order.Total)</button>
+                </form>
+            }
+            else
+            {
+                <button id="rzp-pay" class="btn-ink" type="button"
+                        data-key="@Model.KeyId"
+                        data-amount="@Model.AmountInPaise"
+                        data-order-id="@order.RazorpayOrderId"
+                        data-receipt="#@order.OrderId"
+                        data-name="@order.FullName"
+                        data-email="@order.Email"
+                        data-contact="@order.Phone">
+                    Pay @StoreFormat.PriceExact(order.Total) with Razorpay
+                </button>
+                <p id="pay-message" class="field-error" role="alert"></p>
+
+                <form id="verify-form" method="post" asp-controller="Checkout" asp-action="Verify">
+                    <input type="hidden" name="razorpay_order_id" />
+                    <input type="hidden" name="razorpay_payment_id" />
+                    <input type="hidden" name="razorpay_signature" />
+                </form>
+            }
+        </div>
+
+        <aside class="cart-summary">
+            <h2>Secure payment</h2>
+            <p class="muted">Payments are processed by Razorpay (UPI, cards, net banking, wallets). Your card details never touch our server.</p>
+            <a class="text-link d-block mt-3" asp-controller="Orders" asp-action="Index">My orders →</a>
+        </aside>
+    </div>
+</section>
+
+@section Scripts {
+    @if (!Model.Unavailable && !Model.IsDemoMode)
+    {
+        <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+        <script src="~/js/pay.js" asp-append-version="true"></script>
+    }
+}

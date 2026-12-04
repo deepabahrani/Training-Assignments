@@ -1,0 +1,79 @@
+@model Order
+@{
+    ViewData["Title"] = "Invoice " + Model.InvoiceNumber;
+    var success = ViewData["Success"] is true;
+}
+<section class="container section-wrap narrow-invoice">
+    @if (success)
+    {
+        <div class="success-box no-print">
+            <strong>Payment successful 🎉</strong><br />
+            Thank you, @Model.FullName. Your order #@Model.OrderId is confirmed.
+        </div>
+    }
+
+    <div class="invoice-actions no-print">
+        <a class="btn-ink" asp-controller="Orders" asp-action="DownloadInvoice" asp-route-id="@Model.OrderId">Download PDF</a>
+        <button class="btn-outline" type="button" onclick="window.print()">Print</button>
+        <a class="text-link" asp-area="Products" asp-controller="Home" asp-action="Index">Continue shopping →</a>
+    </div>
+
+    <article class="invoice-sheet">
+        <header class="invoice-head">
+            <div>
+                <div class="brand-mark">serein<span>.</span></div>
+                <div class="muted">Comfortable, considered footwear</div>
+            </div>
+            <div class="text-end">
+                <h1>INVOICE</h1>
+                <strong>@Model.InvoiceNumber</strong>
+            </div>
+        </header>
+
+        <div class="invoice-meta">
+            <div>
+                <h3>Billed to</h3>
+                <div>@Model.FullName</div>
+                <div>@Model.Address</div>
+                <div>@Model.City - @Model.PostalCode</div>
+                <div>Phone: @Model.Phone</div>
+                <div>@Model.Email</div>
+            </div>
+            <div class="text-end">
+                <div>Invoice date: <strong>@Model.OrderDate.ToString("dd MMM yyyy")</strong></div>
+                <div>Order no: <strong>#@Model.OrderId</strong></div>
+                <div>Status: <span class="status status-paid">Paid</span></div>
+                @if (Model.PaidOn.HasValue) { <div>Paid on: @Model.PaidOn.Value.ToString("dd MMM yyyy, hh:mm tt")</div> }
+                @if (!string.IsNullOrEmpty(Model.RazorpayPaymentId)) { <div class="muted">Payment id: @Model.RazorpayPaymentId</div> }
+            </div>
+        </div>
+
+        <div class="table-scroll">
+            <table class="invoice-table">
+                <thead><tr><th>Item</th><th class="text-end">Qty</th><th class="text-end">Price</th><th class="text-end">Amount</th></tr></thead>
+                <tbody>
+                @foreach (var item in Model.Items)
+                {
+                    <tr>
+                        <td>@item.ProductName
+                            @if (item.DiscountPercent > 0) { <small class="muted"> (@item.DiscountPercent% off)</small> }
+                        </td>
+                        <td class="text-end">@item.Quantity</td>
+                        <td class="text-end">@StoreFormat.PriceExact(item.Price)</td>
+                        <td class="text-end">@StoreFormat.PriceExact(item.LineTotal)</td>
+                    </tr>
+                }
+                </tbody>
+            </table>
+        </div>
+
+        <div class="invoice-totals">
+            <div><span>Subtotal (MRP)</span><span>@StoreFormat.PriceExact(Model.Subtotal)</span></div>
+            <div><span>Discount</span><span>− @StoreFormat.PriceExact(Model.Discount)</span></div>
+            <div><span>Delivery</span><span>Free</span></div>
+            <div class="grand"><span>Total paid</span><span>@StoreFormat.PriceExact(Model.Total)</span></div>
+        </div>
+
+        <footer class="invoice-foot muted">Thank you for shopping with Serein. This is a computer-generated invoice.</footer>
+    </article>
+</section>

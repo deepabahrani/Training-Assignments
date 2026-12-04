@@ -1,0 +1,14 @@
+@{
+    ViewData["Title"] = "Your bag";
+}
+<section class="container section">
+    <h1 class="page-title">Your bag</h1>
+    <div id="bag-root" data-items-url="@Url.Action("Items", "Bag", new { area = "" })" data-shop-url="@Url.Action("Index", "Home", new { area = "Products" })">
+        <p class="muted">Loading your bag…</p>
+    </div>
+    <noscript><p>Your bag needs JavaScript, because it is stored in your browser.</p></noscript>
+</section>
+
+@section Scripts {
+    <script src="~/js/bag.js" asp-append-version="true"></script>
+}

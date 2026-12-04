@@ -1,0 +1,68 @@
+@model CheckoutViewModel
+@{
+    ViewData["Title"] = "Checkout";
+}
+<section class="listing-hero compact">
+    <div class="container">
+        <span class="eyebrow">CHECKOUT</span>
+        <h1>Delivery details</h1>
+    </div>
+</section>
+<section class="container section-wrap">
+    <div class="cart-layout">
+        <form method="post" asp-controller="Checkout" asp-action="Place" class="form-card">
+            <div asp-validation-summary="ModelOnly" class="alert-box"></div>
+
+            <div class="field">
+                <label asp-for="FullName">Full name</label>
+                <input asp-for="FullName" required maxlength="100" />
+                <span asp-validation-for="FullName" class="field-error"></span>
+            </div>
+            <div class="field">
+                <label>Email</label>
+                <input value="@Model.Email" disabled />
+            </div>
+            <div class="field">
+                <label asp-for="Phone">Mobile number</label>
+                <input asp-for="Phone" required inputmode="numeric" maxlength="10" pattern="[6-9][0-9]{9}" placeholder="10-digit mobile number" />
+                <span asp-validation-for="Phone" class="field-error"></span>
+            </div>
+            <div class="field">
+                <label asp-for="Address">Delivery address</label>
+                <textarea asp-for="Address" rows="3" required maxlength="250"></textarea>
+                <span asp-validation-for="Address" class="field-error"></span>
+            </div>
+            <div class="field-row">
+                <div class="field">
+                    <label asp-for="City">City</label>
+                    <input asp-for="City" required maxlength="80" />
+                    <span asp-validation-for="City" class="field-error"></span>
+                </div>
+                <div class="field">
+                    <label asp-for="PostalCode">PIN code</label>
+                    <input asp-for="PostalCode" required inputmode="numeric" maxlength="6" pattern="[0-9]{6}" />
+                    <span asp-validation-for="PostalCode" class="field-error"></span>
+                </div>
+            </div>
+            <button class="btn-ink" type="submit">Continue to payment →</button>
+        </form>
+
+        <aside class="cart-summary">
+            <h2>Your order</h2>
+            @foreach (var line in Model.Cart.Lines)
+            {
+                <div class="summary-row">
+                    <span>@line.Product.ProductName × @line.Quantity</span>
+                    <span>@StoreFormat.Price(line.LineTotal)</span>
+                </div>
+            }
+            @if (Model.Cart.Savings > 0)
+            {
+                <div class="summary-row saving"><span>You save</span><span>− @StoreFormat.Price(Model.Cart.Savings)</span></div>
+            }
+            <div class="summary-row"><span>Delivery</span><span>Free</span></div>
+            <div class="summary-row total"><span>Total</span><span>@StoreFormat.Price(Model.Cart.Subtotal)</span></div>
+            <a class="text-link d-block mt-3" asp-controller="Cart" asp-action="Index">← Edit bag</a>
+        </aside>
+    </div>
+</section>

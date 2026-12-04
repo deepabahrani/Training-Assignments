@@ -1,0 +1,126 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\ProblemAndAnswer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{481C0005-322C-452F-B255-530028C23329}|LambdaExpressions\\LambdaExpressions.csproj|c:\\users\\hp\\desktop\\.net\\c#\\oop example\\problemandanswer\\lambdaexpressions\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{481C0005-322C-452F-B255-530028C23329}|LambdaExpressions\\LambdaExpressions.csproj|solutionrelative:lambdaexpressions\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{839ED7F8-DDF6-4CD4-8D80-8A559B3E57A0}|Solution Items{839ED7F8-DDF6-4CD4-8D80-8A559B3E57A0}|C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\ProblemAndAnswer\\Products.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{839ED7F8-DDF6-4CD4-8D80-8A559B3E57A0}|Solution Items{839ED7F8-DDF6-4CD4-8D80-8A559B3E57A0}|solutionrelative:Products.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{839ED7F8-DDF6-4CD4-8D80-8A559B3E57A0}|Solution Items{839ED7F8-DDF6-4CD4-8D80-8A559B3E57A0}|C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\ProblemAndAnswer\\Product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{839ED7F8-DDF6-4CD4-8D80-8A559B3E57A0}|Solution Items{839ED7F8-DDF6-4CD4-8D80-8A559B3E57A0}|solutionrelative:Product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39CE73CE-BA0F-8A5D-2491-0A20FC0B8B0C}|ProblemStatement\\ProblemStatement.csproj|c:\\users\\hp\\desktop\\.net\\c#\\oop example\\problemandanswer\\problemstatement\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39CE73CE-BA0F-8A5D-2491-0A20FC0B8B0C}|ProblemStatement\\ProblemStatement.csproj|solutionrelative:problemstatement\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39CE73CE-BA0F-8A5D-2491-0A20FC0B8B0C}|ProblemStatement\\ProblemStatement.csproj|c:\\users\\hp\\desktop\\.net\\c#\\oop example\\problemandanswer\\problemstatement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39CE73CE-BA0F-8A5D-2491-0A20FC0B8B0C}|ProblemStatement\\ProblemStatement.csproj|solutionrelative:problemstatement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39CE73CE-BA0F-8A5D-2491-0A20FC0B8B0C}|ProblemStatement\\ProblemStatement.csproj|c:\\users\\hp\\desktop\\.net\\c#\\oop example\\problemandanswer\\problemstatement\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39CE73CE-BA0F-8A5D-2491-0A20FC0B8B0C}|ProblemStatement\\ProblemStatement.csproj|solutionrelative:problemstatement\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\ProblemAndAnswer\\LambdaExpressions\\Program.cs",
+              "RelativeDocumentMoniker": "LambdaExpressions\\Program.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\ProblemAndAnswer\\LambdaExpressions\\Program.cs",
+              "RelativeToolTip": "LambdaExpressions\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-16T07:07:00.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\ProblemAndAnswer\\Product.cs",
+              "RelativeDocumentMoniker": "Product.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\ProblemAndAnswer\\Product.cs",
+              "RelativeToolTip": "Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-16T05:59:15.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Products.xml",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\ProblemAndAnswer\\Products.xml",
+              "RelativeDocumentMoniker": "Products.xml",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\ProblemAndAnswer\\Products.xml",
+              "RelativeToolTip": "Products.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-11-16T05:58:00.854Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\ProblemAndAnswer\\ProblemStatement\\OrderItem.cs",
+              "RelativeDocumentMoniker": "ProblemStatement\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\ProblemAndAnswer\\ProblemStatement\\OrderItem.cs",
+              "RelativeToolTip": "ProblemStatement\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-16T05:56:38.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\ProblemAndAnswer\\ProblemStatement\\Customer.cs",
+              "RelativeDocumentMoniker": "ProblemStatement\\Customer.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\ProblemAndAnswer\\ProblemStatement\\Customer.cs",
+              "RelativeToolTip": "ProblemStatement\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-13T11:36:56.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\ProblemAndAnswer\\ProblemStatement\\Program.cs",
+              "RelativeDocumentMoniker": "ProblemStatement\\Program.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\ProblemAndAnswer\\ProblemStatement\\Program.cs",
+              "RelativeToolTip": "ProblemStatement\\Program.cs",
+              "ViewState": "AgIAAK8AAAAAAAAAAAAqwLUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-13T11:36:17.771Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

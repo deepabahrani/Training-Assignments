@@ -1,0 +1,13 @@
+C:\Users\hp\Desktop\.net\C#\DisconnectedApproach_Task\PO.DAL\bin\Debug\net10.0\PO.DAL.deps.json
+C:\Users\hp\Desktop\.net\C#\DisconnectedApproach_Task\PO.DAL\bin\Debug\net10.0\PO.DAL.dll
+C:\Users\hp\Desktop\.net\C#\DisconnectedApproach_Task\PO.DAL\bin\Debug\net10.0\PO.DAL.pdb
+C:\Users\hp\Desktop\.net\C#\DisconnectedApproach_Task\PO.DAL\obj\Debug\net10.0\PO.DAL.csproj.AssemblyReference.cache
+C:\Users\hp\Desktop\.net\C#\DisconnectedApproach_Task\PO.DAL\obj\Debug\net10.0\PO.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Desktop\.net\C#\DisconnectedApproach_Task\PO.DAL\obj\Debug\net10.0\PO.DAL.AssemblyInfoInputs.cache
+C:\Users\hp\Desktop\.net\C#\DisconnectedApproach_Task\PO.DAL\obj\Debug\net10.0\PO.DAL.AssemblyInfo.cs
+C:\Users\hp\Desktop\.net\C#\DisconnectedApproach_Task\PO.DAL\obj\Debug\net10.0\PO.DAL.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\.net\C#\DisconnectedApproach_Task\PO.DAL\obj\Debug\net10.0\PO.DAL.dll
+C:\Users\hp\Desktop\.net\C#\DisconnectedApproach_Task\PO.DAL\obj\Debug\net10.0\refint\PO.DAL.dll
+C:\Users\hp\Desktop\.net\C#\DisconnectedApproach_Task\PO.DAL\obj\Debug\net10.0\PO.DAL.pdb
+C:\Users\hp\Desktop\.net\C#\DisconnectedApproach_Task\PO.DAL\obj\Debug\net10.0\ref\PO.DAL.dll
+C:\Users\hp\Desktop\.net\C#\DisconnectedApproach_Task\PO.DAL\obj\Debug\net10.0\PO.DAL.csproj.Up2Date

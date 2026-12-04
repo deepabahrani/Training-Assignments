@@ -1,0 +1,32 @@
+@model IEnumerable<Category>
+@{
+    ViewData["Title"] = "Categories";
+}
+<section class="page-head">
+    <div class="container">
+        <h1>Categories</h1>
+        <p class="lead">Pick a type of shoe to start with.</p>
+    </div>
+</section>
+<section class="section container">
+    @if (Model.Any())
+    {
+        <div class="category-grid">
+            @foreach (var category in Model)
+            {
+                <a class="category-tile" asp-area="Products" asp-controller="Home" asp-action="Index" asp-route-categoryId="@category.CategoryId">
+                    <span class="category-media"><img src="@Url.ImageUrl(category.Picture)" alt="" loading="lazy" width="600" height="600" /></span>
+                    <span class="category-name">@category.CategoryName</span>
+                    <span class="category-desc">@category.Description</span>
+                </a>
+            }
+        </div>
+    }
+    else
+    {
+        <div class="empty">
+            <p><strong>No categories yet.</strong></p>
+            <p class="muted">Add categories to the database and they will show up here.</p>
+        </div>
+    }
+</section>

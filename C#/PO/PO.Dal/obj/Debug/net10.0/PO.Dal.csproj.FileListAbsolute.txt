@@ -1,0 +1,17 @@
+C:\Users\hp\Desktop\.net\C#\PO\PO.Dal\bin\Debug\net10.0\PO.Dal.deps.json
+C:\Users\hp\Desktop\.net\C#\PO\PO.Dal\bin\Debug\net10.0\PO.Dal.runtimeconfig.json
+C:\Users\hp\Desktop\.net\C#\PO\PO.Dal\bin\Debug\net10.0\PO.Dal.dll
+C:\Users\hp\Desktop\.net\C#\PO\PO.Dal\bin\Debug\net10.0\PO.Dal.pdb
+C:\Users\hp\Desktop\.net\C#\PO\PO.Dal\bin\Debug\net10.0\PO.Entites.dll
+C:\Users\hp\Desktop\.net\C#\PO\PO.Dal\bin\Debug\net10.0\PO.Entites.pdb
+C:\Users\hp\Desktop\.net\C#\PO\PO.Dal\obj\Debug\net10.0\PO.Dal.csproj.AssemblyReference.cache
+C:\Users\hp\Desktop\.net\C#\PO\PO.Dal\obj\Debug\net10.0\PO.Dal.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Desktop\.net\C#\PO\PO.Dal\obj\Debug\net10.0\PO.Dal.AssemblyInfoInputs.cache
+C:\Users\hp\Desktop\.net\C#\PO\PO.Dal\obj\Debug\net10.0\PO.Dal.AssemblyInfo.cs
+C:\Users\hp\Desktop\.net\C#\PO\PO.Dal\obj\Debug\net10.0\PO.Dal.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\.net\C#\PO\PO.Dal\obj\Debug\net10.0\PO.Dal.csproj.Up2Date
+C:\Users\hp\Desktop\.net\C#\PO\PO.Dal\obj\Debug\net10.0\PO.Dal.dll
+C:\Users\hp\Desktop\.net\C#\PO\PO.Dal\obj\Debug\net10.0\refint\PO.Dal.dll
+C:\Users\hp\Desktop\.net\C#\PO\PO.Dal\obj\Debug\net10.0\PO.Dal.pdb
+C:\Users\hp\Desktop\.net\C#\PO\PO.Dal\obj\Debug\net10.0\PO.Dal.genruntimeconfig.cache
+C:\Users\hp\Desktop\.net\C#\PO\PO.Dal\obj\Debug\net10.0\ref\PO.Dal.dll

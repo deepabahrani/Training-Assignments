@@ -1,0 +1,58 @@
+@model ProductListViewModel
+@{
+    var title = Model.ActiveCategory?.CategoryName ?? "All shoes";
+    ViewData["Title"] = title;
+}
+
+<section class="listing-hero">
+    <div class="container">
+        <span class="eyebrow">@(Model.ActiveCategory is null ? "THE COLLECTION" : "CATEGORY")</span>
+        <h1>@title</h1>
+        <p>@(Model.ActiveCategory?.Description ?? "Find a pair you'll love. Take your time.")</p>
+
+        <form class="filter-bar" method="get" asp-area="Products" asp-controller="Home" asp-action="Index">
+            <input class="search-box" type="search" name="q" value="@Model.Query" placeholder="Search shoes..." aria-label="Search" />
+            <select name="categoryId" aria-label="Category">
+                <option value="">All categories</option>
+                @foreach (var c in Model.Categories)
+                {
+                    <option value="@c.CategoryId" selected="@(Model.CategoryId == c.CategoryId)">@c.CategoryName</option>
+                }
+            </select>
+            <select name="gender" aria-label="Gender">
+                <option value="">Everyone</option>
+                <option value="Men" selected="@(Model.Gender == "Men")">Men</option>
+                <option value="Women" selected="@(Model.Gender == "Women")">Women</option>
+            </select>
+            <select name="sort" aria-label="Sort">
+                <option value="">Sort: A–Z</option>
+                <option value="price-asc" selected="@(Model.Sort == "price-asc")">Price: low to high</option>
+                <option value="price-desc" selected="@(Model.Sort == "price-desc")">Price: high to low</option>
+                <option value="rating" selected="@(Model.Sort == "rating")">Top rated</option>
+                <option value="discount" selected="@(Model.Sort == "discount")">Biggest discount</option>
+            </select>
+            <button class="btn-ink" type="submit">Apply</button>
+            @if (Model.HasFilters || !string.IsNullOrEmpty(Model.Sort))
+            {
+                <a class="text-link" asp-area="Products" asp-controller="Home" asp-action="Index">Clear</a>
+            }
+        </form>
+    </div>
+</section>
+
+<section class="container section-wrap">
+    <p class="result-count">@Model.Products.Count @(Model.Products.Count == 1 ? "item" : "items")</p>
+    @if (Model.Products.Any())
+    {
+        <div class="product-grid">
+            @foreach (var product in Model.Products) { <partial name="_ProductCard" model="product" /> }
+        </div>
+    }
+    else
+    {
+        <div class="empty-state">No shoes match your filters. Try a different search.</div>
+    }
+</section>
+@section Scripts {
+    <script src="/js/Products/Products.js" asp-append-version="true"></script>
+}

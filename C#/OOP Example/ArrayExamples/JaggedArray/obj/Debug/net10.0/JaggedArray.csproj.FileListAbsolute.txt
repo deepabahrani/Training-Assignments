@@ -1,0 +1,15 @@
+C:\Users\hp\Desktop\.net\C#\OOP Example\ArrayExamples\JaggedArray\bin\Debug\net10.0\JaggedArray.exe
+C:\Users\hp\Desktop\.net\C#\OOP Example\ArrayExamples\JaggedArray\bin\Debug\net10.0\JaggedArray.deps.json
+C:\Users\hp\Desktop\.net\C#\OOP Example\ArrayExamples\JaggedArray\bin\Debug\net10.0\JaggedArray.runtimeconfig.json
+C:\Users\hp\Desktop\.net\C#\OOP Example\ArrayExamples\JaggedArray\bin\Debug\net10.0\JaggedArray.dll
+C:\Users\hp\Desktop\.net\C#\OOP Example\ArrayExamples\JaggedArray\bin\Debug\net10.0\JaggedArray.pdb
+C:\Users\hp\Desktop\.net\C#\OOP Example\ArrayExamples\JaggedArray\obj\Debug\net10.0\JaggedArray.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Desktop\.net\C#\OOP Example\ArrayExamples\JaggedArray\obj\Debug\net10.0\JaggedArray.AssemblyInfoInputs.cache
+C:\Users\hp\Desktop\.net\C#\OOP Example\ArrayExamples\JaggedArray\obj\Debug\net10.0\JaggedArray.AssemblyInfo.cs
+C:\Users\hp\Desktop\.net\C#\OOP Example\ArrayExamples\JaggedArray\obj\Debug\net10.0\JaggedArray.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\.net\C#\OOP Example\ArrayExamples\JaggedArray\obj\Debug\net10.0\JaggedArray.dll
+C:\Users\hp\Desktop\.net\C#\OOP Example\ArrayExamples\JaggedArray\obj\Debug\net10.0\refint\JaggedArray.dll
+C:\Users\hp\Desktop\.net\C#\OOP Example\ArrayExamples\JaggedArray\obj\Debug\net10.0\JaggedArray.pdb
+C:\Users\hp\Desktop\.net\C#\OOP Example\ArrayExamples\JaggedArray\obj\Debug\net10.0\JaggedArray.genruntimeconfig.cache
+C:\Users\hp\Desktop\.net\C#\OOP Example\ArrayExamples\JaggedArray\obj\Debug\net10.0\ref\JaggedArray.dll
+C:\Users\hp\Desktop\.net\C#\OOP Example\ArrayExamples\JaggedArray\obj\Debug\net10.0\JaggedAr.D28B8819.Up2Date

@@ -1,0 +1,71 @@
+@model ProductDetailsViewModel
+@{
+    var p = Model.Product;
+    var soldOut = p.Quantity <= 0;
+    ViewData["Title"] = p.ProductName;
+}
+<div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a asp-area="Products" asp-controller="Home" asp-action="Index">Shop</a>
+        @if (p.Category is not null)
+        {
+            <a asp-area="Products" asp-controller="Home" asp-action="Index" asp-route-categoryId="@p.CategoryId">@p.Category.CategoryName</a>
+        }
+        <span aria-current="page">@p.ProductName</span>
+    </nav>
+</div>
+
+<section class="container detail">
+    <div class="detail-media">
+        <img src="@Url.ImageUrl(p.Picture)" alt="@p.ProductName" width="900" height="900" fetchpriority="high" />
+    </div>
+
+    <div class="detail-info">
+        <h1>@p.ProductName</h1>
+        <p class="product-rating"><span class="star" aria-hidden="true">★</span> @p.Rating.RatingText() <span class="muted">(@p.ReviewCount @(p.ReviewCount == 1 ? "review" : "reviews"))</span></p>
+
+        <p class="detail-price">
+            <strong>@p.DiscountedPrice.Inr(showPaise: true)</strong>
+            @if (p.Discount > 0)
+            {
+                <del class="muted"><span class="sr-only">Original price </span>@p.UnitPrice.Inr(showPaise: true)</del>
+                <span class="save">@p.Discount% off, you save @p.Savings.Inr(showPaise: true)</span>
+            }
+        </p>
+
+        <p class="detail-desc">@p.Description</p>
+
+        <p class="stock @(soldOut ? "stock-out" : "")">
+            @if (soldOut) { <text>Currently sold out</text> }
+            else if (p.Quantity <= 5) { <text>Only @p.Quantity left</text> }
+            else { <text>In stock</text> }
+        </p>
+
+        <button class="btn btn-primary btn-wide" type="button" data-add-to-cart="@p.ProductId" disabled="@soldOut">@(soldOut ? "Sold out" : "Add to bag")</button>
+
+        <dl class="specs">
+            @if (p.Category is not null) { <div><dt>Category</dt><dd>@p.Category.CategoryName</dd></div> }
+            <div><dt>Type</dt><dd>@p.ShoeType</dd></div>
+            @if (!string.IsNullOrWhiteSpace(p.Gender)) { <div><dt>For</dt><dd>@p.Gender</dd></div> }
+            <div><dt>Made in</dt><dd>@p.MadeIn</dd></div>
+            <div><dt>Manufactured</dt><dd>@p.ManufacturingDate.ToString("MMMM yyyy")</dd></div>
+            <div><dt>Warranty</dt><dd>@p.WarrantyPeriod</dd></div>
+            <div><dt>Returns</dt><dd>@p.ReturnPolicy</dd></div>
+        </dl>
+    </div>
+</section>
+
+@if (Model.Related.Any())
+{
+    <section class="section section-tint">
+        <div class="container">
+            <div class="section-head"><h2>More like this</h2></div>
+            <div class="product-grid">
+                @foreach (var related in Model.Related)
+                {
+                    <partial name="_ProductCard" model="related" />
+                }
+            </div>
+        </div>
+    </section>
+}

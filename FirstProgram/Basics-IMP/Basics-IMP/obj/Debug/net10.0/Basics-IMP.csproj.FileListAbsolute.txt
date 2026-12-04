@@ -1,0 +1,15 @@
+C:\Users\hp\Desktop\.net\FirstProgram\Basics-IMP\Basics-IMP\bin\Debug\net10.0\Basics-IMP.exe
+C:\Users\hp\Desktop\.net\FirstProgram\Basics-IMP\Basics-IMP\bin\Debug\net10.0\Basics-IMP.deps.json
+C:\Users\hp\Desktop\.net\FirstProgram\Basics-IMP\Basics-IMP\bin\Debug\net10.0\Basics-IMP.runtimeconfig.json
+C:\Users\hp\Desktop\.net\FirstProgram\Basics-IMP\Basics-IMP\bin\Debug\net10.0\Basics-IMP.dll
+C:\Users\hp\Desktop\.net\FirstProgram\Basics-IMP\Basics-IMP\bin\Debug\net10.0\Basics-IMP.pdb
+C:\Users\hp\Desktop\.net\FirstProgram\Basics-IMP\Basics-IMP\obj\Debug\net10.0\Basics-IMP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Desktop\.net\FirstProgram\Basics-IMP\Basics-IMP\obj\Debug\net10.0\Basics-IMP.AssemblyInfoInputs.cache
+C:\Users\hp\Desktop\.net\FirstProgram\Basics-IMP\Basics-IMP\obj\Debug\net10.0\Basics-IMP.AssemblyInfo.cs
+C:\Users\hp\Desktop\.net\FirstProgram\Basics-IMP\Basics-IMP\obj\Debug\net10.0\Basics-IMP.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\.net\FirstProgram\Basics-IMP\Basics-IMP\obj\Debug\net10.0\Basics-IMP.dll
+C:\Users\hp\Desktop\.net\FirstProgram\Basics-IMP\Basics-IMP\obj\Debug\net10.0\refint\Basics-IMP.dll
+C:\Users\hp\Desktop\.net\FirstProgram\Basics-IMP\Basics-IMP\obj\Debug\net10.0\Basics-IMP.pdb
+C:\Users\hp\Desktop\.net\FirstProgram\Basics-IMP\Basics-IMP\obj\Debug\net10.0\Basics-IMP.genruntimeconfig.cache
+C:\Users\hp\Desktop\.net\FirstProgram\Basics-IMP\Basics-IMP\obj\Debug\net10.0\ref\Basics-IMP.dll
+C:\Users\hp\Desktop\.net\FirstProgram\Basics-IMP\Basics-IMP\obj\Debug\net10.0\Basics-IMP.csproj.Up2Date

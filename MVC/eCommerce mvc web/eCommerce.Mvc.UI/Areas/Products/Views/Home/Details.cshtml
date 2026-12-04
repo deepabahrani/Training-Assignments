@@ -1,0 +1,50 @@
+@model ProductDetailsViewModel
+@{
+    var p = Model.Product;
+    ViewData["Title"] = p.ProductName;
+}
+<section class="container detail-wrap">
+    <div class="detail-image">
+        <img src="@Url.ImageUrl(p.Picture)" alt="@p.ProductName" />
+        @if (p.Discount > 0 && p.InStock) { <span class="sale-badge">@p.Discount% off</span> }
+    </div>
+    <div class="detail-copy">
+        <a class="back-link" asp-area="Products" asp-controller="Home" asp-action="Index" asp-route-categoryId="@p.CategoryId">← Back to @(p.Category?.CategoryName ?? "shop")</a>
+        <span class="eyebrow">@(p.Category?.CategoryName) · @p.Gender</span>
+        <h1>@p.ProductName</h1>
+        <div class="rating-line"><span class="stars">@StoreFormat.Stars(p.Rating)</span><span>@p.Rating.ToString("0.0") · @p.ReviewCount reviews</span></div>
+        <div class="detail-price">
+            <strong>@StoreFormat.PriceExact(p.DiscountedPrice)</strong>
+            @if (p.Discount > 0)
+            {
+                <del>@StoreFormat.PriceExact(p.UnitPrice)</del>
+                <span class="save-note">You save @StoreFormat.PriceExact(p.Savings)</span>
+            }
+        </div>
+        <p class="detail-description">@p.Description</p>
+        <button class="btn-ink detail-add" type="button" data-add-to-cart="@p.ProductId" disabled="@(!p.InStock)">
+            @(p.InStock ? "Add to bag" : "Sold out")
+        </button>
+        @if (p.InStock && p.Quantity <= 5) { <p class="low-stock">Only @p.Quantity left</p> }
+
+        <div class="detail-specs">
+            <div><span>Type</span><strong>@p.ShoeType</strong></div>
+            <div><span>Made in</span><strong>@p.MadeIn</strong></div>
+            <div><span>Warranty</span><strong>@p.WarrantyPeriod</strong></div>
+            <div><span>Returns</span><strong>@p.ReturnPolicy</strong></div>
+            <div><span>Availability</span><strong>@(p.InStock ? "In stock" : "Currently unavailable")</strong></div>
+        </div>
+    </div>
+</section>
+
+@if (Model.Related.Any())
+{
+    <section class="product-section">
+        <div class="container section-wrap">
+            <div class="section-heading"><div><span class="eyebrow">YOU MAY ALSO LIKE</span><h2>More in @(p.Category?.CategoryName)</h2></div></div>
+            <div class="product-grid">
+                @foreach (var item in Model.Related) { <partial name="_ProductCard" model="item" /> }
+            </div>
+        </div>
+    </section>
+}

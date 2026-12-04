@@ -1,0 +1,17 @@
+@model ErrorViewModel
+@{
+    ViewData["Title"] = "Something went wrong";
+}
+<section class="container">
+<div class="message-page">
+    <h1>Something went wrong.</h1>
+    <p class="lead">We couldn't complete that request. Try again in a moment.</p>
+    @if (Model?.ShowRequestId == true)
+    {
+        <p class="muted">Reference for support: <code>@Model.RequestId</code></p>
+    }
+    <div class="hero-actions">
+        <a class="btn btn-primary" asp-area="" asp-controller="Home" asp-action="Index">Back to home</a>
+    </div>
+</div>
+</section>

@@ -1,0 +1,15 @@
+C:\Users\hp\Desktop\.net\FirstProgram\Exp1\Exp1\bin\Debug\net10.0\Exp1.exe
+C:\Users\hp\Desktop\.net\FirstProgram\Exp1\Exp1\bin\Debug\net10.0\Exp1.deps.json
+C:\Users\hp\Desktop\.net\FirstProgram\Exp1\Exp1\bin\Debug\net10.0\Exp1.runtimeconfig.json
+C:\Users\hp\Desktop\.net\FirstProgram\Exp1\Exp1\bin\Debug\net10.0\Exp1.dll
+C:\Users\hp\Desktop\.net\FirstProgram\Exp1\Exp1\bin\Debug\net10.0\Exp1.pdb
+C:\Users\hp\Desktop\.net\FirstProgram\Exp1\Exp1\obj\Debug\net10.0\Exp1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Desktop\.net\FirstProgram\Exp1\Exp1\obj\Debug\net10.0\Exp1.AssemblyInfoInputs.cache
+C:\Users\hp\Desktop\.net\FirstProgram\Exp1\Exp1\obj\Debug\net10.0\Exp1.AssemblyInfo.cs
+C:\Users\hp\Desktop\.net\FirstProgram\Exp1\Exp1\obj\Debug\net10.0\Exp1.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\.net\FirstProgram\Exp1\Exp1\obj\Debug\net10.0\Exp1.dll
+C:\Users\hp\Desktop\.net\FirstProgram\Exp1\Exp1\obj\Debug\net10.0\refint\Exp1.dll
+C:\Users\hp\Desktop\.net\FirstProgram\Exp1\Exp1\obj\Debug\net10.0\Exp1.pdb
+C:\Users\hp\Desktop\.net\FirstProgram\Exp1\Exp1\obj\Debug\net10.0\Exp1.genruntimeconfig.cache
+C:\Users\hp\Desktop\.net\FirstProgram\Exp1\Exp1\obj\Debug\net10.0\ref\Exp1.dll
+C:\Users\hp\Desktop\.net\FirstProgram\Exp1\Exp1\obj\Debug\net10.0\Exp1.csproj.Up2Date

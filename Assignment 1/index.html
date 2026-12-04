@@ -1,0 +1,1648 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Walk of Impact — Bajaj Finance CSR Gallery</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;1,400&family=Inter:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #07060d;
+        --ink: #f4efe6;
+        --mute: #b9b2a3;
+        --gold: #e8c27a;
+        --ac: #e8c27a;
+        --serif: "Cormorant Garamond", Georgia, serif;
+        --sans: Inter, system-ui, sans-serif;
+        color-scheme: dark;
+        box-sizing: border-box;
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html,
+      body {
+        height: 100%;
+        overflow: hidden;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: var(--sans);
+        -webkit-user-select: none;
+        user-select: none;
+      }
+      canvas {
+        position: fixed;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        display: block;
+        touch-action: none;
+        cursor: grab;
+      }
+      header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 10;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: calc(env(safe-area-inset-top, 0px) + 14px) 22px 14px;
+        background: linear-gradient(#07060dcc, transparent);
+        pointer-events: none;
+      }
+      header > * {
+        pointer-events: auto;
+      }
+      .logo {
+        display: flex;
+        align-items: center;
+        gap: 11px;
+        color: var(--ink);
+      }
+      .logo svg {
+        width: 38px;
+        height: 38px;
+        animation: spin 18s linear infinite;
+      }
+      .logo b {
+        font: 500 17px var(--serif);
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        display: block;
+      }
+      .logo small {
+        font-size: 8px;
+        letter-spacing: 0.28em;
+        color: var(--gold);
+        text-transform: uppercase;
+      }
+      @keyframes spin {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+      .btn {
+        background: #07060d66;
+        border: 1px solid #e8c27a66;
+        color: var(--ink);
+        padding: 9px 16px;
+        border-radius: 40px;
+        font: 400 10px var(--sans);
+        letter-spacing: 0.22em;
+        text-transform: uppercase;
+        cursor: pointer;
+        transition: 0.35s;
+        margin-left: 8px;
+      }
+      .btn:hover,
+      .btn.on {
+        background: var(--gold);
+        color: #111;
+      }
+      #menu {
+        position: fixed;
+        inset: 0;
+        z-index: 20;
+        background: radial-gradient(circle at 70% 30%, #2a1a3f, #07060d 70%);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: 0 9vw;
+        clip-path: circle(0% at 100% 0);
+        transition: clip-path 0.9s cubic-bezier(0.7, 0, 0.2, 1);
+      }
+      #menu.open {
+        clip-path: circle(150% at 100% 0);
+      }
+      #menu a {
+        font: 300 clamp(24px, 4.6vw, 46px) var(--serif);
+        color: var(--ink);
+        padding: 5px 0;
+        border-bottom: 1px solid #ffffff12;
+        display: flex;
+        gap: 22px;
+        align-items: baseline;
+        opacity: 0;
+        transform: translateY(24px);
+        transition: 0.6s;
+        cursor: pointer;
+      }
+      #menu.open a {
+        opacity: 1;
+        transform: none;
+      }
+      #menu a:hover {
+        color: var(--gold);
+        padding-left: 14px;
+      }
+      #menu a span {
+        font: 400 10px var(--sans);
+        letter-spacing: 0.3em;
+        color: var(--gold);
+      }
+      #close {
+        position: absolute;
+        top: calc(env(safe-area-inset-top, 0px) + 18px);
+        right: 22px;
+        background: none;
+        border: 0;
+        color: var(--ink);
+        font: 400 10px var(--sans);
+        letter-spacing: 0.25em;
+        text-transform: uppercase;
+        cursor: pointer;
+      }
+      #panel {
+        position: fixed;
+        left: 3.5vw;
+        top: 88px;
+        bottom: 5vh;
+        width: min(390px, 92vw);
+        z-index: 6;
+        display: flex;
+        flex-direction: column;
+        border: 1px solid #e8c27a44;
+        background: #0a0814cc;
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
+        opacity: 0;
+        transform: translateX(-30px);
+        pointer-events: none;
+        transition: 0.8s cubic-bezier(0.2, 0.8, 0.2, 1);
+      }
+      #panel.show {
+        opacity: 1;
+        transform: none;
+        pointer-events: auto;
+      }
+      #panel .hd {
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+        padding: 20px 22px 10px;
+      }
+      #num {
+        font-size: 10px;
+        letter-spacing: 0.32em;
+        color: var(--ac);
+        text-transform: uppercase;
+      }
+      #title {
+        font: 300 clamp(26px, 3.2vw, 36px)/1.05 var(--serif);
+        margin-top: 8px;
+      }
+      #title em {
+        font-style: italic;
+        color: var(--ac);
+      }
+      #min {
+        background: none;
+        border: 1px solid #ffffff33;
+        color: var(--ink);
+        width: 30px;
+        height: 30px;
+        border-radius: 50%;
+        cursor: pointer;
+        flex: none;
+      }
+      #pb {
+        overflow: auto;
+        padding: 0 22px 22px;
+        -webkit-user-select: text;
+        user-select: text;
+      }
+      #desc {
+        font-size: 13px;
+        line-height: 1.7;
+        color: var(--mute);
+        font-weight: 300;
+        margin: 6px 0 14px;
+      }
+      #tabs {
+        display: flex;
+        gap: 6px;
+        margin-bottom: 14px;
+        position: sticky;
+        top: 0;
+        background: #0a0814;
+        padding: 6px 0;
+      }
+      #tabs button {
+        flex: 1;
+        background: none;
+        border: 1px solid #ffffff22;
+        color: var(--mute);
+        padding: 8px 4px;
+        font: 400 10px var(--sans);
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        cursor: pointer;
+        border-radius: 30px;
+        transition: 0.3s;
+      }
+      #tabs button.on {
+        background: var(--ac);
+        color: #111;
+        border-color: var(--ac);
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+      }
+      .st {
+        border: 1px solid #ffffff1c;
+        padding: 12px;
+        animation: rise 0.6s both;
+      }
+      .st b {
+        display: block;
+        font: 300 25px var(--serif);
+        color: var(--ac);
+      }
+      .st span {
+        font-size: 10px;
+        letter-spacing: 0.06em;
+        color: var(--mute);
+        line-height: 1.4;
+        display: block;
+        margin-top: 3px;
+      }
+      .it {
+        border-left: 2px solid var(--ac);
+        padding: 2px 0 2px 12px;
+        margin-bottom: 14px;
+        animation: rise 0.6s both;
+      }
+      .it h4 {
+        font: 500 18px var(--serif);
+        margin-bottom: 3px;
+      }
+      .it p {
+        font-size: 12.5px;
+        line-height: 1.65;
+        color: var(--mute);
+        font-weight: 300;
+      }
+      .lk {
+        display: inline-block;
+        margin-top: 10px;
+        color: var(--ac);
+        font-size: 10px;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        cursor: pointer;
+        text-decoration: none;
+        border-bottom: 1px solid var(--ac);
+      }
+      @keyframes rise {
+        from {
+          opacity: 0;
+          transform: translateY(16px);
+        }
+        to {
+          opacity: 1;
+          transform: none;
+        }
+      }
+      #chip {
+        position: fixed;
+        top: calc(env(safe-area-inset-top, 0px) + 74px);
+        left: 50%;
+        transform: translate(-50%, -14px);
+        z-index: 6;
+        padding: 11px 22px;
+        border: 1px solid #e8c27a66;
+        border-radius: 40px;
+        background: #07060dcc;
+        font-size: 11px;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        opacity: 0;
+        transition: 0.6s;
+        white-space: nowrap;
+        pointer-events: none;
+      }
+      #chip.show {
+        opacity: 1;
+        transform: translate(-50%, 0);
+      }
+      #chip b {
+        color: var(--ac);
+        font-weight: 500;
+      }
+      #card {
+        position: fixed;
+        inset: 0;
+        z-index: 7;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        pointer-events: none;
+        opacity: 0;
+      }
+      #card.go {
+        animation: cardA 3.2s ease both;
+      }
+      @keyframes cardA {
+        0% {
+          opacity: 0;
+          letter-spacing: 0.3em;
+        }
+        25%,
+        70% {
+          opacity: 1;
+        }
+        100% {
+          opacity: 0;
+          letter-spacing: 0;
+        }
+      }
+      #card small {
+        font-size: 11px;
+        letter-spacing: 0.4em;
+        color: var(--ac);
+        text-transform: uppercase;
+      }
+      #card h3 {
+        font: 300 clamp(34px, 7vw, 78px)/1.05 var(--serif);
+        margin-top: 10px;
+        text-shadow: 0 2px 30px #000;
+      }
+      #card h3 em {
+        color: var(--ac);
+      }
+      #map {
+        position: fixed;
+        right: 18px;
+        top: 50%;
+        transform: translateY(-50%);
+        height: 52vh;
+        width: 2px;
+        background: #ffffff22;
+        z-index: 6;
+      }
+      #map button {
+        position: absolute;
+        right: -6px;
+        transform: translateY(-50%);
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        background: none;
+        border: 0;
+        color: var(--mute);
+        cursor: pointer;
+        font: 400 9px var(--sans);
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        white-space: nowrap;
+      }
+      #map button i {
+        width: 14px;
+        height: 14px;
+        border-radius: 50%;
+        border: 1px solid var(--gold);
+        background: var(--bg);
+        transition: 0.4s;
+        order: 2;
+      }
+      #map button span {
+        opacity: 0;
+        transition: 0.3s;
+        order: 1;
+      }
+      #map button:hover span,
+      #map button.on span {
+        opacity: 1;
+      }
+      #map button.on i {
+        background: var(--ac);
+        box-shadow: 0 0 14px var(--ac);
+      }
+      #me {
+        position: absolute;
+        left: -5px;
+        width: 12px;
+        height: 12px;
+        border-radius: 50%;
+        background: #fff;
+        box-shadow: 0 0 16px #fff;
+        transform: translateY(-50%);
+      }
+      #pad {
+        position: fixed;
+        right: 18px;
+        bottom: calc(env(safe-area-inset-bottom, 0px) + 22px);
+        z-index: 8;
+        display: none;
+        grid-template-columns: repeat(3, 52px);
+        grid-template-rows: repeat(2, 52px);
+        gap: 6px;
+      }
+      #pad button {
+        background: #07060dcc;
+        border: 1px solid #e8c27a66;
+        color: var(--ink);
+        border-radius: 50%;
+        font-size: 18px;
+        touch-action: none;
+      }
+      #pad .u {
+        grid-column: 2;
+      }
+      #help {
+        position: fixed;
+        bottom: calc(env(safe-area-inset-bottom, 0px) + 18px);
+        left: 50%;
+        transform: translateX(-50%);
+        z-index: 5;
+        font-size: 10px;
+        letter-spacing: 0.14em;
+        color: var(--mute);
+        background: #07060d99;
+        padding: 10px 20px;
+        border-radius: 30px;
+        border: 1px solid #ffffff1a;
+        transition: opacity 1s;
+        text-align: center;
+        pointer-events: none;
+        white-space: nowrap;
+      }
+      kbd {
+        border: 1px solid #ffffff44;
+        border-radius: 4px;
+        padding: 1px 6px;
+        margin: 0 2px;
+        color: var(--ink);
+      }
+      #intro {
+        position: fixed;
+        inset: 0;
+        z-index: 30;
+        background: radial-gradient(circle at 50% 40%, #1d1230, #07060d 65%);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        padding: 24px;
+        transition:
+          opacity 1.2s,
+          visibility 1.2s;
+      }
+      #intro.gone {
+        opacity: 0;
+        visibility: hidden;
+      }
+      #intro h1 {
+        font: 300 clamp(38px, 8vw, 92px)/1 var(--serif);
+      }
+      #intro h1 em {
+        color: var(--gold);
+      }
+      #intro p {
+        max-width: 540px;
+        margin: 18px 0 22px;
+        color: var(--mute);
+        font-weight: 300;
+        line-height: 1.7;
+        font-size: 14px;
+      }
+      #intro ul {
+        list-style: none;
+        font-size: 12px;
+        color: var(--mute);
+        line-height: 2.1;
+        margin-bottom: 26px;
+        letter-spacing: 0.04em;
+      }
+      #intro .orb {
+        width: 100px;
+        height: 100px;
+        border-radius: 50%;
+        margin-bottom: 26px;
+        background: radial-gradient(
+          circle at 35% 30%,
+          #fff3d1,
+          #e8c27a 35%,
+          #6a3b8f 75%,
+          transparent 76%
+        );
+        box-shadow: 0 0 80px #e8c27a55;
+        animation: fl 5s ease-in-out infinite;
+      }
+      @keyframes fl {
+        50% {
+          transform: translateY(-14px) scale(1.04);
+        }
+      }
+      #enter {
+        background: none;
+        border: 1px solid var(--gold);
+        color: var(--ink);
+        padding: 14px 40px;
+        font: 400 11px var(--sans);
+        letter-spacing: 0.32em;
+        text-transform: uppercase;
+        cursor: pointer;
+        border-radius: 50px;
+        transition: 0.5s;
+      }
+      #enter:hover {
+        background: var(--gold);
+        color: #111;
+        box-shadow: 0 0 40px #e8c27a66;
+      }
+      #src {
+        font-size: 9px;
+        letter-spacing: 0.14em;
+        color: #b9b2a399;
+        margin-top: 22px;
+        text-transform: uppercase;
+        max-width: 420px;
+        line-height: 1.7;
+      }
+      #src a {
+        color: var(--gold);
+      }
+      @media (max-width: 800px) {
+        #panel {
+          left: 0;
+          right: 0;
+          width: 100%;
+          top: auto;
+          bottom: 0;
+          height: 42vh;
+          border-width: 1px 0 0;
+          padding-bottom: env(safe-area-inset-bottom, 0px);
+        }
+        #panel.min {
+          height: 62px;
+        }
+        #pad {
+          display: grid;
+          bottom: calc(env(safe-area-inset-bottom, 0px) + 46vh);
+        }
+        #map {
+          right: 10px;
+          height: 34vh;
+        }
+        #map button span {
+          display: none;
+        }
+        #help {
+          display: none;
+        }
+        .logo small {
+          display: none;
+        }
+      }
+      #panel.min #pb {
+        display: none;
+      }
+      @media (hover: none) {
+        #pad {
+          display: grid;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="intro">
+      <div class="orb"></div>
+      <h1>Walk of <em>Impact</em></h1>
+      <p>
+        Step into a gallery built from Bajaj Finance’s FY2026 CSR story. Walk to
+        each gate, read its heading, then enter — the room’s story opens only
+        once you are inside.
+      </p>
+      <ul>
+        <li>
+          <!-- <kbd>W</kbd><kbd>S</kbd> or ▲▼ walk &nbsp;·&nbsp; <kbd>A</kbd
+          ><kbd>D</kbd> or ◀▶ turn
+        </li>
+        <li>Drag to look around 360° &nbsp;·&nbsp; <kbd>Shift</kbd> to run</li>
+        <li>Tap a room on the route line to be walked there</li> -->
+      </ul>
+      <button id="enter">Enter the gallery</button>
+      <div id="src">
+        Independent concept design. Content summarised from the
+        <a
+          href="https://www.bajajfinserv.in/finance-digital-annual-report-fy26/corporate-social-responsibility.html"
+          target="_blank"
+          rel="noopener"
+          >Bajaj Finance Annual Report 2025–26, CSR section</a
+        >.
+      </div>
+    </div>
+    <header>
+      <div class="logo">
+        <svg
+          viewBox="0 0 48 48"
+          fill="none"
+          stroke="#e8c27a"
+          stroke-width="1.2"
+        >
+          <circle cx="24" cy="24" r="21" />
+          <path
+            d="M24 6c8 6 8 14 0 18-8-4-8-12 0-18zM24 42c-8-6-8-14 0-18 8 4 8 12 0 18zM6 24c6-8 14-8 18 0-4 8-12 8-18 0zM42 24c-6 8-14 8-18 0 4-8 12-8 18 0z"
+          />
+          <circle cx="24" cy="24" r="2.6" fill="#e8c27a" />
+        </svg>
+        <div><b>Walk of Impact</b><small>CSR gallery · Concept</small></div>
+      </div>
+      <div>
+        <button class="btn" id="tourBtn">Auto-tour</button
+        ><button class="btn" id="menuBtn">Rooms</button>
+      </div>
+    </header>
+    <nav id="menu"><button id="close">Close ✕</button></nav>
+    <div id="chip"></div>
+    <div id="card"></div>
+    <div id="map"><div id="me"></div></div>
+    <section id="panel">
+      <div class="hd">
+        <div>
+          <div id="num"></div>
+          <h2 id="title"></h2>
+        </div>
+        <button id="min" title="Collapse">–</button>
+      </div>
+      <div id="pb">
+        <p id="desc"></p>
+        <div id="tabs"></div>
+        <div id="tc"></div>
+      </div>
+    </section>
+    <div id="pad">
+      <button class="u" data-k="u">▲</button><button data-k="l">◀</button
+      ><button data-k="d">▼</button><button data-k="r">▶</button>
+    </div>
+    <div id="help">
+      <kbd>W</kbd><kbd>S</kbd> walk · <kbd>A</kbd><kbd>D</kbd> turn · drag to
+      look around · walk through the gates
+    </div>
+    <canvas id="gl"></canvas>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script>
+      const SRC =
+        "https://www.bajajfinserv.in/finance-digital-annual-report-fy26/corporate-social-responsibility.html";
+      const R = [
+        {
+          c: 0xe8c27a,
+          sg: ["A LEGACY OF", "TRANSFORMING LIVES"],
+          t: "A Legacy of <em>Transforming Lives</em>",
+          h: ["₹364.48 cr", "CSR spend · FY2026"],
+          o: "Jamnalal Bajaj practised social responsibility decades before it became law, and the Bajaj Group has carried that belief across generations: business exists to serve society. Bajaj Finance directs its CSR towards those most in need, with programmes built for lasting impact.",
+          s: [
+            ["217", "projects executed"],
+            ["₹364.48 cr", "total CSR spend"],
+            ["536", "hours of employee volunteering"],
+            ["22", "projects formally impact-assessed"],
+          ],
+          p: [
+            [
+              "Youth Skilling",
+              "Room 02 — careers, enterprise and inclusive employment.",
+            ],
+            [
+              "Child Development",
+              "Rooms 03–06 — education, health, protection and inclusion of persons with disabilities.",
+            ],
+            [
+              "Employee Volunteering",
+              "Room 07 — colleagues giving their time and skills.",
+            ],
+          ],
+          q: [
+            "Jamnalal Bajaj",
+            "He wished neither for a kingdom, heaven nor salvation, but for an end to the sorrows of every suffering being. The gallery you are walking through grows from that idea.",
+          ],
+        },
+        {
+          c: 0xf5a25d,
+          sg: ["YOUTH", "SKILLING"],
+          t: "Youth <em>Skilling</em>",
+          h: ["73,530", "skilled for income generation"],
+          o: "SKILLSERV, the flagship in-house programme, prepares young people for financial-services careers and is recognised by NCVET as an awarding and assessing body. Grant-making partners extend skilling to enterprise, healthcare, disability and artisan communities.",
+          s: [
+            ["50,475", "students trained by Skillserv"],
+            ["45,389", "enrolled in the CPBFI certificate"],
+            ["73,530", "skilled for income generation"],
+            ["122,895", "supported in self-employment"],
+            ["5,040", "women entrepreneurs trained"],
+            ["1,500", "artisans skilled"],
+            ["848", "in healthcare skilling"],
+            ["21,877", "persons with disabilities skilled"],
+          ],
+          p: [
+            [
+              "CPBFI (college-based)",
+              "A 120-hour foundation in banking, finance and insurance, mostly for first-generation graduates from Tier 2 and Tier 3 cities.",
+            ],
+            [
+              "Centre-based courses",
+              "Microfinance (180 hrs), Gold Loan (180 hrs) and Housing Finance (150 hrs) for entry-level roles.",
+            ],
+            [
+              "IMPA",
+              "A three-day general insurance programme open to anyone 18+ with 10th grade, no background needed.",
+            ],
+            [
+              "Grant-making",
+              "NGO partners deliver vocational training, job readiness, incubation and fellowships, including Mann Deshi Foundation’s work with women entrepreneurs.",
+            ],
+          ],
+          q: [
+            "Sanjana Kamal, Jharkhand",
+            "From a low-income farming family, she trained in culinary skills at Ranchi Kaushal College through the PanIIT programme and now works in Bengaluru’s hospitality sector. Around 240 women are part of the programme.",
+          ],
+        },
+        {
+          c: 0xb79cff,
+          sg: ["CHILD", "EDUCATION"],
+          t: "Child <em>Education</em>",
+          h: ["540,224", "children reached"],
+          o: "BFL works on school quality as a whole, not as isolated inputs, through its 5S Model School framework: Sundar (beautiful), Safal (effective), Saksham (capable), Surakshit (safe) and Shala (school).",
+          s: [
+            ["540,224", "children benefitted"],
+            ["~10,000", "digital learning"],
+            ["~30,000", "foundational literacy"],
+            ["26,326", "comprehensive school interventions"],
+            ["1,000", "vocational education"],
+            ["5,453", "scholarships"],
+          ],
+          p: [
+            [
+              "Whole-of-school approach",
+              "Foundational literacy and numeracy, vocational education, mental health, digital learning, school health and scholarships.",
+            ],
+            [
+              "PI JAM Foundation",
+              "Hands-on, problem-solving modules that engaged 10,000 students and built confidence and curiosity.",
+            ],
+          ],
+          q: [
+            "Sanket, Grade 7, Pune",
+            "Once disengaged in class, he became an active problem-solver while building a simple cooler from e-waste, and grew curious about technologies like Raspberry Pi.",
+          ],
+        },
+        {
+          c: 0xff8fa3,
+          sg: ["CHILD", "HEALTH"],
+          t: "Child <em>Health</em>",
+          h: ["35,912", "children supported"],
+          o: "A whole-of-child approach for children under 18 affected by non-communicable diseases: early diagnosis, community screening and stronger hospital capacity, focused on cleft care, Type 1 diabetes, paediatric care, cancer and epilepsy.",
+          s: [
+            ["35,912", "children supported"],
+            ["22,000", "Maha Smiles (with Smile Train India)"],
+            ["5,666", "cancer and epilepsy care"],
+            ["~1,990", "paediatric cardiac care"],
+          ],
+          p: [
+            [
+              "Sweetlings Centre of Excellence",
+              "At Jehangir Hospital, a once-weekly Type 1 diabetes clinic became a six-day multidisciplinary facility with a 24-hour helpline and school outreach.",
+            ],
+            [
+              "Cardiac care: four pillars",
+              "Surgery, screening, capacity building and genomic research.",
+            ],
+            [
+              "Systems, not isolated treatment",
+              "Funding strengthens infrastructure, referral networks and workforce pipelines.",
+            ],
+          ],
+          q: null,
+        },
+        {
+          c: 0x7fd1c7,
+          sg: ["CHILD", "PROTECTION"],
+          t: "Child <em>Protection</em>",
+          h: ["26,072", "children protected"],
+          o: "An integrated community approach shields vulnerable children from trafficking, abuse and labour, combining system strengthening with community-led behaviour change, and now extends to children in conflict with the law.",
+          s: [
+            ["26,072", "children received protection"],
+            ["978", "in institutional care"],
+            ["2,900", "rescue and rehabilitation"],
+            ["21,239", "community programmes"],
+            ["19,374", "reached by child-abuse awareness"],
+          ],
+          p: [
+            [
+              "Two care routes",
+              "Model Child Care Institutions for safety, and non-institutional care for tailored rehabilitation.",
+            ],
+            [
+              "Community model",
+              "Programmes that change behaviour in the community, not only inside institutions.",
+            ],
+          ],
+          q: null,
+        },
+        {
+          c: 0x9ad0ff,
+          sg: ["INCLUSION FOR", "PERSONS WITH DISABILITIES"],
+          t: "Inclusion for <em>Persons with Disabilities</em>",
+          h: ["390,369", "persons supported"],
+          o: "BFL supports intellectual, developmental, physical and locomotor disabilities, with early identification, intervention and counselling, so that people can take part in mainstream society.",
+          s: [
+            ["390,369", "persons with disabilities supported"],
+            ["21,877", "skilled for work"],
+            ["7,920", "trained and placed by Youth4Jobs"],
+          ],
+          p: [
+            [
+              "Where support goes",
+              "Therapies, medical rehabilitation, inclusive education, assistive technology, community programmes, fellowships and scholarships.",
+            ],
+            [
+              "Youth4Jobs Foundation",
+              "Targeted skilling, communication training and placement support for inclusive employment.",
+            ],
+          ],
+          q: [
+            "Hitansh Gehlot, 22, Ajmer",
+            "With profound hearing impairment and a family business that had closed, he trained through Youth4Jobs and now works as an Assistant Team Member at Taksharya Food Works with a stable income and benefits.",
+          ],
+        },
+        {
+          c: 0x8fe08f,
+          sg: ["EMPLOYEE", "VOLUNTEERING"],
+          t: "Employee <em>Volunteering</em>",
+          h: ["536.5", "hours by 435 colleagues"],
+          o: "Volunteering creates shared value for employees, NGO partners and communities, built on two themes: awareness generation and capability building.",
+          s: [
+            ["435", "employees volunteered"],
+            ["536.5", "hours contributed"],
+          ],
+          p: [
+            [
+              "Career guidance",
+              "Sessions for students in Grades 8 to 10 on career paths and informed decisions.",
+            ],
+            [
+              "AI, BFSI and interview readiness",
+              "Learning modules for youth, delivered with internal Learning & Development teams.",
+            ],
+            [
+              "Awareness drives",
+              "Disability inclusion, child safety and the POCSO Act, through inclusive runs, wall-painting and outreach.",
+            ],
+          ],
+          q: null,
+          end: 1,
+        },
+      ];
+      const SP = 30,
+        N = R.length,
+        G = (i) => -i * SP,
+        $ = (id) => document.getElementById(id),
+        hex = (c) => "#" + c.toString(16).padStart(6, "0");
+      // ---------- UI
+      const menu = $("menu"),
+        map = $("map"),
+        panel = $("panel");
+      R.forEach((r, i) => {
+        const a = document.createElement("a");
+        a.innerHTML = "<span>0" + (i + 1) + "</span>" + r.t;
+        a.onclick = () => {
+          menu.classList.remove("open");
+          goTo(i);
+        };
+        menu.appendChild(a);
+        const b = document.createElement("button");
+        b.style.top = ((14 - G(i)) / (14 + N * SP)) * 100 + "%";
+        b.innerHTML = "<span>" + r.sg.join(" ") + "</span><i></i>";
+        b.onclick = () => goTo(i);
+        map.appendChild(b);
+      });
+      $("menuBtn").onclick = () => {
+        menu.classList.add("open");
+        [...menu.children].forEach(
+          (a, i) => (a.style.transitionDelay = i * 0.07 + "s"),
+        );
+      };
+      $("close").onclick = () => menu.classList.remove("open");
+      let started = false,
+        minimised = false,
+        room = -2,
+        tgt = null,
+        tour = false,
+        tourI = 0,
+        tourW = 0;
+      $("enter").onclick = () => {
+        $("intro").classList.add("gone");
+        started = true;
+        setTimeout(() => ($("help").style.opacity = 0), 9000);
+      };
+      $("min").onclick = () => {
+        minimised = !minimised;
+        panel.classList.toggle("min", minimised);
+        $("min").textContent = minimised ? "+" : "–";
+      };
+      $("tourBtn").onclick = () => {
+        tour = !tour;
+        tourI = 0;
+        tourW = 0;
+        tgt = null;
+        $("tourBtn").classList.toggle("on", tour);
+        $("tourBtn").textContent = tour ? "Stop tour" : "Auto-tour";
+      };
+      function goTo(i) {
+        tour = false;
+        $("tourBtn").classList.remove("on");
+        $("tourBtn").textContent = "Auto-tour";
+        tgt = { x: 0, z: G(i) - 8 };
+      }
+      function tabs(i) {
+        const r = R[i],
+          T = [
+            [
+              "Numbers",
+              () =>
+                "<div class=grid>" +
+                r.s
+                  .map(
+                    (s, k) =>
+                      "<div class=st style='animation-delay:" +
+                      k * 0.05 +
+                      "s'><b>" +
+                      s[0] +
+                      "</b><span>" +
+                      s[1] +
+                      "</span></div>",
+                  )
+                  .join("") +
+                "</div>",
+            ],
+            [
+              "Programmes",
+              () =>
+                r.p
+                  .map(
+                    (p) =>
+                      "<div class=it><h4>" +
+                      p[0] +
+                      "</h4><p>" +
+                      p[1] +
+                      "</p></div>",
+                  )
+                  .join(""),
+            ],
+          ];
+        if (r.q)
+          T.push([
+            i ? "Story" : "Vision",
+            () =>
+              "<div class=it><h4>" +
+              r.q[0] +
+              "</h4><p>" +
+              r.q[1] +
+              "</p></div>",
+          ]);
+        $("tabs").innerHTML = "";
+        T.forEach((t, k) => {
+          const b = document.createElement("button");
+          b.textContent = t[0];
+          b.onclick = () => {
+            [...$("tabs").children].forEach((x) => x.classList.remove("on"));
+            b.classList.add("on");
+            $("tc").innerHTML = t[1]();
+            $("pb").scrollTop = 0;
+          };
+          $("tabs").appendChild(b);
+          if (!k) b.click();
+        });
+        if (r.end)
+          ($("tc").insertAdjacentHTML(
+            "afterend",
+            "<a class=lk id=back>Walk back to the start</a> &nbsp; <a class=lk href='" +
+              SRC +
+              "' target=_blank rel=noopener>Read the full report</a>",
+          ),
+            ($("back").onclick = () => goTo(0)));
+      }
+      document.addEventListener("click", () => {});
+      function enterRoom(i) {
+        document.querySelectorAll("#pb>.lk,#pb>a").forEach((e) => e.remove());
+        room = i;
+        [...map.querySelectorAll("button")].forEach((b, k) =>
+          b.classList.toggle("on", k === i),
+        );
+        if (i < 0) {
+          panel.classList.remove("show");
+          return;
+        }
+        const r = R[i];
+        document.documentElement.style.setProperty("--ac", hex(r.c));
+        $("num").textContent = "Room 0" + (i + 1) + " of 0" + N;
+        $("title").innerHTML = r.t;
+        $("desc").textContent = r.o;
+        tabs(i);
+        panel.classList.add("show");
+        const c = $("card");
+        c.innerHTML =
+          "<small>You have entered · Room 0" +
+          (i + 1) +
+          "</small><h3>" +
+          r.t +
+          "</h3>";
+        c.classList.remove("go");
+        void c.offsetWidth;
+        c.classList.add("go");
+      }
+      // ---------- 3D
+      const canvas = $("gl"),
+        W = new THREE.WebGLRenderer({ canvas, antialias: true });
+      W.setPixelRatio(Math.min(devicePixelRatio, 2));
+      const S = new THREE.Scene();
+      S.background = new THREE.Color(0x07060d);
+      S.fog = new THREE.FogExp2(0x07060d, 0.017);
+      const cam = new THREE.PerspectiveCamera(55, 1, 0.1, 300);
+      S.add(
+        new THREE.AmbientLight(0xffffff, 0.5),
+        new THREE.HemisphereLight(0xb79cff, 0x1a1020, 0.5),
+      );
+      function rs() {
+        W.setSize(innerWidth, innerHeight, false);
+        cam.aspect = innerWidth / innerHeight;
+        cam.updateProjectionMatrix();
+      }
+      addEventListener("resize", rs);
+      rs();
+      const redraw = [];
+      function mk(w, h, fn) {
+        const c = document.createElement("canvas");
+        c.width = w;
+        c.height = h;
+        const x = c.getContext("2d"),
+          t = new THREE.CanvasTexture(c),
+          f = () => {
+            fn(x, w, h);
+            t.needsUpdate = true;
+          };
+        f();
+        redraw.push(f);
+        return t;
+      }
+      document.fonts.ready.then(() => redraw.forEach((f) => f()));
+      const SF = '500 64px "Cormorant Garamond",Georgia,serif';
+      function signTex(lines, sub, col) {
+        return mk(580, 400, (x, w, h) => {
+          const g = x.createLinearGradient(0, 0, 0, h);
+          g.addColorStop(0, "#0d0a18");
+          g.addColorStop(1, "#1d1430");
+          x.fillStyle = g;
+          x.fillRect(0, 0, w, h);
+          x.strokeStyle = col;
+          x.lineWidth = 3;
+          x.strokeRect(14, 14, w - 28, h - 28);
+          x.lineWidth = 1;
+          x.strokeRect(24, 24, w - 48, h - 48);
+          x.textAlign = "center";
+          x.fillStyle = col;
+          x.font = "400 22px Inter,sans-serif";
+          x.fillText(sub.split("").join(" "), w / 2, 92);
+          x.fillStyle = "#f4efe6";
+          let fs = lines.some((l) => l.length > 14) ? 44 : 64;
+          x.font = SF.replace("64", fs);
+          lines.forEach((l, k) =>
+            x.fillText(
+              l,
+              w / 2,
+              190 + k * (fs + 10) - ((lines.length - 1) * (fs + 10)) / 2 + 20,
+            ),
+          );
+          x.fillStyle = col;
+          x.fillRect(w / 2 - 40, h - 70, 80, 2);
+        });
+      }
+      function art(col) {
+        return mk(256, 320, (x) => {
+          let g = x.createLinearGradient(0, 0, 0, 320);
+          g.addColorStop(0, "#1a1030");
+          g.addColorStop(0.6, col);
+          g.addColorStop(1, "#1a1030");
+          x.fillStyle = g;
+          x.fillRect(0, 0, 256, 320);
+          x.fillStyle = "#fff4d6";
+          x.beginPath();
+          x.arc(128, 110, 62, 0, 7);
+          x.fill();
+          x.globalCompositeOperation = "destination-out";
+          x.beginPath();
+          x.arc(150, 96, 50, 0, 7);
+          x.fill();
+          x.globalCompositeOperation = "source-over";
+          x.strokeStyle = "#fff";
+          x.globalAlpha = 0.4;
+          for (let i = -8; i <= 8; i++) {
+            x.beginPath();
+            x.moveTo(128, 215);
+            x.lineTo(128 + i * 40, 320);
+            x.stroke();
+          }
+          for (let j = 0; j < 7; j++) {
+            x.beginPath();
+            x.moveTo(0, 215 + j * j * 2.6);
+            x.lineTo(256, 215 + j * j * 2.6);
+            x.stroke();
+          }
+          x.globalAlpha = 1;
+          x.fillStyle = "#07060d";
+          x.beginPath();
+          x.arc(128, 200, 26, Math.PI, 0);
+          x.fill();
+          x.fillRect(122, 172, 12, 28);
+          x.beginPath();
+          x.arc(128, 166, 7, 0, 7);
+          x.fill();
+        });
+      }
+      function plaque(big, small, col) {
+        return mk(360, 440, (x, w, h) => {
+          x.fillStyle = "#0d0a18";
+          x.fillRect(0, 0, w, h);
+          x.textAlign = "center";
+          x.fillStyle = col;
+          x.font = "400 20px Inter,sans-serif";
+          x.fillText("FY2026", w / 2, 90);
+          x.fillStyle = "#f4efe6";
+          x.font =
+            "500 " +
+            (big.length > 8 ? 58 : 76) +
+            'px "Cormorant Garamond",Georgia,serif';
+          x.fillText(big, w / 2, 230);
+          x.fillStyle = "#b9b2a3";
+          x.font = "300 24px Inter,sans-serif";
+          x.fillText(small, w / 2, 290, w - 50);
+          x.fillStyle = col;
+          x.fillRect(w / 2 - 30, 340, 60, 2);
+        });
+      }
+      const gold = new THREE.MeshStandardMaterial({
+          color: 0xe8c27a,
+          metalness: 0.9,
+          roughness: 0.25,
+        }),
+        wallM = new THREE.MeshStandardMaterial({
+          color: 0x17102a,
+          roughness: 0.9,
+        });
+      const ft = mk(128, 128, (x) => {
+        x.fillStyle = "#120d1c";
+        x.fillRect(0, 0, 128, 128);
+        x.fillStyle = "#1c1429";
+        x.fillRect(0, 0, 64, 64);
+        x.fillRect(64, 64, 64, 64);
+        x.strokeStyle = "#e8c27a33";
+        x.strokeRect(0, 0, 128, 128);
+      });
+      ft.wrapS = ft.wrapT = THREE.RepeatWrapping;
+      const END = -N * SP,
+        FL = 24 - END + 6,
+        FC = (24 + END - 6) / 2;
+      ft.repeat.set(8, FL / 2);
+      const fl = new THREE.Mesh(
+        new THREE.PlaneGeometry(16, FL),
+        new THREE.MeshStandardMaterial({
+          map: ft,
+          roughness: 0.35,
+          metalness: 0.4,
+        }),
+      );
+      fl.rotation.x = -Math.PI / 2;
+      fl.position.z = FC;
+      S.add(fl);
+      const box = (w, h, d, m, x, y, z, p = S) => {
+        const o = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), m);
+        o.position.set(x, y, z);
+        p.add(o);
+        return o;
+      };
+      [-8, 8].forEach((x) => box(0.4, 11, FL, wallM, x, 5.5, FC));
+      box(16, 11, 0.6, wallM, 0, 5.5, END);
+      const endSign = new THREE.Mesh(
+        new THREE.PlaneGeometry(5.8, 4),
+        new THREE.MeshBasicMaterial({
+          map: signTex(
+            ["THANK YOU FOR", "WALKING WITH US"],
+            "BAJAJ FINANCE CSR",
+            "#e8c27a",
+          ),
+        }),
+      );
+      endSign.position.set(0, 5, END + 0.35);
+      S.add(endSign);
+      const spin = [],
+        float = [],
+        frames = [],
+        gates = [],
+        dark = new THREE.MeshStandardMaterial({
+          color: 0x2a1d10,
+          metalness: 0.6,
+          roughness: 0.4,
+        });
+      function frame(tex, w, h, x, y, z, ry) {
+        const g = new THREE.Group();
+        box(w + 0.6, h + 0.6, 0.25, gold, 0, 0, 0, g);
+        const p = new THREE.Mesh(
+          new THREE.PlaneGeometry(w, h),
+          new THREE.MeshBasicMaterial({ map: tex }),
+        );
+        p.position.z = 0.14;
+        g.add(p);
+        g.position.set(x, y, z);
+        g.rotation.y = ry;
+        S.add(g);
+        frames.push(g);
+      }
+      const GEO = [
+        () => new THREE.TorusKnotGeometry(1.3, 0.38, 100, 14),
+        () => new THREE.OctahedronGeometry(1.6),
+        () => new THREE.IcosahedronGeometry(1.5, 1),
+        () => new THREE.DodecahedronGeometry(1.5),
+        () => new THREE.TorusGeometry(1.4, 0.5, 16, 40),
+        () => new THREE.ConeGeometry(1.3, 3, 6),
+        () => new THREE.SphereGeometry(1.4, 24, 24),
+      ];
+      R.forEach((r, i) => {
+        const z = G(i),
+          c = r.c,
+          hc = hex(c);
+        // gate
+        const g = new THREE.Group();
+        g.position.z = z;
+        S.add(g);
+        [-5.45, 5.45].forEach((x) => box(5.1, 11, 0.6, wallM, x, 5.5, 0, g));
+        box(5.8, 4, 0.6, wallM, 0, 9, 0, g);
+        [-2.95, 2.95].forEach((x) => box(0.2, 7, 0.7, gold, x, 3.5, 0, g));
+        box(6.1, 0.2, 0.7, gold, 0, 7, 0, g);
+        box(
+          5.8,
+          0.08,
+          0.1,
+          new THREE.MeshBasicMaterial({ color: c }),
+          0,
+          6.85,
+          0.4,
+          g,
+        );
+        const sp = new THREE.Mesh(
+          new THREE.PlaneGeometry(5.6, 3.8),
+          new THREE.MeshBasicMaterial({
+            map: signTex(r.sg, "ROOM 0" + (i + 1), hc),
+          }),
+        );
+        sp.position.set(0, 9, 0.32);
+        g.add(sp);
+        const dl = box(2.9, 7, 0.3, dark, -1.45, 3.5, 0, g),
+          dr = box(2.9, 7, 0.3, dark, 1.45, 3.5, 0, g);
+        gates.push({ z, dl, dr, o: 0 });
+        // room dressing
+        const L = new THREE.PointLight(c, 1.5, 36);
+        L.position.set(0, 7, z - 12);
+        S.add(L);
+        frame(art(hc), 3.6, 4.6, -7.7, 5, z - 21, Math.PI / 2);
+        frame(
+          plaque(r.h[0], r.h[1], hc),
+          3.2,
+          4,
+          7.7,
+          4.6,
+          z - 9,
+          -Math.PI / 2,
+        );
+        const m = new THREE.MeshStandardMaterial({
+            color: c,
+            metalness: 0.7,
+            roughness: 0.2,
+            emissive: c,
+            emissiveIntensity: 0.25,
+          }),
+          cg = new THREE.Group();
+        cg.add(
+          new THREE.Mesh(GEO[i % 7](), m),
+          new THREE.Mesh(
+            GEO[i % 7](),
+            new THREE.MeshBasicMaterial({
+              color: c,
+              wireframe: true,
+              transparent: true,
+              opacity: 0.35,
+            }),
+          ),
+        );
+        cg.children[1].scale.setScalar(1.5);
+        const orb = new THREE.Group();
+        for (let k = 0; k < 6; k++) {
+          const s = new THREE.Mesh(
+            new THREE.SphereGeometry(0.14, 12, 12),
+            new THREE.MeshBasicMaterial({ color: 0xfff4d6 }),
+          );
+          const a = (k / 6) * 6.28;
+          s.position.set(
+            Math.cos(a) * 2.6,
+            Math.sin(k * 2) * 0.6,
+            Math.sin(a) * 2.6,
+          );
+          orb.add(s);
+        }
+        cg.add(orb);
+        cg.position.set(-4.6, 3.8, z - 13);
+        S.add(cg);
+        spin.push(cg.children[0], cg.children[1]);
+        spin.push({ o: orb, y: 1 });
+        float.push({ o: cg, s: i });
+      });
+      const moon = new THREE.Mesh(
+        new THREE.SphereGeometry(18, 48, 48),
+        new THREE.MeshBasicMaterial({ color: 0xf6e3b4 }),
+      );
+      moon.position.set(30, 40, END - 120);
+      S.add(moon);
+      const pa = [];
+      for (let i = 0; i < 1200; i++)
+        pa.push(
+          (Math.random() - 0.5) * 60,
+          Math.random() * 22,
+          24 - Math.random() * (FL + 10),
+        );
+      const pg = new THREE.BufferGeometry();
+      pg.setAttribute("position", new THREE.Float32BufferAttribute(pa, 3));
+      const stars = new THREE.Points(
+        pg,
+        new THREE.PointsMaterial({
+          color: 0xe8c27a,
+          size: 0.12,
+          transparent: true,
+          opacity: 0.8,
+        }),
+      );
+      S.add(stars);
+      // traveller
+      const suit = new THREE.MeshStandardMaterial({
+          color: 0x2a2150,
+          roughness: 0.5,
+        }),
+        skin = new THREE.MeshStandardMaterial({
+          color: 0xd9a77f,
+          roughness: 0.6,
+        }),
+        man = new THREE.Group(),
+        Lm = {};
+      function limb(w, h, m, x, y) {
+        const p = new THREE.Group();
+        p.position.set(x, y, 0);
+        const o = new THREE.Mesh(new THREE.BoxGeometry(w, h, w), m);
+        o.position.y = -h / 2;
+        p.add(o);
+        man.add(p);
+        return p;
+      }
+      const torso = box(0.9, 1.2, 0.5, suit, 0, 2.3, 0, man);
+      box(0.95, 0.14, 0.55, gold, 0, 2.55, 0, man).rotation.z = 0.4;
+      const head = new THREE.Mesh(new THREE.SphereGeometry(0.34, 24, 24), skin);
+      head.position.y = 3.25;
+      man.add(head);
+      box(
+        0.4,
+        0.1,
+        0.1,
+        new THREE.MeshBasicMaterial({ color: 0x111111 }),
+        0,
+        3.3,
+        -0.3,
+        man,
+      );
+      Lm.la = limb(0.26, 1.05, suit, -0.62, 2.85);
+      Lm.ra = limb(0.26, 1.05, suit, 0.62, 2.85);
+      Lm.ll = limb(0.34, 1.7, suit, -0.24, 1.7);
+      Lm.rl = limb(0.34, 1.7, suit, 0.24, 1.7);
+      const sh = new THREE.Mesh(
+        new THREE.CircleGeometry(0.8, 24),
+        new THREE.MeshBasicMaterial({
+          color: 0,
+          transparent: true,
+          opacity: 0.5,
+        }),
+      );
+      sh.rotation.x = -Math.PI / 2;
+      sh.position.y = 0.02;
+      man.add(sh);
+      man.scale.setScalar(1.1);
+      S.add(man);
+      // ---------- input
+      const K = {},
+        pad = {};
+      let yaw = 0,
+        pit = 0.3,
+        drag = null,
+        px = 0,
+        pz = 14,
+        phase = 0,
+        vx = 0,
+        vy = 0,
+        hd = 0;
+      addEventListener("keydown", (e) => {
+        K[e.key.toLowerCase()] = 1;
+        if (e.key.startsWith("Arrow")) e.preventDefault();
+      });
+      addEventListener("keyup", (e) => (K[e.key.toLowerCase()] = 0));
+      document.querySelectorAll("#pad button").forEach((b) => {
+        const k = b.dataset.k;
+        b.onpointerdown = (e) => {
+          e.preventDefault();
+          pad[k] = 1;
+        };
+        ["pointerup", "pointerleave", "pointercancel"].forEach((ev) =>
+          b.addEventListener(ev, () => (pad[k] = 0)),
+        );
+      });
+      canvas.onpointerdown = (e) => {
+        drag = { x: e.clientX, y: e.clientY };
+        canvas.setPointerCapture(e.pointerId);
+        canvas.style.cursor = "grabbing";
+      };
+      canvas.onpointermove = (e) => {
+        if (!drag) return;
+        yaw += (e.clientX - drag.x) * 0.006;
+        pit = Math.max(0.05, Math.min(0.9, pit + (e.clientY - drag.y) * 0.004));
+        drag = { x: e.clientX, y: e.clientY };
+      };
+      canvas.onpointerup = () => {
+        drag = null;
+        canvas.style.cursor = "grab";
+      };
+      canvas.addEventListener(
+        "wheel",
+        (e) => {
+          if (started) {
+            tgt = null;
+            K.wheel = -Math.sign(e.deltaY) * 0.6;
+            clearTimeout(K.wt);
+            K.wt = setTimeout(() => (K.wheel = 0), 120);
+          }
+        },
+        { passive: true },
+      );
+      const wrap = (a) => Math.atan2(Math.sin(a), Math.cos(a));
+      function zone(z) {
+        const u = -z - 3;
+        if (u < 0) return { i: -1, n: z < 18 ? 0 : -1 };
+        const i = Math.floor(u / SP);
+        if (i >= N) return { i: N - 1, n: -1 };
+        const rem = u - i * SP;
+        if (i < N - 1 && rem > SP - 12) return { i: -1, n: i + 1 };
+        return { i, n: -1 };
+      }
+      const clock = new THREE.Clock(),
+        chip = $("chip");
+      let chipN = -9;
+      function tick() {
+        requestAnimationFrame(tick);
+        const dt = Math.min(clock.getDelta(), 0.05),
+          t = clock.elapsedTime;
+        let iz = 0,
+          tr = 0;
+        if (started) {
+          if (K.w || K.arrowup || pad.u) iz += 1;
+          if (K.s || K.arrowdown || pad.d) iz -= 1;
+          if (K.wheel) iz += K.wheel;
+          if (K.a || K.arrowleft || pad.l) tr += 1;
+          if (K.d || K.arrowright || pad.r) tr -= 1;
+          if (Math.abs(iz) > 0.01) {
+            tgt = null;
+            if (tour) {
+              tour = false;
+              $("tourBtn").classList.remove("on");
+              $("tourBtn").textContent = "Auto-tour";
+            }
+          }
+          yaw += tr * 1.9 * dt;
+          if (tour && !tgt) {
+            if (tourW <= 0) {
+              if (tourI >= N) {
+                tour = false;
+                $("tourBtn").classList.remove("on");
+                $("tourBtn").textContent = "Auto-tour";
+              } else {
+                tgt = { x: 0, z: G(tourI++) - 8 };
+                tourW = 8;
+              }
+            } else tourW -= dt;
+          }
+        }
+        let mx = -Math.sin(yaw) * iz,
+          mz = -Math.cos(yaw) * iz,
+          auto = false;
+        if (tgt && started) {
+          const dz = tgt.z - pz;
+          if (Math.abs(px) > 0.5 && Math.abs(dz) > 1.5) {
+            mx = -Math.sign(px);
+            mz = 0;
+          } else if (Math.abs(dz) > 0.5) {
+            mx = 0;
+            mz = Math.sign(dz);
+          } else {
+            tgt = null;
+            mx = mz = 0;
+          }
+          auto = !!(mx || mz);
+          if (auto) {
+            const d = wrap(Math.atan2(-mx, -mz) - yaw);
+            yaw += d * Math.min(1, dt * 1.6);
+          }
+        }
+        const mv = Math.hypot(mx, mz);
+        if (mv > 0.01) {
+          const sp = (K.shift ? 9 : 5.5) * (auto ? 1.1 : 1) * Math.min(1, mv);
+          let nx = px + (mx / mv) * sp * dt,
+            nz = pz + (mz / mv) * sp * dt;
+          gates.forEach((g) => {
+            if ((pz - g.z) * (nz - g.z) <= 0 && Math.abs(nx) > 2.5) nz = pz;
+          });
+          px = Math.max(-7, Math.min(7, nx));
+          pz = Math.max(END + 1.5, Math.min(22, nz));
+          phase += sp * dt * 1.7;
+          hd += wrap(Math.atan2(-mx, -mz) - hd) * Math.min(1, dt * 10);
+        }
+        const k = Math.min(mv, 1) * (mv > 0.01 ? 1 : 0),
+          sw = Math.sin(phase) * 0.8 * k;
+        Lm.la.rotation.x = sw;
+        Lm.ra.rotation.x = -sw;
+        Lm.ll.rotation.x = -sw;
+        Lm.rl.rotation.x = sw;
+        man.position.set(px, Math.abs(Math.sin(phase)) * 0.08 * k, pz);
+        man.rotation.y = hd;
+        torso.rotation.y = Math.sin(phase) * 0.12 * k;
+        // doors
+        gates.forEach((g) => {
+          const to = Math.abs(pz - g.z) < 13 ? 1 : 0;
+          g.o += (to - g.o) * Math.min(1, dt * 2.5);
+          g.dl.position.x = -1.45 - 2.9 * g.o;
+          g.dr.position.x = 1.45 + 2.9 * g.o;
+        });
+        // zones
+        const zn = zone(pz);
+        if (started && zn.i !== room) enterRoom(zn.i);
+        if (zn.n !== chipN) {
+          chipN = zn.n;
+          if (zn.n >= 0) {
+            chip.innerHTML = "Next gate · <b>" + R[zn.n].sg.join(" ") + "</b>";
+            chip.classList.add("show");
+          } else chip.classList.remove("show");
+        }
+        $("me").style.top =
+          Math.max(0, Math.min(100, ((14 - pz) / (14 + N * SP)) * 100)) + "%";
+        // camera
+        const D = 7.6,
+          cp = Math.cos(pit),
+          cx = Math.max(-7.6, Math.min(7.6, px + Math.sin(yaw) * cp * D)),
+          cz = pz + Math.cos(yaw) * cp * D;
+        cam.position.set(cx, 2.4 + Math.sin(pit) * D, cz);
+        cam.lookAt(px, 2.3, pz);
+        const open = room >= 0 && started && !minimised,
+          mob = innerWidth < 800;
+        vx += ((open && !mob ? -0.17 : 0) - vx) * 0.06;
+        vy += ((open && mob ? 0.17 : 0) - vy) * 0.06;
+        cam.setViewOffset(
+          innerWidth,
+          innerHeight,
+          vx * innerWidth,
+          vy * innerHeight,
+          innerWidth,
+          innerHeight,
+        );
+        spin.forEach((o, i) => {
+          const q = o.o || o;
+          q.rotation.y += 0.005 + i * 0.0003;
+        });
+        float.forEach(
+          (f) => (f.o.position.y = 3.8 + Math.sin(t * 0.9 + f.s) * 0.5),
+        );
+        frames.forEach(
+          (f, i) => (f.rotation.x = Math.sin(t * 0.7 + i) * 0.012),
+        );
+        stars.position.y = Math.sin(t * 0.3) * 0.4;
+        W.render(S, cam);
+      }
+      enterRoom(-1);
+      tick();
+    </script>
+  </body>
+</html>

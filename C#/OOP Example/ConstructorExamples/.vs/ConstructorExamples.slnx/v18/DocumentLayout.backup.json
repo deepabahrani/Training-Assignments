@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\ConstructorExamples\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E4F807D4-7212-4E7F-855F-A5FA255BCAE7}|ConstructorExamples\\ConstructorExamples.csproj|c:\\users\\hp\\desktop\\.net\\c#\\oop example\\constructorexamples\\constructorexamples\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4F807D4-7212-4E7F-855F-A5FA255BCAE7}|ConstructorExamples\\ConstructorExamples.csproj|solutionrelative:constructorexamples\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4F807D4-7212-4E7F-855F-A5FA255BCAE7}|ConstructorExamples\\ConstructorExamples.csproj|c:\\users\\hp\\desktop\\.net\\c#\\oop example\\constructorexamples\\constructorexamples\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4F807D4-7212-4E7F-855F-A5FA255BCAE7}|ConstructorExamples\\ConstructorExamples.csproj|solutionrelative:constructorexamples\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Person.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\ConstructorExamples\\ConstructorExamples\\Person.cs",
+              "RelativeDocumentMoniker": "ConstructorExamples\\Person.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\ConstructorExamples\\ConstructorExamples\\Person.cs*",
+              "RelativeToolTip": "ConstructorExamples\\Person.cs*",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAIwDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-13T08:56:20.464Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\ConstructorExamples\\ConstructorExamples\\Program.cs",
+              "RelativeDocumentMoniker": "ConstructorExamples\\Program.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\ConstructorExamples\\ConstructorExamples\\Program.cs*",
+              "RelativeToolTip": "ConstructorExamples\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-13T08:54:52.659Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

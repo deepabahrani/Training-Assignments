@@ -1,0 +1,29 @@
+@model Product
+<article class="product-card">
+    <a class="product-image" asp-area="Products" asp-controller="Home" asp-action="Details" asp-route-id="@Model.ProductId">
+        <img src="@Url.ImageUrl(Model.Picture)" alt="@Model.ProductName" loading="lazy" />
+        @if (Model.Discount > 0 && Model.InStock)
+        {
+            <span class="sale-badge">@Model.Discount% off</span>
+        }
+        @if (!Model.InStock)
+        {
+            <span class="stock-badge">Sold out</span>
+        }
+    </a>
+    <div class="product-info">
+        <div class="product-category">@(Model.Category?.CategoryName) · @Model.Gender</div>
+        <h3><a asp-area="Products" asp-controller="Home" asp-action="Details" asp-route-id="@Model.ProductId">@Model.ProductName</a></h3>
+        <div class="rating-line"><span class="stars">@StoreFormat.Stars(Model.Rating)</span><span>@Model.Rating.ToString("0.0") <small>(@Model.ReviewCount)</small></span></div>
+        <div class="price-line">
+            <strong>@StoreFormat.Price(Model.DiscountedPrice)</strong>
+            @if (Model.Discount > 0)
+            {
+                <del>@StoreFormat.Price(Model.UnitPrice)</del>
+            }
+        </div>
+        <button class="add-button" type="button" data-add-to-cart="@Model.ProductId" disabled="@(!Model.InStock)">
+            @(Model.InStock ? "Add to bag" : "Sold out")
+        </button>
+    </div>
+</article>

@@ -1,0 +1,12 @@
+C:\Users\hp\Downloads\BankingManagementSystem\BankingManagementSystem\Banking.Entities\bin\Debug\net10.0\Banking.Entities.deps.json
+C:\Users\hp\Downloads\BankingManagementSystem\BankingManagementSystem\Banking.Entities\bin\Debug\net10.0\Banking.Entities.dll
+C:\Users\hp\Downloads\BankingManagementSystem\BankingManagementSystem\Banking.Entities\bin\Debug\net10.0\Banking.Entities.pdb
+C:\Users\hp\Downloads\BankingManagementSystem\BankingManagementSystem\Banking.Entities\obj\Debug\net10.0\Banking.Entities.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Downloads\BankingManagementSystem\BankingManagementSystem\Banking.Entities\obj\Debug\net10.0\Banking.Entities.AssemblyInfoInputs.cache
+C:\Users\hp\Downloads\BankingManagementSystem\BankingManagementSystem\Banking.Entities\obj\Debug\net10.0\Banking.Entities.AssemblyInfo.cs
+C:\Users\hp\Downloads\BankingManagementSystem\BankingManagementSystem\Banking.Entities\obj\Debug\net10.0\Banking.Entities.csproj.CoreCompileInputs.cache
+C:\Users\hp\Downloads\BankingManagementSystem\BankingManagementSystem\Banking.Entities\obj\Debug\net10.0\Banking.Entities.dll
+C:\Users\hp\Downloads\BankingManagementSystem\BankingManagementSystem\Banking.Entities\obj\Debug\net10.0\refint\Banking.Entities.dll
+C:\Users\hp\Downloads\BankingManagementSystem\BankingManagementSystem\Banking.Entities\obj\Debug\net10.0\Banking.Entities.pdb
+C:\Users\hp\Downloads\BankingManagementSystem\BankingManagementSystem\Banking.Entities\obj\Debug\net10.0\ref\Banking.Entities.dll
+C:\Users\hp\Downloads\BankingManagementSystem\BankingManagementSystem\Banking.Entities\obj\Debug\net10.0\Banking..C2B52C05.Up2Date

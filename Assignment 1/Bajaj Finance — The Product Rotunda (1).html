@@ -1,0 +1,3211 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Bajaj Finance — The Product Rotunda</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;1,400&family=Inter:wght@300;400;500;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #050912;
+        --ink: #f2f5fb;
+        --mute: #a9b4c8;
+        --gold: #e8c27a;
+        --blue: #005dac;
+        --ac: #e8c27a;
+        --serif: "Cormorant Garamond", Georgia, serif;
+        --sans: Inter, system-ui, sans-serif;
+        color-scheme: dark;
+        box-sizing: border-box;
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html,
+      body {
+        height: 100%;
+        overflow: hidden;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: var(--sans);
+        -webkit-user-select: none;
+        user-select: none;
+      }
+      canvas#gl {
+        position: fixed;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        display: block;
+        touch-action: none;
+        cursor: grab;
+      }
+      [data-lg] svg,
+      [data-mk] svg {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 10;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 8px;
+        padding: calc(env(safe-area-inset-top, 0px) + 10px) 16px 12px;
+        background: linear-gradient(#050912ee, transparent);
+        pointer-events: none;
+      }
+      header > * {
+        pointer-events: auto;
+      }
+      .hlogo {
+        width: 112px;
+        flex: none;
+        filter: drop-shadow(0 2px 10px #005dac88);
+      }
+      .nav {
+        display: flex;
+        gap: 6px;
+        flex-wrap: nowrap;
+        justify-content: flex-end;
+      }
+      .btn {
+        background: #050912bb;
+        border: 1px solid #e8c27a66;
+        color: var(--ink);
+        padding: 8px 14px;
+        border-radius: 40px;
+        font: 400 10px var(--sans);
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        cursor: pointer;
+        transition: 0.35s;
+        white-space: nowrap;
+      }
+      .btn:hover,
+      .btn.on {
+        background: var(--gold);
+        color: #111;
+      }
+      #menu {
+        position: fixed;
+        inset: 0;
+        z-index: 20;
+        background: radial-gradient(circle at 70% 30%, #0d3a72, #050912 70%);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: 0 8vw;
+        clip-path: circle(0% at 100% 0);
+        transition: clip-path 0.9s cubic-bezier(0.7, 0, 0.2, 1);
+        overflow: auto;
+      }
+      #menu.open {
+        clip-path: circle(150% at 100% 0);
+      }
+      #menu a {
+        font: 300 clamp(22px, 4.4vw, 44px) var(--serif);
+        padding: 5px 0;
+        border-bottom: 1px solid #ffffff14;
+        display: flex;
+        gap: 20px;
+        align-items: baseline;
+        opacity: 0;
+        transform: translateY(24px);
+        transition: 0.6s;
+        cursor: pointer;
+      }
+      #menu.open a {
+        opacity: 1;
+        transform: none;
+      }
+      #menu a:hover {
+        color: var(--gold);
+        padding-left: 14px;
+      }
+      #menu a span {
+        font: 400 10px var(--sans);
+        letter-spacing: 0.3em;
+        color: var(--gold);
+      }
+      #close {
+        position: absolute;
+        top: calc(env(safe-area-inset-top, 0px) + 16px);
+        right: 18px;
+        background: none;
+        border: 0;
+        color: var(--ink);
+        font: 400 10px var(--sans);
+        letter-spacing: 0.25em;
+        text-transform: uppercase;
+        cursor: pointer;
+      }
+      #panel {
+        position: fixed;
+        left: 3vw;
+        top: 76px;
+        bottom: 4vh;
+        width: min(390px, 92vw);
+        z-index: 6;
+        display: flex;
+        flex-direction: column;
+        border: 1px solid #e8c27a44;
+        background: #08101ed9;
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
+        opacity: 0;
+        transform: translateX(-30px);
+        pointer-events: none;
+        transition: 0.8s cubic-bezier(0.2, 0.8, 0.2, 1);
+      }
+      #panel.show {
+        opacity: 1;
+        transform: none;
+        pointer-events: auto;
+      }
+      .hd {
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+        padding: 18px 20px 8px;
+      }
+      #num {
+        font-size: 10px;
+        letter-spacing: 0.3em;
+        color: var(--ac);
+        text-transform: uppercase;
+      }
+      #title {
+        font: 300 clamp(26px, 3.2vw, 38px)/1.05 var(--serif);
+        margin-top: 6px;
+      }
+      #min {
+        background: none;
+        border: 1px solid #ffffff33;
+        color: var(--ink);
+        width: 30px;
+        height: 30px;
+        border-radius: 50%;
+        cursor: pointer;
+        flex: none;
+      }
+      #pb {
+        overflow: auto;
+        padding: 0 20px 18px;
+        -webkit-user-select: text;
+        user-select: text;
+        overscroll-behavior: contain;
+      }
+      #tag {
+        font: italic 400 18px var(--serif);
+        color: var(--ac);
+        margin: 2px 0 10px;
+      }
+      #tabs {
+        display: flex;
+        gap: 5px;
+        margin-bottom: 12px;
+        position: sticky;
+        top: 0;
+        background: #08101e;
+        padding: 6px 0;
+        z-index: 2;
+      }
+      #tabs button {
+        flex: 1;
+        background: none;
+        border: 1px solid #ffffff22;
+        color: var(--mute);
+        padding: 8px 2px;
+        font: 400 9px var(--sans);
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        cursor: pointer;
+        border-radius: 30px;
+        transition: 0.3s;
+      }
+      #tabs button.on {
+        background: var(--ac);
+        color: #111;
+        border-color: var(--ac);
+      }
+      #tc p {
+        font-size: 13px;
+        line-height: 1.75;
+        color: var(--mute);
+        font-weight: 300;
+        margin-bottom: 12px;
+      }
+      .big {
+        border: 1px solid #ffffff1c;
+        padding: 12px 14px;
+        margin: 6px 0 12px;
+      }
+      .big b {
+        display: block;
+        font: 300 32px var(--serif);
+        color: var(--ac);
+      }
+      .big span {
+        font-size: 11px;
+        color: var(--mute);
+      }
+      .it {
+        border-left: 2px solid var(--ac);
+        padding: 3px 0 3px 12px;
+        margin-bottom: 11px;
+        font-size: 13px;
+        line-height: 1.6;
+        font-weight: 300;
+        animation: rise 0.6s both;
+      }
+      @keyframes rise {
+        from {
+          opacity: 0;
+          transform: translateY(14px);
+        }
+        to {
+          opacity: 1;
+          transform: none;
+        }
+      }
+      .sl {
+        margin-bottom: 12px;
+      }
+      .sl label {
+        display: flex;
+        justify-content: space-between;
+        font-size: 11px;
+        color: var(--mute);
+        margin-bottom: 5px;
+      }
+      .sl label b {
+        color: var(--ink);
+        font-weight: 500;
+      }
+      input[type="range"] {
+        width: 100%;
+        accent-color: var(--ac);
+        touch-action: pan-y;
+      }
+      .lk {
+        display: inline-block;
+        margin: 6px 16px 0 0;
+        color: var(--ac);
+        font-size: 10px;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        cursor: pointer;
+        text-decoration: none;
+        border-bottom: 1px solid var(--ac);
+      }
+      .fine {
+        font-size: 9.5px;
+        color: #a9b4c8aa;
+        line-height: 1.6;
+        margin-top: 12px;
+      }
+      #chip {
+        position: fixed;
+        top: calc(env(safe-area-inset-top, 0px) + 66px);
+        left: 50%;
+        transform: translate(-50%, -14px);
+        z-index: 6;
+        padding: 10px 20px;
+        border: 1px solid #e8c27a66;
+        border-radius: 30px;
+        background: #050912e6;
+        font-size: 11px;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        opacity: 0;
+        transition: 0.6s;
+        max-width: 92vw;
+        text-align: center;
+        pointer-events: none;
+      }
+      #chip.show {
+        opacity: 1;
+        transform: translate(-50%, 0);
+      }
+      #chip b {
+        color: var(--ac);
+        font-weight: 500;
+      }
+      #card {
+        position: fixed;
+        inset: 0;
+        z-index: 7;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        padding: 20px;
+        pointer-events: none;
+        opacity: 0;
+      }
+      #card.go {
+        animation: cardA 3.4s ease both;
+      }
+      @keyframes cardA {
+        0% {
+          opacity: 0;
+          letter-spacing: 0.3em;
+        }
+        25%,
+        70% {
+          opacity: 1;
+        }
+        100% {
+          opacity: 0;
+          letter-spacing: 0;
+        }
+      }
+      #card small {
+        font-size: 11px;
+        letter-spacing: 0.4em;
+        color: var(--ac);
+        text-transform: uppercase;
+      }
+      #card h3 {
+        font: 300 clamp(32px, 7vw, 76px)/1.05 var(--serif);
+        margin-top: 10px;
+        text-shadow: 0 2px 30px #000;
+      }
+      #map {
+        position: fixed;
+        right: 14px;
+        bottom: calc(env(safe-area-inset-bottom, 0px) + 62px);
+        width: clamp(96px, 14vw, 136px);
+        aspect-ratio: 1;
+        z-index: 6;
+        border-radius: 50%;
+        background: #050912bb;
+        border: 1px solid #ffffff22;
+      }
+      #map svg {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+      }
+      #map button {
+        position: absolute;
+        width: 17px;
+        height: 17px;
+        transform: translate(-50%, -50%);
+        border-radius: 50%;
+        border: 1px solid var(--gold);
+        background: #050912;
+        cursor: pointer;
+        padding: 0;
+        transition: 0.3s;
+        color: var(--gold);
+        font: 500 8px var(--sans);
+      }
+      #map button.on {
+        background: var(--ac);
+        color: #111;
+        box-shadow: 0 0 12px var(--ac);
+      }
+      #me {
+        position: absolute;
+        width: 9px;
+        height: 9px;
+        transform: translate(-50%, -50%);
+        border-radius: 50%;
+        background: #fff;
+        box-shadow: 0 0 12px #fff;
+      }
+      #pad {
+        position: fixed;
+        left: 14px;
+        bottom: calc(env(safe-area-inset-bottom, 0px) + 16px);
+        z-index: 8;
+        display: none;
+        grid-template-columns: repeat(3, 48px);
+        grid-template-rows: repeat(2, 48px);
+        gap: 6px;
+      }
+      #pad button {
+        background: #050912cc;
+        border: 1px solid #e8c27a66;
+        color: var(--ink);
+        border-radius: 50%;
+        font-size: 16px;
+        touch-action: none;
+      }
+      #pad .u {
+        grid-column: 2;
+      }
+      #help {
+        position: fixed;
+        bottom: calc(env(safe-area-inset-bottom, 0px) + 16px);
+        left: 50%;
+        transform: translateX(-50%);
+        z-index: 5;
+        font-size: 10px;
+        letter-spacing: 0.1em;
+        color: var(--mute);
+        background: #050912aa;
+        padding: 10px 18px;
+        border-radius: 30px;
+        border: 1px solid #ffffff1a;
+        transition: opacity 1s;
+        pointer-events: none;
+        white-space: nowrap;
+        opacity: 0;
+      }
+      kbd {
+        border: 1px solid #ffffff44;
+        border-radius: 4px;
+        padding: 1px 6px;
+        margin: 0 2px;
+        color: var(--ink);
+      }
+      #vig {
+        position: fixed;
+        inset: 0;
+        z-index: 3;
+        pointer-events: none;
+        background: radial-gradient(
+          ellipse at 50% 45%,
+          transparent 52%,
+          rgba(2, 5, 12, 0.62) 100%
+        );
+      }
+      #flash {
+        position: fixed;
+        inset: 0;
+        z-index: 40;
+        background: radial-gradient(
+          circle at 50% 50%,
+          #fff 0%,
+          #bfe0ff 35%,
+          #2f7fd6 80%
+        );
+        opacity: 0;
+        pointer-events: none;
+      }
+      #flash.go {
+        animation: fl 1.9s ease both;
+      }
+      @keyframes fl {
+        0% {
+          opacity: 0;
+        }
+        28% {
+          opacity: 1;
+        }
+        52% {
+          opacity: 1;
+        }
+        100% {
+          opacity: 0;
+        }
+      }
+      /* intro */
+      #intro {
+        position: fixed;
+        inset: 0;
+        z-index: 30;
+        background: radial-gradient(circle at 50% 52%, #0d2f63, #050912 72%);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 18px 16px 26px;
+        transition:
+          opacity 0.5s,
+          visibility 0.5s;
+        overflow: auto;
+        perspective: 1400px;
+        --p: 0;
+      }
+      #intro.gone {
+        opacity: 0;
+        visibility: hidden;
+      }
+      #ic {
+        position: fixed;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        z-index: -1;
+        pointer-events: none;
+      }
+      .col {
+        margin: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+      }
+      .info {
+        transition: opacity 0.7s;
+      }
+      #intro.open .info {
+        opacity: 0;
+      }
+      .eyebrow {
+        font-size: 10px;
+        letter-spacing: 0.42em;
+        color: var(--gold);
+        text-transform: uppercase;
+        margin-bottom: 10px;
+        animation: fadeIn 1.2s both;
+      }
+      #intro h1 {
+        font: 300 clamp(30px, 5.2vw, 60px)/1.04 var(--serif);
+        animation: fadeIn 1.2s 0.2s both;
+      }
+      #intro h1 em {
+        display: block;
+        color: var(--gold);
+      }
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(10px);
+        }
+        to {
+          opacity: 1;
+          transform: none;
+        }
+      }
+      @keyframes fadeOp {
+        from {
+          opacity: 0;
+        }
+        to {
+          opacity: 1;
+        }
+      }
+      #stage {
+        --r: min(33vw, 27vh, 270px);
+        position: relative;
+        flex: none;
+        width: calc(var(--r) * 2 + 100px);
+        height: calc(var(--r) * 2 + 100px);
+        transform-style: preserve-3d;
+        transform: rotateX(calc(var(--my, 0) * -7deg))
+          rotateY(calc(var(--mx, 0) * 9deg));
+        transition: transform 0.3s;
+      }
+      .ring {
+        position: absolute;
+        inset: 0;
+        animation: spin 140s linear infinite;
+        transition: opacity 0.8s;
+      }
+      @keyframes spin {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+      .arch {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        width: 48px;
+        height: 86px;
+        margin: -43px 0 0 -24px;
+        transform: rotate(calc(var(--i) * 60deg))
+          translateY(calc(var(--r) * -1));
+        animation: fadeOp 1s both;
+        animation-delay: calc(0.6s + var(--i) * 0.15s);
+      }
+      .arch .in {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 6px;
+        animation: cs 140s linear infinite;
+      }
+      @keyframes cs {
+        from {
+          transform: rotate(calc(var(--i) * -60deg));
+        }
+        to {
+          transform: rotate(calc(var(--i) * -60deg - 360deg));
+        }
+      }
+      .arch i {
+        display: block;
+        width: 44px;
+        height: 60px;
+        border: 1.5px solid var(--c);
+        border-radius: 22px 22px 2px 2px;
+        background: linear-gradient(var(--c), transparent 75%);
+        box-shadow:
+          0 0 26px var(--c),
+          inset 0 0 16px #0009;
+        position: relative;
+        animation: pulse 3s calc(var(--i) * 0.4s) infinite;
+      }
+      .arch i::after {
+        content: "";
+        position: absolute;
+        left: 50%;
+        top: 14px;
+        bottom: 0;
+        width: 1px;
+        background: var(--c);
+      }
+      .arch span {
+        font-size: 9px;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        white-space: nowrap;
+        text-shadow: 0 1px 6px #000;
+      }
+      #doorw {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+        perspective: 1100px;
+        cursor: pointer;
+        outline: 0;
+        -webkit-tap-highlight-color: transparent;
+      }
+      #door {
+        position: relative;
+        width: calc(var(--r) * 1.18);
+        transform-style: preserve-3d;
+        filter: drop-shadow(0 0 calc(18px + var(--p) * 40px) #2f8dff);
+      }
+      #door > * {
+        transition:
+          transform 0.12s linear,
+          opacity 0.5s;
+      }
+      #door > :not(.s) {
+        position: absolute;
+        inset: 0;
+        backface-visibility: hidden;
+      }
+      .w {
+        clip-path: inset(0 0 0 42.1%);
+      }
+      .hl {
+        clip-path: inset(0 79% 0 0);
+        transform-origin: 0 50%;
+        transform: rotateY(calc(var(--p) * 34deg));
+      }
+      .hr {
+        clip-path: inset(0 57.9% 0 21%);
+        transform-origin: 42.1% 50%;
+        transform: rotateY(calc(var(--p) * -34deg));
+      }
+      .s {
+        opacity: 0;
+        pointer-events: none;
+      }
+      #doorw::before {
+        content: "";
+        position: absolute;
+        left: 21%;
+        top: 50%;
+        width: calc(3px + var(--p) * 30px);
+        height: 94%;
+        transform: translate(-50%, -50%);
+        background: #cfe8ff;
+        box-shadow: 0 0 30px 8px #58a8ffaa;
+        animation: pulse 2s infinite;
+        border-radius: 2px;
+        z-index: -1;
+      }
+      #doorw::after {
+        content: "";
+        position: absolute;
+        left: 21%;
+        top: 50%;
+        width: 170%;
+        height: 300%;
+        transform: translate(-50%, -50%);
+        background: radial-gradient(
+          ellipse,
+          #fff 0%,
+          #58a8ff77 22%,
+          transparent 62%
+        );
+        opacity: calc(var(--p) * 0.95);
+        z-index: -1;
+        pointer-events: none;
+        transition:
+          width 1.3s ease-in,
+          height 1.3s ease-in,
+          opacity 0.6s;
+      }
+      @keyframes pulse {
+        50% {
+          opacity: 0.4;
+        }
+      }
+      #intro.open {
+        --p: 1;
+      }
+      #intro.open #door {
+        transition: transform 1.7s cubic-bezier(0.5, 0, 0.3, 1);
+        transform: scale(1.9);
+      }
+      #intro.open #door > * {
+        transition:
+          transform 1.4s cubic-bezier(0.6, 0, 0.2, 1),
+          opacity 0.5s;
+      }
+      #intro.open .hl {
+        transform: rotateY(80deg);
+      }
+      #intro.open .hr {
+        transform: rotateY(-80deg);
+      }
+      #intro.open .w {
+        opacity: 0;
+      }
+      #intro.open #doorw::before {
+        opacity: 0;
+        animation: none;
+      }
+      #intro.open #doorw::after {
+        width: 700%;
+        height: 1000%;
+      }
+      #intro.open .ring {
+        opacity: 0;
+      }
+      .hint {
+        font-size: 10px;
+        letter-spacing: 0.34em;
+        color: var(--gold);
+        text-transform: uppercase;
+        margin: 2px 0 14px;
+        animation: pulse 2s infinite;
+      }
+      #intro p {
+        max-width: 520px;
+        margin: 0 auto 12px;
+        color: var(--mute);
+        font-weight: 300;
+        line-height: 1.65;
+        font-size: 12.5px;
+      }
+      .stats {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+        max-width: 760px;
+        margin: 0 auto;
+      }
+      .stats div {
+        border: 1px solid #ffffff1f;
+        padding: 8px 12px;
+        min-width: 104px;
+        background: #ffffff08;
+      }
+      .stats b {
+        display: block;
+        font: 300 22px var(--serif);
+        color: var(--gold);
+      }
+      .stats span {
+        font-size: 8.5px;
+        letter-spacing: 0.1em;
+        color: var(--mute);
+        text-transform: uppercase;
+      }
+      .src {
+        font-size: 9px;
+        letter-spacing: 0.06em;
+        color: #a9b4c8aa;
+        margin: 12px auto 0;
+        max-width: 540px;
+        line-height: 1.7;
+      }
+      .src a {
+        color: var(--gold);
+      }
+      @media (pointer: coarse) {
+        #pad {
+          display: grid;
+        }
+      }
+      @media (max-width: 900px), (max-aspect-ratio: 11/10) {
+        #panel {
+          left: 0;
+          right: 0;
+          width: 100%;
+          top: auto;
+          bottom: 0;
+          height: 44vh;
+          height: 44dvh;
+          border-width: 1px 0 0;
+          padding-bottom: env(safe-area-inset-bottom, 0px);
+        }
+        #panel.min {
+          height: 60px;
+        }
+        #panel.min #pb {
+          display: none;
+        }
+        #pad {
+          bottom: calc(env(safe-area-inset-bottom, 0px) + 46dvh);
+        }
+        #map {
+          bottom: auto;
+          top: calc(env(safe-area-inset-top, 0px) + 56px);
+          width: 88px;
+          right: 10px;
+        }
+        #help {
+          display: none;
+        }
+        .hlogo {
+          width: 84px;
+        }
+        .btn {
+          padding: 7px 10px;
+          font-size: 9px;
+          letter-spacing: 0.1em;
+        }
+        #fxBtn {
+          display: none;
+        }
+        .nav {
+          gap: 5px;
+        }
+        #intro .stats div {
+          min-width: 92px;
+        }
+      }
+      @media (max-width: 420px) {
+        #tabs button {
+          font-size: 8px;
+          letter-spacing: 0.04em;
+        }
+        #hubBtn {
+          display: none;
+        }
+        .hlogo {
+          width: 74px;
+        }
+      }
+      #panel.min #pb {
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="intro">
+      <canvas id="ic"></canvas>
+      <div class="col">
+        <div class="info">
+          <div class="eyebrow">Bajaj Finance · Product gallery</div>
+          <h1>Six doors. One rotunda.<em>Which will you open first?</em></h1>
+        </div>
+        <div id="stage">
+          <div class="ring">
+            <div class="arch" style="--i: 0; --c: #f5a25d">
+              <div class="in"><i></i><span>01 EMI Finance</span></div>
+            </div>
+            <div class="arch" style="--i: 1; --c: #b79cff">
+              <div class="in"><i></i><span>02 Personal Loan</span></div>
+            </div>
+            <div class="arch" style="--i: 2; --c: #7fd1c7">
+              <div class="in"><i></i><span>03 Home Loans</span></div>
+            </div>
+            <div class="arch" style="--i: 3; --c: #ffd166">
+              <div class="in"><i></i><span>04 Business Loans</span></div>
+            </div>
+            <div class="arch" style="--i: 4; --c: #8fe08f">
+              <div class="in"><i></i><span>05 Fixed Deposits</span></div>
+            </div>
+            <div class="arch" style="--i: 5; --c: #ff8fa3">
+              <div class="in"><i></i><span>06 Insurance</span></div>
+            </div>
+          </div>
+          <div
+            id="doorw"
+            role="button"
+            tabindex="0"
+            aria-label="Hold to open the door"
+          >
+            <div id="door">
+              <div class="s" data-lg></div>
+              <div class="w" data-lg></div>
+              <div class="hl" data-lg></div>
+              <div class="hr" data-lg></div>
+            </div>
+          </div>
+        </div>
+        <div class="info">
+          <div class="hint" id="hint">Hold the logo to open the door</div>
+          <p>
+            A 360° walk-through of Bajaj Finance’s core product families. Each
+            room reveals its story only when you step inside.
+          </p>
+          <div class="stats">
+            <div><b data-n="119" data-suf=" M">0</b><span>customers</span></div>
+            <div><b data-n="4098">0</b><span>locations</span></div>
+            <div>
+              <b data-n="242000" data-suf="+">0</b
+              ><span>distribution points</span>
+            </div>
+            <div>
+              <b data-n="5.1" data-d="1" data-pre="₹" data-suf=" lakh cr">0</b
+              ><span>assets under management</span>
+            </div>
+            <div>
+              <b data-n="27" data-suf=" / 46">0</b
+              ><span>products / variants</span>
+            </div>
+          </div>
+          <div class="src">
+            Independent concept design, not an official Bajaj Finance site.
+            Figures from the
+            <a
+              href="https://www.bajajfinserv.in/finance-digital-annual-report-fy26/index.html"
+              target="_blank"
+              rel="noopener"
+              >Annual Report 2025–26</a
+            >. Logo supplied by the project owner.
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="vig"></div>
+    <div id="flash"></div>
+    <header>
+      <div class="hlogo" data-lg></div>
+      <div class="nav">
+        <button class="btn" id="fxBtn">FX on</button
+        ><button class="btn" id="sndBtn">Sound</button
+        ><button class="btn" id="hubBtn">Hub</button
+        ><button class="btn" id="tourBtn">Tour</button
+        ><button class="btn" id="menuBtn">Products</button>
+      </div>
+    </header>
+    <nav id="menu"><button id="close">Close ✕</button></nav>
+    <div id="chip"></div>
+    <div id="card"></div>
+    <div id="map"></div>
+    <section id="panel">
+      <div class="hd">
+        <div>
+          <div id="num"></div>
+          <h2 id="title"></h2>
+        </div>
+        <button id="min" title="Collapse">–</button>
+      </div>
+      <div id="pb">
+        <div id="tag"></div>
+        <div id="tabs"></div>
+        <div id="tc"></div>
+        <div id="act"></div>
+        <div class="fine">
+          Illustrative summary and calculator. Terms, rates, eligibility and
+          offers vary; please check the official Bajaj Finance site before
+          deciding.
+        </div>
+      </div>
+    </section>
+    <div id="pad">
+      <button class="u" data-k="u">▲</button><button data-k="l">◀</button
+      ><button data-k="d">▼</button><button data-k="r">▶</button>
+    </div>
+    <div id="help">
+      <kbd>W</kbd><kbd>S</kbd> walk · <kbd>A</kbd><kbd>D</kbd> turn · drag to
+      look 360° · click a door sign to go there
+    </div>
+    <canvas id="gl"></canvas>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/shaders/CopyShader.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/shaders/LuminosityHighPassShader.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/EffectComposer.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/RenderPass.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/ShaderPass.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/UnrealBloomPass.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/objects/Reflector.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/SVGLoader.js"></script>
+    <script>
+      const LOGO_DARK =
+          '<svg width="114" height="48" viewBox="0 0 114 48" fill="none" xmlns="http://www.w3.org/2000/svg">\n<g>\n<path d="M80.5325 21.9663L77.0972 27.9289H74.1045L78.8951 20.0711H82.1699L86.9549 27.9178H83.9677L83.1656 26.5214H78.7291L79.4648 25.3189C79.6529 25.0473 79.9627 24.8866 80.2891 24.8811H82.2086L80.5325 21.9663Z" fill="#ffffff"/>\n<path d="M63.5944 20.0711H61.0498V27.9233H63.5944V20.0711Z" fill="#ffffff"/>\n<path d="M70.7247 20.0711V24.471L67.6932 20.0711H64.6729V27.9289H67.2175V23.5733L67.2396 23.6066L70.2213 27.9289H73.2749V20.0711H70.7247Z" fill="#ffffff"/>\n<path d="M93.8425 20.0711V24.471L90.8055 20.0711H87.7852V27.9289H90.3298V23.5733L90.3519 23.6066L93.3336 27.9289H96.3872V20.0711H93.8425Z" fill="#ffffff"/>\n<path d="M52.5472 20.0713V27.9236H52.9012H55.0863V24.7649L57.2935 24.7428C57.7969 24.7428 57.9629 24.3992 57.9629 24.3992L58.7318 23.1247L55.0808 23.1413V22.6592C55.125 21.7282 56.0046 21.6894 56.0046 21.6894H58.682C59.2407 21.7061 59.4011 21.4068 59.4011 21.4068L60.2143 20.0769H52.5361L52.5472 20.0713Z" fill="#ffffff"/>\n<path d="M109.199 22.6922V23.1411L112.844 23.1244L112.075 24.399C112.075 24.399 111.91 24.7425 111.406 24.7425L109.227 24.7647L109.249 25.4962C109.249 25.4962 109.249 25.5682 109.271 25.6403C109.409 26.0115 109.758 26.2775 110.173 26.2775L113.331 26.2886H114.001V27.9233H106.654V20.0656H114.001V21.6948L110.173 21.7114C109.636 21.7114 109.199 22.1436 109.199 22.6867V22.6922Z" fill="#ffffff"/>\n<path fill-rule="evenodd" clip-rule="evenodd" d="M97.2227 23.9501C97.2227 23.9501 97.2227 23.9834 97.2227 24C97.2227 24.0166 97.2227 24.0332 97.2227 24.0499C97.2282 24.6373 97.3333 25.2191 97.5324 25.7511C97.7316 26.2831 98.0192 26.7596 98.3788 27.1475C98.412 27.1863 98.4507 27.2307 98.4894 27.2639C99.109 27.8458 100.132 27.9289 100.946 27.9289H105.83L105.244 26.7264C105.172 26.5934 105.072 26.4826 104.951 26.405C104.834 26.3274 104.702 26.2886 104.574 26.2886H102.965C101.709 26.2886 99.795 26.1889 99.795 24.0554C99.795 24.0388 99.795 24.0222 99.795 24.0055C99.795 23.9889 99.795 23.9723 99.795 23.9557C99.795 21.8222 101.709 21.7225 102.965 21.7225H104.574C104.707 21.7225 104.834 21.6781 104.951 21.6061C105.067 21.5285 105.166 21.4177 105.244 21.2847L105.83 20.0822H100.946C100.138 20.0822 99.109 20.1653 98.4894 20.7472C98.4507 20.786 98.412 20.8247 98.3788 20.8635C98.0192 21.2514 97.7316 21.7225 97.5324 22.26C97.3333 22.792 97.2282 23.3738 97.2227 23.9612V23.9501Z" fill="#ffffff"/>\n<path d="M47.9167 0H0V48H47.9167V0Z" fill="#005DAC"/>\n<path d="M2.64941 45.3456V38.9397H8.30295C9.47016 38.9397 11.3455 39.1004 11.3455 40.6188C11.3455 41.3669 10.6927 41.8933 9.92931 42.0873C10.8808 42.3754 11.3455 42.8963 11.3455 43.6167C11.3455 45.1849 9.5642 45.3346 8.30295 45.3401H2.64941V45.3456ZM4.72385 42.647L5.31576 41.6661C5.47065 41.4445 5.71958 41.3115 5.99064 41.3115H8.30295C8.71783 41.3115 9.04974 41.1231 9.04974 40.8017C9.04974 40.4802 8.71783 40.2863 8.30295 40.2863H4.72385V42.647ZM4.72385 42.647V45.3401L5.31576 44.3593C5.47065 44.1376 5.71958 44.0046 5.99064 44.0046H8.26976C8.70124 44.0102 9.04421 43.7054 9.04421 43.3286C9.04421 42.9517 8.70677 42.6525 8.26976 42.6525H4.72385V42.647ZM16.3573 40.4858L13.5527 45.3512H11.1131L15.0186 38.9397H17.6905L21.5959 45.3456H19.1564L18.5036 44.2041H14.8858L15.4888 43.2233C15.6437 43.0016 15.8926 42.8686 16.1637 42.8686H17.7292L16.3628 40.4913L16.3573 40.4858ZM33.329 40.4858L30.5298 45.3512H28.0848L31.9903 38.9397H34.6621L38.5621 45.3456H36.1281L35.4698 44.2041H31.852L32.4439 43.2233C32.5988 43.0016 32.8477 42.8686 33.1132 42.8686H34.6843L33.3179 40.4913H33.3234L33.329 40.4858ZM25.3797 43.9991C25.8554 43.9991 26.2316 43.7719 26.2316 43.3008V38.9342H28.3005V43.4948C28.3005 44.8746 27.3878 45.3401 26.1929 45.3401H22.741C22.4755 45.3401 22.221 45.2016 22.0717 44.9854L21.4687 43.9991H25.3852H25.3797ZM42.3403 43.9991C42.816 43.9991 43.1977 43.7719 43.1977 43.3008V38.9342H45.2722V43.4948C45.2722 44.8746 44.3594 45.3401 43.1646 45.3401H39.7127C39.4416 45.3401 39.1927 45.2071 39.0433 44.9854L38.4404 43.9991H42.3458H42.3403Z" fill="white"/>\n<path d="M24.8157 9.16001C22.8353 9.25976 20.4069 9.66428 18.5094 10.2461C18.1609 10.3514 16.9163 10.7227 17.3644 11.2768C17.8733 11.9086 19.6933 11.3323 20.4013 11.2325C22.4481 10.9388 28.8153 10.0356 27.5042 14.0088C27.1225 15.1614 25.9719 16.4304 25.1311 17.2782C24.2072 16.7185 22.5034 15.8707 22.5034 15.8707C21.5962 15.4163 20.6613 14.9952 19.732 14.6017C18.8469 14.2304 16.4848 13.1776 15.644 13.2441C14.8142 13.3106 14.4104 13.9312 14.9304 14.6571C15.4116 15.3332 17.2703 16.1256 18.0614 16.58C18.598 16.8848 22.4813 19.1679 22.5422 19.4505C22.5643 19.5447 22.249 19.7442 22.1605 19.8107C20.3405 21.1849 18.2826 22.1436 16.3244 23.2741C15.738 23.6121 14.3274 24.3768 14.9082 25.2413C15.4725 26.0891 17.0214 25.3798 17.7516 25.1138C22.5145 23.3794 29.7003 19.6333 32.3833 15.1614C35.7079 9.61441 28.4667 8.97714 24.8268 9.16001H24.8157Z" fill="white"/>\n<path d="M33.0415 25.2468C32.693 23.939 30.9284 21.6504 29.8663 20.8303C29.8497 20.8192 29.8331 20.8026 29.8165 20.7915C29.8165 20.7915 29.7335 20.7195 29.6229 20.653L29.5509 20.7028L26.265 22.8529C26.9565 23.9224 27.7918 24.8645 27.6259 26.2443C27.4101 28.0785 24.3012 28.084 22.9625 28.012C21.5132 27.9344 20.097 27.5133 18.7196 27.3803C18.1941 27.3304 16.6452 27.5188 17.5026 28.2614C18.1996 28.8709 21.9779 29.4916 23.0289 29.6135C25.9165 29.9571 34.4079 30.3228 33.0415 25.2302V25.2468Z" fill="white"/>\n</g>\n\n</svg>\n',
+        MARK =
+          '<svg width="48" height="48" viewBox="0 0 47.9167 48" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M47.9167 0H0V48H47.9167V0Z" fill="#005DAC"/>\n<path d="M2.64941 45.3456V38.9397H8.30295C9.47016 38.9397 11.3455 39.1004 11.3455 40.6188C11.3455 41.3669 10.6927 41.8933 9.92931 42.0873C10.8808 42.3754 11.3455 42.8963 11.3455 43.6167C11.3455 45.1849 9.5642 45.3346 8.30295 45.3401H2.64941V45.3456ZM4.72385 42.647L5.31576 41.6661C5.47065 41.4445 5.71958 41.3115 5.99064 41.3115H8.30295C8.71783 41.3115 9.04974 41.1231 9.04974 40.8017C9.04974 40.4802 8.71783 40.2863 8.30295 40.2863H4.72385V42.647ZM4.72385 42.647V45.3401L5.31576 44.3593C5.47065 44.1376 5.71958 44.0046 5.99064 44.0046H8.26976C8.70124 44.0102 9.04421 43.7054 9.04421 43.3286C9.04421 42.9517 8.70677 42.6525 8.26976 42.6525H4.72385V42.647ZM16.3573 40.4858L13.5527 45.3512H11.1131L15.0186 38.9397H17.6905L21.5959 45.3456H19.1564L18.5036 44.2041H14.8858L15.4888 43.2233C15.6437 43.0016 15.8926 42.8686 16.1637 42.8686H17.7292L16.3628 40.4913L16.3573 40.4858ZM33.329 40.4858L30.5298 45.3512H28.0848L31.9903 38.9397H34.6621L38.5621 45.3456H36.1281L35.4698 44.2041H31.852L32.4439 43.2233C32.5988 43.0016 32.8477 42.8686 33.1132 42.8686H34.6843L33.3179 40.4913H33.3234L33.329 40.4858ZM25.3797 43.9991C25.8554 43.9991 26.2316 43.7719 26.2316 43.3008V38.9342H28.3005V43.4948C28.3005 44.8746 27.3878 45.3401 26.1929 45.3401H22.741C22.4755 45.3401 22.221 45.2016 22.0717 44.9854L21.4687 43.9991H25.3852H25.3797ZM42.3403 43.9991C42.816 43.9991 43.1977 43.7719 43.1977 43.3008V38.9342H45.2722V43.4948C45.2722 44.8746 44.3594 45.3401 43.1646 45.3401H39.7127C39.4416 45.3401 39.1927 45.2071 39.0433 44.9854L38.4404 43.9991H42.3458H42.3403Z" fill="white"/>\n<path d="M24.8157 9.16001C22.8353 9.25976 20.4069 9.66428 18.5094 10.2461C18.1609 10.3514 16.9163 10.7227 17.3644 11.2768C17.8733 11.9086 19.6933 11.3323 20.4013 11.2325C22.4481 10.9388 28.8153 10.0356 27.5042 14.0088C27.1225 15.1614 25.9719 16.4304 25.1311 17.2782C24.2072 16.7185 22.5034 15.8707 22.5034 15.8707C21.5962 15.4163 20.6613 14.9952 19.732 14.6017C18.8469 14.2304 16.4848 13.1776 15.644 13.2441C14.8142 13.3106 14.4104 13.9312 14.9304 14.6571C15.4116 15.3332 17.2703 16.1256 18.0614 16.58C18.598 16.8848 22.4813 19.1679 22.5422 19.4505C22.5643 19.5447 22.249 19.7442 22.1605 19.8107C20.3405 21.1849 18.2826 22.1436 16.3244 23.2741C15.738 23.6121 14.3274 24.3768 14.9082 25.2413C15.4725 26.0891 17.0214 25.3798 17.7516 25.1138C22.5145 23.3794 29.7003 19.6333 32.3833 15.1614C35.7079 9.61441 28.4667 8.97714 24.8268 9.16001H24.8157Z" fill="white"/>\n<path d="M33.0415 25.2468C32.693 23.939 30.9284 21.6504 29.8663 20.8303C29.8497 20.8192 29.8331 20.8026 29.8165 20.7915C29.8165 20.7915 29.7335 20.7195 29.6229 20.653L29.5509 20.7028L26.265 22.8529C26.9565 23.9224 27.7918 24.8645 27.6259 26.2443C27.4101 28.0785 24.3012 28.084 22.9625 28.012C21.5132 27.9344 20.097 27.5133 18.7196 27.3803C18.1941 27.3304 16.6452 27.5188 17.5026 28.2614C18.1996 28.8709 21.9779 29.4916 23.0289 29.6135C25.9165 29.9571 34.4079 30.3228 33.0415 25.2302V25.2468Z" fill="white"/>\n</svg>',
+        SITE = "https://www.bajajfinserv.in";
+      document
+        .querySelectorAll("[data-lg]")
+        .forEach((e) => (e.innerHTML = LOGO_DARK));
+      const P = [
+        {
+          n: "EMI Finance",
+          sg: ["EMI", "FINANCE"],
+          c: 0xf5a25d,
+          tag: "Buy now, pay in easy instalments",
+          o: "Turns big purchases such as phones, appliances, furniture and travel into manageable monthly instalments, at partner stores and online. Bajaj Finance reports No Cost EMI on 1 million products on its Bajaj Mall marketplace.",
+          f: [
+            "Instalment plans at partner stores and online",
+            "No Cost EMI across a wide product range",
+            "Managed through the Bajaj Finance App",
+            "Tenures chosen to fit your budget",
+          ],
+          w: [
+            "Shoppers upgrading a phone or appliance",
+            "Families furnishing a new home",
+            "Anyone smoothing out a large purchase",
+          ],
+          h: ["1 million", "products on No Cost EMI"],
+          cf: { a: [5000, 200000, 1000, 30000], m: [3, 24, 12], r: [0, 24, 0] },
+        },
+        {
+          n: "Personal Loan",
+          sg: ["PERSONAL", "LOAN"],
+          c: 0xb79cff,
+          tag: "Funds for life’s planned and unplanned moments",
+          o: "A loan for personal needs such as weddings, travel, education or medical bills, applied for digitally through the app and website or at a branch. Bajaj Finance booked 52.45 million new loans across its products in FY2026.",
+          f: [
+            "Apply digitally or at a branch",
+            "Use for many personal needs",
+            "Track your loan in the app",
+            "Choice of repayment tenures",
+          ],
+          w: [
+            "Salaried professionals",
+            "Self-employed individuals",
+            "Anyone planning a big life event",
+          ],
+          h: ["52.45 M", "new loans booked, FY2026"],
+          cf: {
+            a: [50000, 2500000, 10000, 500000],
+            m: [12, 84, 36],
+            r: [8, 30, 12],
+          },
+        },
+        {
+          n: "Home Loans",
+          sg: ["HOME", "LOANS"],
+          c: 0x7fd1c7,
+          tag: "Your home, your way",
+          o: "Mortgage products offered through Bajaj Housing Finance, the group’s housing finance subsidiary, with propositions designed for both salaried and self-employed customers.",
+          f: [
+            "A full range of mortgage products",
+            "Options for salaried and self-employed buyers",
+            "Backed by a dedicated housing finance company",
+            "Digital-first experience",
+          ],
+          w: [
+            "First-time home buyers",
+            "Families moving up to a larger home",
+            "Self-employed applicants",
+          ],
+          h: ["Home", "via Bajaj Housing Finance"],
+          cf: {
+            a: [1000000, 50000000, 100000, 5000000],
+            m: [60, 360, 240],
+            r: [6, 15, 9],
+          },
+        },
+        {
+          n: "Business Loans",
+          sg: ["BUSINESS", "LOANS"],
+          c: 0xffd166,
+          tag: "Capital for entrepreneurs and MSMEs",
+          o: "Finance for small and medium businesses and commercial customers, to manage cash flow, buy equipment or expand. Bajaj Finance reaches customers through 4,098 locations and over 242,000 active distribution points.",
+          f: [
+            "Funding for working capital and growth",
+            "Serves MSME, commercial and rural segments",
+            "Wide physical reach alongside digital",
+            "Support for first-generation entrepreneurs",
+          ],
+          w: [
+            "Shop owners and traders",
+            "Small manufacturers",
+            "Growing professional practices",
+          ],
+          h: ["242,000+", "active distribution points"],
+          cf: {
+            a: [100000, 10000000, 50000, 1000000],
+            m: [12, 120, 48],
+            r: [8, 30, 14],
+          },
+        },
+        {
+          n: "Fixed Deposits",
+          sg: ["FIXED", "DEPOSITS"],
+          c: 0x8fe08f,
+          tag: "Steady savings, simply managed",
+          o: "Bajaj Finance accepts public and corporate deposits, giving savers a fixed-deposit option alongside its wider investments and broking offerings. The company began life in 1987 as Bajaj Auto Finance.",
+          f: [
+            "Fixed-deposit savings with a choice of tenure",
+            "Open and manage through the app or website",
+            "Public and corporate deposit options",
+            "Part of a suite that includes investments and broking",
+          ],
+          w: [
+            "Savers who prefer predictable growth",
+            "Businesses parking surplus funds",
+            "Families building a safety net",
+          ],
+          h: ["1987", "incorporated as Bajaj Auto Finance"],
+          cf: {
+            a: [10000, 5000000, 10000, 200000],
+            m: [12, 120, 36],
+            r: [3, 10, 7],
+            fd: 1,
+          },
+        },
+        {
+          n: "Insurance",
+          sg: ["INSURANCE"],
+          c: 0xff8fa3,
+          tag: "Protection, at your fingertips",
+          o: "Insurance services offered alongside payments, loans and investments, so customers can protect health, life and assets in the same place they borrow and save. Customers use 6.07 Bajaj Finance products or services on average.",
+          f: [
+            "Cover alongside your existing Bajaj Finance relationship",
+            "Discover and manage in one app",
+            "Part of an all-in-one financial services platform",
+            "Digital access with branch support",
+          ],
+          w: [
+            "Families seeking cover",
+            "Borrowers protecting a purchase",
+            "Customers who like one place for everything",
+          ],
+          h: ["6.07", "avg. products per customer"],
+          q: [
+            "What exactly is covered, and what is excluded?",
+            "Is there a waiting period before cover starts?",
+            "How do I make a claim, and how long does it take?",
+            "Can I review or change the cover later?",
+          ],
+        },
+      ];
+      const N = 6,
+        R = 14,
+        CL = 22,
+        PH = [0, 1, 2, 3, 4, 5].map((k) => (k * Math.PI) / 3),
+        sP = PH.map(Math.sin),
+        cP = PH.map(Math.cos);
+      const $ = (id) => document.getElementById(id),
+        hex = (c) => "#" + c.toString(16).padStart(6, "0"),
+        MQ = matchMedia("(max-width:900px),(max-aspect-ratio:11/10)");
+      const LOW =
+        innerWidth < 760 ||
+        /Android|iPhone|iPad|Mobile/i.test(navigator.userAgent);
+      const U = (k, x, z) => x * sP[k] + z * cP[k],
+        V = (k, x, z) => x * cP[k] - z * sP[k],
+        pt = (k, u) => ({ x: sP[k] * u, z: cP[k] * u });
+      function walk(x, z, m = 0) {
+        let hub = true;
+        for (let k = 0; k < N; k++)
+          if (U(k, x, z) > R - 0.8 - m) {
+            hub = false;
+            break;
+          }
+        if (hub) return true;
+        for (let k = 0; k < N; k++) {
+          const u = U(k, x, z),
+            v = Math.abs(V(k, x, z));
+          if (
+            u > R - 1.5 &&
+            u <= R + CL - m &&
+            ((u <= R + 0.8 && v <= 2.6 - m) || (u > R + 0.8 && v <= 5.8 - m))
+          )
+            return true;
+        }
+        return false;
+      }
+      function zone(x, z) {
+        for (let k = 0; k < N; k++) {
+          const u = U(k, x, z);
+          if (u > R + 0.8 && u <= R + CL && Math.abs(V(k, x, z)) <= 6)
+            return { k, u };
+        }
+        return { k: -1, u: 0 };
+      }
+      // ---------- audio (generative pad, footsteps, chimes)
+      let AC = null,
+        master = null,
+        muted = false;
+      function audioInit() {
+        if (AC) return;
+        try {
+          AC = new (window.AudioContext || window.webkitAudioContext)();
+          master = AC.createGain();
+          master.gain.value = 0.55;
+          master.connect(AC.destination);
+          const f = AC.createBiquadFilter();
+          f.type = "lowpass";
+          f.frequency.value = 480;
+          const lfo = AC.createOscillator(),
+            lg = AC.createGain();
+          lfo.frequency.value = 0.06;
+          lg.gain.value = 200;
+          lfo.connect(lg);
+          lg.connect(f.frequency);
+          lfo.start();
+          [110, 164.8, 220, 277.2, 329.6].forEach((hz, i) => {
+            const o = AC.createOscillator(),
+              g = AC.createGain();
+            o.type = i % 2 ? "sine" : "triangle";
+            o.frequency.value = hz * (1 + i * 0.0015);
+            g.gain.value = 0.045;
+            o.connect(g);
+            g.connect(f);
+            o.start();
+          });
+          const pg = AC.createGain();
+          pg.gain.value = 0.6;
+          f.connect(pg);
+          pg.connect(master);
+        } catch (e) {
+          AC = null;
+        }
+      }
+      function tone(fr, d = 0.9, v = 0.12, type = "sine", delay = 0) {
+        if (!AC || muted) return;
+        const o = AC.createOscillator(),
+          g = AC.createGain(),
+          t = AC.currentTime + delay;
+        o.type = type;
+        o.frequency.value = fr;
+        g.gain.setValueAtTime(0, t);
+        g.gain.linearRampToValueAtTime(v, t + 0.02);
+        g.gain.exponentialRampToValueAtTime(0.0001, t + d);
+        o.connect(g);
+        g.connect(master);
+        o.start(t);
+        o.stop(t + d + 0.05);
+      }
+      function noise(d, fr, v, sweep) {
+        if (!AC || muted) return;
+        const b = AC.createBuffer(1, AC.sampleRate * d, AC.sampleRate),
+          a = b.getChannelData(0);
+        for (let i = 0; i < a.length; i++)
+          a[i] = (Math.random() * 2 - 1) * (1 - i / a.length);
+        const s = AC.createBufferSource();
+        s.buffer = b;
+        const f = AC.createBiquadFilter();
+        f.type = "lowpass";
+        const g = AC.createGain(),
+          t = AC.currentTime;
+        f.frequency.setValueAtTime(fr, t);
+        if (sweep) f.frequency.exponentialRampToValueAtTime(sweep, t + d);
+        g.gain.value = v;
+        s.connect(f);
+        f.connect(g);
+        g.connect(master);
+        s.start();
+      }
+      const chime = (i) =>
+          [0, 2, 4, 7].forEach((s, k) =>
+            tone(330 * Math.pow(2, (s + i) / 12), 1.4, 0.07, "sine", k * 0.11),
+          ),
+        step = () => noise(0.07, 500, 0.12),
+        whoosh = () => {
+          noise(1.8, 300, 0.5, 4000);
+          tone(55, 2, 0.2, "sine");
+        };
+      $("sndBtn").onclick = () => {
+        muted = !muted;
+        if (master) master.gain.value = muted ? 0 : 0.55;
+        $("sndBtn").textContent = muted ? "Muted" : "Sound";
+      };
+      // ---------- UI
+      const menu = $("menu"),
+        panel = $("panel"),
+        mapEl = $("map"),
+        MSP = 1.2;
+      let started = false,
+        minimised = false,
+        room = -2,
+        Q = [],
+        tour = false,
+        tourI = 0,
+        tourW = 0,
+        chipK = -9;
+      const hubA = document.createElement("a");
+      hubA.innerHTML = "<span>00</span>The Rotunda (hub)";
+      hubA.onclick = () => {
+        menu.classList.remove("open");
+        goHub();
+      };
+      menu.appendChild(hubA);
+      mapEl.innerHTML =
+        '<svg viewBox="0 0 132 132"><polygon points="' +
+        [0, 1, 2, 3, 4, 5]
+          .map(
+            (k) =>
+              (66 + Math.sin(k * 1.0472 + 0.5236) * 25.6).toFixed(1) +
+              "," +
+              (66 + Math.cos(k * 1.0472 + 0.5236) * 25.6).toFixed(1),
+          )
+          .join(" ") +
+        '" fill="none" stroke="#ffffff33"/></svg><div id="me"></div>';
+      P.forEach((r, i) => {
+        const a = document.createElement("a");
+        a.innerHTML = "<span>0" + (i + 1) + "</span>" + r.n;
+        a.onclick = () => {
+          menu.classList.remove("open");
+          goTo(i);
+        };
+        menu.appendChild(a);
+        const b = document.createElement("button");
+        b.textContent = i + 1;
+        b.title = r.n;
+        const q = pt(i, R + CL * 0.5);
+        b.style.left = 50 + q.x * MSP + "%";
+        b.style.top = 50 + q.z * MSP + "%";
+        b.onclick = () => goTo(i);
+        mapEl.appendChild(b);
+      });
+      $("menuBtn").onclick = () => {
+        menu.classList.add("open");
+        [...menu.children].forEach(
+          (a, i) => (a.style.transitionDelay = i * 0.07 + "s"),
+        );
+      };
+      $("close").onclick = () => menu.classList.remove("open");
+      $("min").onclick = () => {
+        minimised = !minimised;
+        panel.classList.toggle("min", minimised);
+        $("min").textContent = minimised ? "+" : "–";
+      };
+      function stopTour() {
+        tour = false;
+        $("tourBtn").classList.remove("on");
+        $("tourBtn").textContent = "Tour";
+      }
+      $("tourBtn").onclick = () => {
+        if (tour) {
+          stopTour();
+          return;
+        }
+        tour = true;
+        tourI = 0;
+        tourW = 0;
+        Q = [];
+        $("tourBtn").classList.add("on");
+        $("tourBtn").textContent = "Stop";
+      };
+      function route(k) {
+        const z = zone(px, pz),
+          w = [];
+        if (z.k >= 0) {
+          w.push(pt(z.k, z.u));
+          if (z.k !== k || k < 0) w.push(pt(z.k, R - 3));
+        }
+        if (k < 0) {
+          w.push({ x: 0, z: 0 });
+        } else {
+          if (z.k !== k) w.push(pt(k, R - 3));
+          w.push(pt(k, R + 9));
+        }
+        return w;
+      }
+      function goTo(k) {
+        stopTour();
+        Q = route(k);
+      }
+      function goHub() {
+        stopTour();
+        Q = route(-1);
+      }
+      $("hubBtn").onclick = goHub;
+      const dots = [...mapEl.querySelectorAll("button")],
+        inr = (n) => "₹" + Math.round(n).toLocaleString("en-IN");
+      function calcUI(i) {
+        const r = P[i],
+          c = r.cf,
+          fd = c.fd;
+        const row = (id, l, a, b, s, d) =>
+          "<div class=sl><label>" +
+          l +
+          "<b id=" +
+          id +
+          "v></b></label><input type=range id=" +
+          id +
+          " min=" +
+          a +
+          " max=" +
+          b +
+          " step=" +
+          s +
+          " value=" +
+          d +
+          "></div>";
+        $("tc").innerHTML =
+          row(
+            "ca",
+            fd ? "Deposit amount" : "Amount",
+            c.a[0],
+            c.a[1],
+            c.a[2],
+            c.a[3],
+          ) +
+          row("cm", "Tenure (months)", c.m[0], c.m[1], 1, c.m[2]) +
+          row(
+            "cr",
+            "Assumed annual rate (%) — use your quoted rate",
+            c.r[0],
+            c.r[1],
+            0.25,
+            c.r[2],
+          ) +
+          "<div class=big><b id=co></b><span id=cs></span></div>";
+        const up = () => {
+          const A = +$("ca").value,
+            n = +$("cm").value,
+            rt = +$("cr").value;
+          $("cav").textContent = inr(A);
+          $("cmv").textContent = n;
+          $("crv").textContent = rt + "%";
+          if (fd) {
+            const m = A * Math.pow(1 + rt / 100, n / 12);
+            $("co").textContent = inr(m);
+            $("cs").textContent =
+              "maturity value · interest " +
+              inr(m - A) +
+              " (annual compounding)";
+          } else {
+            const q = rt / 1200,
+              e = q
+                ? (A * q * Math.pow(1 + q, n)) / (Math.pow(1 + q, n) - 1)
+                : A / n;
+            $("co").textContent = inr(e) + " / month";
+            $("cs").textContent =
+              "total payable " + inr(e * n) + " · interest " + inr(e * n - A);
+          }
+        };
+        ["ca", "cm", "cr"].forEach((id) => ($(id).oninput = up));
+        up();
+      }
+      function tabs(i) {
+        const r = P[i],
+          L = (a) =>
+            a
+              .map(
+                (s, k) =>
+                  "<div class=it style='animation-delay:" +
+                  k * 0.07 +
+                  "s'>" +
+                  s +
+                  "</div>",
+              )
+              .join("");
+        const T = [
+          [
+            "Overview",
+            () =>
+              "<p>" +
+              r.o +
+              "</p><div class=big><b>" +
+              r.h[0] +
+              "</b><span>" +
+              r.h[1] +
+              " · company-wide figure</span></div>",
+          ],
+          ["Features", () => L(r.f)],
+          ["Who it’s for", () => L(r.w)],
+        ];
+        T.push(
+          r.cf ? ["Try it", () => calcUI(i)] : ["Ask first", () => L(r.q)],
+        );
+        $("tabs").innerHTML = "";
+        T.forEach((t, k) => {
+          const b = document.createElement("button");
+          b.textContent = t[0];
+          b.onclick = () => {
+            [...$("tabs").children].forEach((x) => x.classList.remove("on"));
+            b.classList.add("on");
+            const h = t[1]();
+            if (h) $("tc").innerHTML = h;
+            $("pb").scrollTop = 0;
+          };
+          $("tabs").appendChild(b);
+          if (!k) b.click();
+        });
+        $("act").innerHTML =
+          "<a class=lk href='" +
+          SITE +
+          "' target=_blank rel=noopener>Explore on bajajfinserv.in</a><a class=lk id=bk>Back to rotunda</a>";
+        $("bk").onclick = goHub;
+      }
+      function showCard(a, b) {
+        const c = $("card");
+        c.innerHTML = "<small>" + a + "</small><h3>" + b + "</h3>";
+        c.classList.remove("go");
+        void c.offsetWidth;
+        c.classList.add("go");
+      }
+      function enter(i) {
+        room = i;
+        dots.forEach((b, k) => b.classList.toggle("on", k === i));
+        if (i < 0) {
+          panel.classList.remove("show");
+          return;
+        }
+        const r = P[i];
+        document.documentElement.style.setProperty("--ac", hex(r.c));
+        $("num").textContent = "Room 0" + (i + 1) + " of 06";
+        $("title").textContent = r.n;
+        $("tag").textContent = r.tag;
+        tabs(i);
+        panel.classList.add("show");
+        showCard("You have entered · Room 0" + (i + 1), r.n);
+        chime(i);
+      }
+      // ---------- renderer
+      const canvas = $("gl"),
+        W = new THREE.WebGLRenderer({
+          canvas,
+          antialias: LOW,
+          powerPreference: "high-performance",
+        });
+      W.setPixelRatio(Math.min(devicePixelRatio, LOW ? 1.5 : 1.75));
+      W.shadowMap.enabled = !LOW;
+      W.shadowMap.type = THREE.PCFSoftShadowMap;
+      const S = new THREE.Scene();
+      S.background = new THREE.Color(0x050912);
+      S.fog = new THREE.FogExp2(0x050912, 0.012);
+      const cam = new THREE.PerspectiveCamera(55, 1, 0.1, 500);
+      const redraw = [];
+      const imgOf = (s) => {
+          const i = new Image();
+          i.onload = () => redraw.forEach((f) => f());
+          i.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(s);
+          return i;
+        },
+        IL = imgOf(LOGO_DARK),
+        IM = imgOf(MARK);
+      const draw = (x, im, a, b, w, h) => {
+        if (im.complete && im.naturalWidth) x.drawImage(im, a, b, w, h);
+      };
+      function mk(w, h, fn, aniso) {
+        const c = document.createElement("canvas");
+        c.width = w;
+        c.height = h;
+        const x = c.getContext("2d"),
+          t = new THREE.CanvasTexture(c),
+          f = () => {
+            x.clearRect(0, 0, w, h);
+            fn(x, w, h);
+            t.needsUpdate = true;
+          };
+        if (aniso) t.anisotropy = aniso;
+        f();
+        redraw.push(f);
+        return t;
+      }
+      document.fonts.ready.then(() => redraw.forEach((f) => f()));
+      const spr = mk(64, 64, (x) => {
+        const g = x.createRadialGradient(32, 32, 0, 32, 32, 32);
+        g.addColorStop(0, "#fff");
+        g.addColorStop(0.3, "rgba(255,255,255,.5)");
+        g.addColorStop(1, "rgba(255,255,255,0)");
+        x.fillStyle = g;
+        x.fillRect(0, 0, 64, 64);
+      });
+      // environment map for rich reflections on gold / lacquer / glass
+      (function () {
+        try {
+          const es = new THREE.Scene(),
+            gt = mk(4, 256, (x, w, h) => {
+              const g = x.createLinearGradient(0, 0, 0, h);
+              g.addColorStop(0, "#02060f");
+              g.addColorStop(0.45, "#0d2a5c");
+              g.addColorStop(0.52, "#4d8fe0");
+              g.addColorStop(0.56, "#0b1b3a");
+              g.addColorStop(1, "#1a1208");
+              x.fillStyle = g;
+              x.fillRect(0, 0, w, h);
+            });
+          es.add(
+            new THREE.Mesh(
+              new THREE.SphereGeometry(50, 32, 16),
+              new THREE.MeshBasicMaterial({ map: gt, side: THREE.BackSide }),
+            ),
+          );
+          [
+            [0, 30, 0, 30, 1, 30, 0xa9bde0],
+            [-30, 12, 10, 2, 14, 24, 0x7f9cc8],
+            [30, 10, -10, 2, 14, 24, 0xb89c6a],
+            [0, 8, -32, 36, 10, 2, 0x5d8fd6],
+            [0, 6, 32, 30, 8, 2, 0xb09060],
+          ].forEach((a) => {
+            const m = new THREE.Mesh(
+              new THREE.BoxGeometry(a[3], a[4], a[5]),
+              new THREE.MeshBasicMaterial({ color: a[6] }),
+            );
+            m.position.set(a[0], a[1], a[2]);
+            es.add(m);
+          });
+          const pm = new THREE.PMREMGenerator(W);
+          S.environment = pm.fromScene(es, 0.03).texture;
+        } catch (e) {}
+      })();
+      function rs() {
+        const w = innerWidth,
+          h = innerHeight;
+        W.setSize(w, h, false);
+        cam.aspect = w / h;
+        cam.updateProjectionMatrix();
+        if (comp) {
+          comp.setSize(w, h);
+          bloom.setSize(w, h);
+        }
+        if (mir) {
+          const r = mir.getRenderTarget();
+          r.setSize(
+            Math.floor(w * 0.5 * W.getPixelRatio()),
+            Math.floor(h * 0.5 * W.getPixelRatio()),
+          );
+        }
+      }
+      let comp = null,
+        bloom = null,
+        mir = null;
+      if (
+        !LOW &&
+        THREE.EffectComposer &&
+        THREE.UnrealBloomPass &&
+        THREE.RenderPass
+      ) {
+        try {
+          comp = new THREE.EffectComposer(
+            W,
+            new THREE.WebGLMultisampleRenderTarget(innerWidth, innerHeight, {
+              format: THREE.RGBAFormat,
+            }),
+          );
+          comp.addPass(new THREE.RenderPass(S, cam));
+          bloom = new THREE.UnrealBloomPass(
+            new THREE.Vector2(innerWidth, innerHeight),
+            0.4,
+            0.5,
+            0.86,
+          );
+          comp.addPass(bloom);
+        } catch (e) {
+          comp = null;
+        }
+      }
+      if (!LOW && THREE.Reflector) {
+        try {
+          mir = new THREE.Reflector(new THREE.CircleGeometry(64, 48), {
+            clipBias: 0.003,
+            textureWidth: Math.floor(innerWidth * 0.5),
+            textureHeight: Math.floor(innerHeight * 0.5),
+            color: 0x8197b8,
+          });
+          mir.rotation.x = -Math.PI / 2;
+          S.add(mir);
+        } catch (e) {
+          mir = null;
+        }
+      }
+      // lights
+      S.add(
+        new THREE.AmbientLight(0x8fb0ff, 0.35),
+        new THREE.HemisphereLight(0x6ea8ff, 0x120c18, 0.55),
+      );
+      const key = new THREE.DirectionalLight(0xdbe9ff, 0.9);
+      key.castShadow = !LOW;
+      key.shadow.mapSize.set(1024, 1024);
+      const sc = key.shadow.camera;
+      sc.left = -7;
+      sc.right = 7;
+      sc.top = 7;
+      sc.bottom = -7;
+      sc.near = 1;
+      sc.far = 45;
+      key.shadow.bias = -0.0006;
+      S.add(key, key.target);
+      const pool = new THREE.SpotLight(0x9fc8ff, 1.6, 60, 0.55, 0.75, 1);
+      pool.position.set(0, 24, 0);
+      pool.target.position.set(0, 0, 0);
+      S.add(pool, pool.target);
+      // textures
+      const SF = '500 64px "Cormorant Garamond",Georgia,serif';
+      function signTex(lines, sub, col, w = 580, h = 400) {
+        return mk(w, h, (x, w, h) => {
+          const g = x.createLinearGradient(0, 0, 0, h);
+          g.addColorStop(0, "#07101f");
+          g.addColorStop(1, "#12295a");
+          x.fillStyle = g;
+          x.fillRect(0, 0, w, h);
+          x.strokeStyle = "#e8c27a";
+          x.lineWidth = 3;
+          x.strokeRect(14, 14, w - 28, h - 28);
+          x.lineWidth = 1;
+          x.strokeRect(26, 26, w - 52, h - 52);
+          x.fillStyle = col;
+          [
+            [14, 14],
+            [w - 14, 14],
+            [14, h - 14],
+            [w - 14, h - 14],
+          ].forEach((c) => {
+            x.beginPath();
+            x.arc(c[0], c[1], 6, 0, 7);
+            x.fill();
+          });
+          draw(x, IM, w / 2 - 27, 40, 54, 54);
+          x.textAlign = "center";
+          x.fillStyle = col;
+          x.font = "400 20px Inter,sans-serif";
+          x.fillText(sub.split("").join(" "), w / 2, 128);
+          x.fillStyle = "#f2f5fb";
+          const fs = lines.some((l) => l.length > 9) ? 56 : 74;
+          x.font = SF.replace("64", fs);
+          lines.forEach((l, k) =>
+            x.fillText(
+              l,
+              w / 2,
+              235 + k * (fs + 8) - ((lines.length - 1) * (fs + 8)) / 2,
+            ),
+          );
+          x.fillStyle = col;
+          x.fillRect(w / 2 - 40, h - 66, 80, 2);
+        });
+      }
+      function art(col) {
+        return mk(256, 320, (x) => {
+          const g = x.createLinearGradient(0, 0, 0, 320);
+          g.addColorStop(0, "#0a1530");
+          g.addColorStop(0.6, col);
+          g.addColorStop(1, "#0a1530");
+          x.fillStyle = g;
+          x.fillRect(0, 0, 256, 320);
+          x.fillStyle = "#fff4d6";
+          x.beginPath();
+          x.arc(128, 110, 62, 0, 7);
+          x.fill();
+          x.globalCompositeOperation = "destination-out";
+          x.beginPath();
+          x.arc(150, 96, 50, 0, 7);
+          x.fill();
+          x.globalCompositeOperation = "source-over";
+          x.strokeStyle = "#fff";
+          x.globalAlpha = 0.4;
+          for (let i = -8; i <= 8; i++) {
+            x.beginPath();
+            x.moveTo(128, 215);
+            x.lineTo(128 + i * 40, 320);
+            x.stroke();
+          }
+          for (let j = 0; j < 7; j++) {
+            x.beginPath();
+            x.moveTo(0, 215 + j * j * 2.6);
+            x.lineTo(256, 215 + j * j * 2.6);
+            x.stroke();
+          }
+          x.globalAlpha = 1;
+          x.fillStyle = "#050912";
+          x.beginPath();
+          x.arc(128, 200, 26, Math.PI, 0);
+          x.fill();
+          x.fillRect(122, 172, 12, 28);
+          x.beginPath();
+          x.arc(128, 166, 7, 0, 7);
+          x.fill();
+        });
+      }
+      function plaque(big, small, col) {
+        return mk(360, 440, (x, w, h) => {
+          x.fillStyle = "#07101f";
+          x.fillRect(0, 0, w, h);
+          x.strokeStyle = col;
+          x.lineWidth = 2;
+          x.strokeRect(12, 12, w - 24, h - 24);
+          draw(x, IM, w / 2 - 26, 34, 52, 52);
+          x.textAlign = "center";
+          x.fillStyle = "#f2f5fb";
+          x.font =
+            "500 " +
+            (big.length > 7 ? 64 : 84) +
+            'px "Cormorant Garamond",Georgia,serif';
+          x.fillText(big, w / 2, 230);
+          x.fillStyle = "#a9b4c8";
+          x.font = "300 24px Inter,sans-serif";
+          x.fillText(small, w / 2, 290, w - 50);
+          x.fillStyle = col;
+          x.fillRect(w / 2 - 30, 340, 60, 2);
+        });
+      }
+      const FS = 1024,
+        rc = R / Math.cos(Math.PI / 6),
+        pu = FS / 2 / rc,
+        tp = (f, r) => [
+          FS / 2 + Math.sin(f) * r * pu,
+          FS / 2 + Math.cos(f) * r * pu,
+        ];
+      const hubTex = mk(
+        FS,
+        FS,
+        (x, w, h) => {
+          const g = x.createRadialGradient(
+            FS / 2,
+            FS / 2,
+            0,
+            FS / 2,
+            FS / 2,
+            FS / 2,
+          );
+          g.addColorStop(0, "#0f2250");
+          g.addColorStop(0.6, "#0a1634");
+          g.addColorStop(1, "#060d20");
+          x.fillStyle = g;
+          x.fillRect(0, 0, FS, FS);
+          x.strokeStyle = "rgba(120,170,255,.07)";
+          x.lineWidth = 1;
+          for (let i = 0; i <= 32; i++) {
+            x.beginPath();
+            x.moveTo(i * 32, 0);
+            x.lineTo(i * 32, FS);
+            x.moveTo(0, i * 32);
+            x.lineTo(FS, i * 32);
+            x.stroke();
+          }
+          [3.2, 6.4, 9.6, 12.8].forEach((a, j) => {
+            x.strokeStyle =
+              j % 2 ? "rgba(232,194,122,.28)" : "rgba(232,194,122,.5)";
+            x.lineWidth = j % 2 ? 1.5 : 3;
+            x.beginPath();
+            for (let k = 0; k <= 6; k++) {
+              const p = tp(
+                ((k * 60 + 30) * Math.PI) / 180,
+                a / Math.cos(Math.PI / 6),
+              );
+              k ? x.lineTo(p[0], p[1]) : x.moveTo(p[0], p[1]);
+            }
+            x.stroke();
+          });
+          P.forEach((r, k) => {
+            const a = tp(PH[k], 5.8),
+              b = tp(PH[k], R - 0.9);
+            x.save();
+            x.strokeStyle = hex(r.c);
+            x.shadowColor = hex(r.c);
+            x.shadowBlur = 16;
+            x.lineWidth = 5;
+            x.globalAlpha = 0.55;
+            x.beginPath();
+            x.moveTo(a[0], a[1]);
+            x.lineTo(b[0], b[1]);
+            x.stroke();
+            x.restore();
+            const e = tp(PH[k], R - 2.4);
+            x.fillStyle = hex(r.c);
+            x.globalAlpha = 0.9;
+            x.beginPath();
+            x.arc(e[0], e[1], 9, 0, 7);
+            x.fill();
+            x.globalAlpha = 1;
+          });
+          x.fillStyle = "#050a18";
+          x.beginPath();
+          x.arc(FS / 2, FS / 2, 5.3 * pu, 0, 7);
+          x.fill();
+          x.strokeStyle = "#e8c27a";
+          x.lineWidth = 4;
+          x.beginPath();
+          x.arc(FS / 2, FS / 2, 5.3 * pu, 0, 7);
+          x.stroke();
+          x.strokeStyle = "#005dac";
+          x.lineWidth = 10;
+          x.beginPath();
+          x.arc(FS / 2, FS / 2, 4.9 * pu, 0, 7);
+          x.stroke();
+          const lw = 7 * pu;
+          draw(
+            x,
+            IL,
+            FS / 2 - lw / 2,
+            FS / 2 - (lw * 48) / 228,
+            lw,
+            (lw * 48) / 114,
+          );
+        },
+        8,
+      );
+      const chTex = (c) =>
+        mk(
+          256,
+          512,
+          (x, w, h) => {
+            x.fillStyle = "#08122a";
+            x.fillRect(0, 0, w, h);
+            x.strokeStyle = "rgba(120,170,255,.07)";
+            for (let i = 0; i <= 16; i++) {
+              x.beginPath();
+              x.moveTo(i * 16, 0);
+              x.lineTo(i * 16, h);
+              x.moveTo(0, i * 32);
+              x.lineTo(w, i * 32);
+              x.stroke();
+            }
+            const g = x.createLinearGradient(w / 2 - 40, 0, w / 2 + 40, 0);
+            g.addColorStop(0, "transparent");
+            g.addColorStop(0.5, c);
+            g.addColorStop(1, "transparent");
+            x.globalAlpha = 0.55;
+            x.fillStyle = g;
+            x.fillRect(w / 2 - 40, 0, 80, h);
+            x.globalAlpha = 1;
+            x.strokeStyle = "rgba(232,194,122,.5)";
+            x.lineWidth = 3;
+            x.strokeRect(6, 0, w - 12, h);
+          },
+          8,
+        );
+      // materials
+      const gold = new THREE.MeshStandardMaterial({
+          color: 0xd9b46a,
+          metalness: 1,
+          roughness: 0.32,
+          envMapIntensity: 0.85,
+        }),
+        lac = new THREE.MeshStandardMaterial({
+          color: 0x0a1a3a,
+          metalness: 0.55,
+          roughness: 0.28,
+          envMapIntensity: 0.9,
+        });
+      const glossy = (c) =>
+        new THREE.MeshStandardMaterial({
+          color: c,
+          metalness: 0.9,
+          roughness: 0.16,
+          envMapIntensity: 1.3,
+          emissive: c,
+          emissiveIntensity: 0.18,
+        });
+      const box = (w, h, d, m, x, y, z, p = S) => {
+        const o = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), m);
+        o.position.set(x, y, z);
+        p.add(o);
+        return o;
+      };
+      const mesh = (g, m, x, y, z, p) => {
+        const o = new THREE.Mesh(g, m);
+        o.position.set(x, y, z);
+        p.add(o);
+        return o;
+      };
+      const FMs = [],
+        FM = (map, rough) => {
+          const m = new THREE.MeshStandardMaterial({
+            map,
+            roughness: rough || 0.62,
+            metalness: 0.15,
+            transparent: !!mir,
+            opacity: mir ? 0.8 : 1,
+            envMapIntensity: 0.8,
+          });
+          FMs.push(m);
+          return m;
+        };
+      let fxOn = true;
+      function setFX(v, auto) {
+        fxOn = v;
+        if (mir) mir.visible = v;
+        FMs.forEach((m) => {
+          m.transparent = v && !!mir;
+          m.opacity = v && mir ? 0.8 : 1;
+          m.needsUpdate = true;
+        });
+        $("fxBtn").textContent = v ? "FX on" : "FX off";
+        $("fxBtn").classList.toggle("on", !v);
+        if (auto)
+          showCard("Performance mode", "Effects reduced for smoother motion");
+      }
+      $("fxBtn").onclick = () => setFX(!fxOn);
+      if (LOW) $("fxBtn").style.display = "none";
+      // sky: gradient dome + moon + stars
+      const skyT = mk(4, 256, (x, w, h) => {
+        const g = x.createLinearGradient(0, 0, 0, h);
+        g.addColorStop(0, "#01030a");
+        g.addColorStop(0.55, "#071a3d");
+        g.addColorStop(0.8, "#123a78");
+        g.addColorStop(1, "#1d5db0");
+        x.fillStyle = g;
+        x.fillRect(0, 0, w, h);
+      });
+      mesh(
+        new THREE.SphereGeometry(300, 32, 16),
+        new THREE.MeshBasicMaterial({
+          map: skyT,
+          side: THREE.BackSide,
+          fog: false,
+          depthWrite: false,
+        }),
+        0,
+        0,
+        0,
+        S,
+      );
+      const moon = mesh(
+        new THREE.SphereGeometry(18, 48, 48),
+        new THREE.MeshBasicMaterial({ color: 0xe6f0ff, fog: false }),
+        90,
+        80,
+        -170,
+        S,
+      );
+      mesh(
+        new THREE.SphereGeometry(26, 32, 32),
+        new THREE.MeshBasicMaterial({
+          color: 0x6aa8ff,
+          transparent: true,
+          opacity: 0.12,
+          fog: false,
+        }),
+        90,
+        80,
+        -170,
+        S,
+      );
+      const pa = [];
+      for (let i = 0; i < 1600; i++) {
+        const a = Math.random() * 6.28,
+          r = 40 + Math.random() * 180,
+          y = Math.random() * 150;
+        pa.push(Math.cos(a) * r, 10 + y, Math.sin(a) * r);
+      }
+      const pg = new THREE.BufferGeometry();
+      pg.setAttribute("position", new THREE.Float32BufferAttribute(pa, 3));
+      const stars = new THREE.Points(
+        pg,
+        new THREE.PointsMaterial({
+          color: 0xcfe4ff,
+          size: 1.4,
+          map: spr,
+          transparent: true,
+          opacity: 0.95,
+          fog: false,
+          depthWrite: false,
+        }),
+      );
+      S.add(stars);
+      // hub floor
+      const hf = new THREE.Mesh(new THREE.CircleGeometry(rc, 6), FM(hubTex));
+      hf.rotation.x = -Math.PI / 2;
+      hf.position.y = 0.02;
+      hf.receiveShadow = true;
+      S.add(hf);
+      // pillars at hub corners
+      for (let k = 0; k < N; k++) {
+        const a = ((k * 60 + 30) * Math.PI) / 180,
+          x = Math.sin(a) * rc,
+          z = Math.cos(a) * rc;
+        mesh(new THREE.CylinderGeometry(0.55, 0.65, 12, 24), gold, x, 6, z, S);
+        mesh(new THREE.CylinderGeometry(0.8, 0.8, 0.5, 24), lac, x, 0.25, z, S);
+        mesh(new THREE.CylinderGeometry(0.8, 0.8, 0.5, 24), lac, x, 12, z, S);
+      }
+      // cornice ring (high, outside walkway sightline)
+      const rim = mesh(
+        new THREE.TorusGeometry(rc + 0.4, 0.18, 8, 6),
+        gold,
+        0,
+        12.2,
+        0,
+        S,
+      );
+      rim.rotation.x = Math.PI / 2;
+      rim.rotation.z = Math.PI / 6;
+      // ---------- 3D emblem from the supplied SVG (extruded), with graceful fallback
+      const mono = new THREE.Group();
+      mono.position.y = 10.5;
+      S.add(mono);
+      (function () {
+        let ok = false;
+        try {
+          if (THREE.SVGLoader) {
+            const data = new THREE.SVGLoader().parse(MARK),
+              g = new THREE.Group(),
+              blue = new THREE.MeshStandardMaterial({
+                color: 0x005dac,
+                metalness: 0.35,
+                roughness: 0.25,
+                emissive: 0x00356a,
+                emissiveIntensity: 0.5,
+                envMapIntensity: 1.2,
+                side: THREE.DoubleSide,
+              }),
+              white = new THREE.MeshStandardMaterial({
+                color: 0xffffff,
+                metalness: 0.2,
+                roughness: 0.3,
+                emissive: 0xbcd8ff,
+                emissiveIntensity: 0.85,
+                side: THREE.DoubleSide,
+              });
+            data.paths.forEach((p, i) => {
+              const sh = THREE.SVGLoader.createShapes(p);
+              if (!sh.length) return;
+              const isBlue = i === 0,
+                gm = new THREE.ExtrudeGeometry(sh, {
+                  depth: isBlue ? 5 : 2,
+                  bevelEnabled: true,
+                  bevelThickness: 0.25,
+                  bevelSize: 0.2,
+                  bevelSegments: 2,
+                  curveSegments: 10,
+                }),
+                m = new THREE.Mesh(gm, isBlue ? blue : white);
+              m.position.z = isBlue ? -2.5 : 2.5;
+              g.add(m);
+            });
+            g.scale.set(0.125, -0.125, 0.125);
+            g.position.set(-3, 3, 0);
+            const h1 = new THREE.Group();
+            h1.add(g);
+            const h2 = h1.clone();
+            h2.rotation.y = Math.PI;
+            mono.add(h1, h2);
+            ok = g.children.length > 2;
+          }
+        } catch (e) {
+          ok = false;
+        }
+        if (!ok) {
+          mono.clear();
+          box(6, 6, 0.4, gold, 0, 0, 0, mono);
+          const p = new THREE.Mesh(
+            new THREE.PlaneGeometry(5.6, 5.6),
+            new THREE.MeshBasicMaterial({
+              map: mk(256, 256, (x, w, h) => draw(x, IM, 0, 0, w, h)),
+            }),
+          );
+          p.position.z = 0.22;
+          mono.add(p);
+          const q = p.clone();
+          q.position.z = -0.22;
+          q.rotation.y = Math.PI;
+          mono.add(q);
+        }
+      })();
+      const rings = [0, 1].map((i) => {
+        const t = mesh(
+          new THREE.TorusGeometry(5.2 + i * 0.9, 0.05, 8, 90),
+          gold,
+          0,
+          10.5,
+          0,
+          S,
+        );
+        t.rotation.x = 1.1 + i * 0.5;
+        return t;
+      });
+      const orbs = new THREE.Group();
+      orbs.position.y = 10.5;
+      S.add(orbs);
+      for (let k = 0; k < 12; k++) {
+        const a = (k / 12) * 6.28;
+        mesh(
+          new THREE.SphereGeometry(0.15, 12, 12),
+          new THREE.MeshBasicMaterial({ color: k % 2 ? 0xffe2a8 : 0x8fc8ff }),
+          Math.cos(a) * 8,
+          Math.sin(k) * 0.9,
+          Math.sin(a) * 8,
+          orbs,
+        );
+      }
+      // ---------- gates, portals, chambers
+      const spin = [],
+        float = [],
+        frames = [],
+        gates = [],
+        signs = [],
+        swirl = [],
+        comets = [];
+      const veilT = mk(128, 256, (x, w, h) => {
+        const g = x.createLinearGradient(0, h, 0, 0);
+        g.addColorStop(0, "rgba(255,255,255,.95)");
+        g.addColorStop(0.6, "rgba(255,255,255,.3)");
+        g.addColorStop(1, "rgba(255,255,255,.08)");
+        x.fillStyle = g;
+        x.fillRect(0, 0, w, h);
+        x.globalCompositeOperation = "destination-in";
+        for (let i = 0; i < 14; i++) {
+          const gx = Math.random() * w,
+            gg = x.createLinearGradient(gx - 8, 0, gx + 8, 0);
+          gg.addColorStop(0, "transparent");
+          gg.addColorStop(
+            0.5,
+            "rgba(0,0,0," + (0.35 + Math.random() * 0.65) + ")",
+          );
+          gg.addColorStop(1, "transparent");
+          x.fillStyle = gg;
+          x.fillRect(gx - 8, 0, 16, h);
+        }
+        x.globalCompositeOperation = "source-over";
+      });
+      veilT.wrapS = THREE.RepeatWrapping;
+      function frame(tex, w, h, x, y, z, ry, p) {
+        const g = new THREE.Group();
+        box(w + 0.6, h + 0.6, 0.25, gold, 0, 0, 0, g);
+        const q = new THREE.Mesh(
+          new THREE.PlaneGeometry(w, h),
+          new THREE.MeshBasicMaterial({ map: tex }),
+        );
+        q.position.z = 0.14;
+        g.add(q);
+        g.position.set(x, y, z);
+        g.rotation.y = ry;
+        p.add(g);
+        frames.push(g);
+      }
+      function prod(i, m) {
+        const g = new THREE.Group(),
+          a = new THREE.MeshStandardMaterial({
+            color: 0xf2f5fb,
+            metalness: 0.6,
+            roughness: 0.18,
+            envMapIntensity: 1.2,
+          }),
+          gd = gold;
+        if (i === 0) {
+          [
+            [1.6, 1.2],
+            [1.2, 0.9],
+            [0.8, 0.6],
+          ].reduce((y, s) => {
+            mesh(
+              new THREE.BoxGeometry(s[0], s[1], s[0]),
+              m,
+              0,
+              y + s[1] / 2,
+              0,
+              g,
+            );
+            mesh(
+              new THREE.BoxGeometry(0.18, s[1] + 0.02, s[0] + 0.02),
+              gd,
+              0,
+              y + s[1] / 2,
+              0,
+              g,
+            );
+            return y + s[1];
+          }, -1.2);
+        }
+        if (i === 1) {
+          mesh(new THREE.TorusGeometry(1.25, 0.3, 24, 64), m, 0, 0, 0, g);
+          mesh(new THREE.SphereGeometry(0.65, 32, 32), gd, 0, 0, 0, g);
+        }
+        if (i === 2) {
+          mesh(new THREE.BoxGeometry(2, 1.3, 2), m, 0, -0.5, 0, g);
+          mesh(
+            new THREE.ConeGeometry(1.9, 1.2, 4),
+            gd,
+            0,
+            0.75,
+            0,
+            g,
+          ).rotation.y = Math.PI / 4;
+          mesh(new THREE.BoxGeometry(0.5, 0.8, 0.1), a, 0, -0.8, 1.03, g);
+        }
+        if (i === 3) {
+          for (let k = 0; k < 5; k++)
+            mesh(
+              new THREE.BoxGeometry(0.5, 0.8 + k * 0.5, 0.5),
+              k % 2 ? m : a,
+              k * 0.7 - 1.4,
+              -1.2 + (0.8 + k * 0.5) / 2,
+              0,
+              g,
+            );
+          mesh(
+            new THREE.ConeGeometry(0.3, 0.7, 16),
+            gd,
+            1.4,
+            1.6,
+            0,
+            g,
+          ).rotation.z = -0.7;
+        }
+        if (i === 4) {
+          for (let k = 0; k < 7; k++)
+            mesh(
+              new THREE.CylinderGeometry(1.1, 1.1, 0.22, 48),
+              k % 2 ? m : gd,
+              0,
+              -1.2 + k * 0.28,
+              0,
+              g,
+            );
+          mesh(
+            new THREE.CylinderGeometry(0.9, 0.9, 0.1, 48),
+            a,
+            0,
+            0.85,
+            0,
+            g,
+          ).rotation.z = 0.5;
+        }
+        if (i === 5) {
+          mesh(
+            new THREE.CylinderGeometry(1.4, 1.4, 0.35, 6),
+            m,
+            0,
+            0,
+            0,
+            g,
+          ).rotation.x = Math.PI / 2;
+          mesh(
+            new THREE.CylinderGeometry(0.9, 0.9, 0.4, 6),
+            gd,
+            0,
+            0,
+            0,
+            g,
+          ).rotation.x = Math.PI / 2;
+          mesh(new THREE.TorusGeometry(1.9, 0.04, 8, 60), a, 0, 0, 0, g);
+        }
+        g.children.forEach((o) => (o.castShadow = !LOW));
+        const wf = mesh(
+          new THREE.IcosahedronGeometry(2.4, 1),
+          new THREE.MeshBasicMaterial({
+            color: m.color,
+            wireframe: true,
+            transparent: true,
+            opacity: 0.3,
+          }),
+          0,
+          0,
+          0,
+          g,
+        );
+        spin.push(wf);
+        const orb = new THREE.Group();
+        for (let k = 0; k < 6; k++) {
+          const a2 = (k / 6) * 6.28;
+          mesh(
+            new THREE.SphereGeometry(0.13, 12, 12),
+            new THREE.MeshBasicMaterial({ color: 0xfff4d6 }),
+            Math.cos(a2) * 2.8,
+            Math.sin(k * 2) * 0.6,
+            Math.sin(a2) * 2.8,
+            orb,
+          );
+        }
+        g.add(orb);
+        spin.push(orb);
+        return g;
+      }
+      P.forEach((r, i) => {
+        const c = r.c,
+          hc = hex(c),
+          G = new THREE.Group();
+        G.rotation.y = PH[i];
+        S.add(G);
+        [-5.5, 5.5].forEach((x) => box(5.2, 12, 0.6, lac, x, 6, R, G));
+        box(5.8, 5, 0.6, lac, 0, 9.5, R, G);
+        [-3.05, 3.05].forEach((x) => {
+          box(0.25, 7.1, 0.8, gold, x, 3.55, R, G);
+          box(
+            0.06,
+            7,
+            0.1,
+            new THREE.MeshBasicMaterial({ color: c }),
+            x * 0.93,
+            3.5,
+            R - 0.42,
+            G,
+          );
+        });
+        box(6.35, 0.25, 0.8, gold, 0, 7.1, R, G);
+        box(
+          5.8,
+          0.07,
+          0.1,
+          new THREE.MeshBasicMaterial({ color: c }),
+          0,
+          6.9,
+          R - 0.42,
+          G,
+        );
+        const sp = new THREE.Mesh(
+          new THREE.PlaneGeometry(5.4, 3.9),
+          new THREE.MeshBasicMaterial({
+            map: signTex(r.sg, "ROOM 0" + (i + 1), hc),
+          }),
+        );
+        sp.position.set(0, 9.55, R - 0.32);
+        sp.rotation.y = Math.PI;
+        sp.userData.k = i;
+        G.add(sp);
+        signs.push(sp);
+        // portal veil
+        const vt = veilT.clone();
+        vt.needsUpdate = true;
+        vt.repeat.set(2, 1);
+        const vm = new THREE.MeshBasicMaterial({
+            map: vt,
+            color: c,
+            transparent: true,
+            opacity: 0.6,
+            blending: THREE.AdditiveBlending,
+            depthWrite: false,
+            side: THREE.DoubleSide,
+          }),
+          veil = new THREE.Mesh(new THREE.PlaneGeometry(5.9, 7), vm);
+        veil.position.set(0, 3.5, R);
+        G.add(veil);
+        gates.push({ k: i, vm, vt, o: 0.6 });
+        const comet = new THREE.Sprite(
+          new THREE.SpriteMaterial({
+            map: spr,
+            color: c,
+            blending: THREE.AdditiveBlending,
+            transparent: true,
+            depthWrite: false,
+          }),
+        );
+        comet.scale.set(1.1, 1.1, 1);
+        S.add(comet);
+        comets.push({ s: comet, k: i, o: i * 0.17 });
+        // chamber
+        const L = R + CL / 2,
+          ch = new THREE.Mesh(new THREE.PlaneGeometry(12, CL), FM(chTex(hc)));
+        ch.rotation.x = -Math.PI / 2;
+        ch.position.set(0, 0.02, L);
+        ch.receiveShadow = true;
+        G.add(ch);
+        [-6, 6].forEach((x) => {
+          box(0.5, 12, CL, lac, x, 6, L, G);
+          [3, 10, 17].forEach((z) =>
+            box(
+              0.07,
+              8,
+              0.12,
+              new THREE.MeshBasicMaterial({ color: c }),
+              x * 0.955,
+              5,
+              R + z,
+              G,
+            ),
+          );
+          box(0.7, 0.4, CL, gold, x * 0.97, 0.2, L, G);
+        });
+        box(12.4, 12, 0.6, lac, 0, 6, R + CL, G);
+        const bs = new THREE.Mesh(
+          new THREE.PlaneGeometry(6.4, 4.6),
+          new THREE.MeshBasicMaterial({
+            map: signTex(r.sg, "ROOM 0" + (i + 1), hc, 640, 460),
+          }),
+        );
+        bs.position.set(0, 6.6, R + CL - 0.35);
+        bs.rotation.y = Math.PI;
+        G.add(bs);
+        const lt = new THREE.PointLight(c, 1.1, 22);
+        lt.position.set(0, 7, R + 12);
+        G.add(lt);
+        frame(art(hc), 3.2, 4.2, -5.7, 5, R + 6, Math.PI / 2, G);
+        frame(
+          plaque(r.h[0], r.h[1], hc),
+          3,
+          3.7,
+          5.7,
+          4.6,
+          R + 10,
+          -Math.PI / 2,
+          G,
+        );
+        frame(art(hc), 3.2, 4.2, -5.7, 5, R + 17, Math.PI / 2, G);
+        const m = glossy(c);
+        mesh(
+          new THREE.CylinderGeometry(1.55, 1.75, 0.8, 48),
+          lac,
+          -2.6,
+          0.4,
+          R + 12,
+          G,
+        ).castShadow = !LOW;
+        mesh(
+          new THREE.TorusGeometry(1.62, 0.06, 12, 64),
+          gold,
+          -2.6,
+          0.82,
+          R + 12,
+          G,
+        ).rotation.x = Math.PI / 2;
+        const disc = mesh(
+          new THREE.CircleGeometry(2.6, 48),
+          new THREE.MeshBasicMaterial({
+            color: c,
+            transparent: true,
+            opacity: 0.25,
+            blending: THREE.AdditiveBlending,
+            depthWrite: false,
+          }),
+          -2.6,
+          0.05,
+          R + 12,
+          G,
+        );
+        disc.rotation.x = -Math.PI / 2;
+        const o = prod(i, m);
+        o.scale.setScalar(1.15);
+        o.position.set(-2.6, 3.7, R + 12);
+        G.add(o);
+        float.push({ o, s: i });
+        spin.push(o.children[0]);
+        const sa = [];
+        for (let k = 0; k < 180; k++) {
+          const a = Math.random() * 6.28,
+            rr = 2.4 + Math.random() * 1.6;
+          sa.push(Math.cos(a) * rr, Math.random() * 5.5, Math.sin(a) * rr);
+        }
+        const sg = new THREE.BufferGeometry();
+        sg.setAttribute("position", new THREE.Float32BufferAttribute(sa, 3));
+        const sw = new THREE.Points(
+          sg,
+          new THREE.PointsMaterial({
+            color: c,
+            size: 0.28,
+            map: spr,
+            transparent: true,
+            opacity: 0.9,
+            blending: THREE.AdditiveBlending,
+            depthWrite: false,
+          }),
+        );
+        sw.position.set(-2.6, 0, R + 12);
+        G.add(sw);
+        swirl.push(sw);
+      });
+      // ---------- traveller (refined)
+      const sk = new THREE.MeshStandardMaterial({
+          color: 0xc58c63,
+          roughness: 0.75,
+        }),
+        su = new THREE.MeshStandardMaterial({
+          color: 0x0a2a5e,
+          roughness: 0.5,
+          metalness: 0.1,
+          envMapIntensity: 0.6,
+        }),
+        sh = new THREE.MeshStandardMaterial({
+          color: 0xf4f7fb,
+          roughness: 0.6,
+        }),
+        ti = new THREE.MeshStandardMaterial({
+          color: 0x005dac,
+          roughness: 0.4,
+        }),
+        hr = new THREE.MeshStandardMaterial({
+          color: 0x1b1410,
+          roughness: 0.9,
+        }),
+        so = new THREE.MeshStandardMaterial({
+          color: 0x0b0b12,
+          roughness: 0.25,
+          metalness: 0.4,
+          envMapIntensity: 0.8,
+        }),
+        ey = new THREE.MeshBasicMaterial({ color: 0x111111 });
+      const man = new THREE.Group(),
+        body = new THREE.Group(),
+        J = {};
+      man.add(body);
+      const cy = (rt, rb, h, m, x, y, z, p, sx = 1, sz = 1) => {
+          const o = mesh(
+            new THREE.CylinderGeometry(rt, rb, h, 22),
+            m,
+            x,
+            y,
+            z,
+            p,
+          );
+          o.scale.set(sx, 1, sz);
+          o.castShadow = !LOW;
+          return o;
+        },
+        sp_ = (r, m, x, y, z, p, sx = 1, sy = 1, sz = 1) => {
+          const o = mesh(new THREE.SphereGeometry(r, 22, 16), m, x, y, z, p);
+          o.scale.set(sx, sy, sz);
+          o.castShadow = !LOW;
+          return o;
+        };
+      const torso = new THREE.Group();
+      torso.position.y = 1.75;
+      body.add(torso);
+      cy(0.5, 0.4, 1.1, su, 0, 0.55, 0, torso, 1, 0.62);
+      sp_(0.5, su, 0, 1.04, 0, torso, 1, 0.3, 0.62);
+      cy(0.14, 0.16, 0.22, sk, 0, 1.34, 0, torso);
+      cy(0.12, 0.2, 0.5, sh, 0, 0.9, -0.28, torso, 1, 0.2);
+      mesh(new THREE.BoxGeometry(0.11, 0.62, 0.03), ti, 0, 0.76, -0.315, torso);
+      const bm = new THREE.MeshBasicMaterial({
+        map: mk(256, 256, (x, w, h) => {
+          x.fillStyle = "#fff";
+          x.fillRect(16, 16, 224, 224);
+          draw(x, IM, 24, 24, 208, 208);
+        }),
+      });
+      const bdg = mesh(
+        new THREE.PlaneGeometry(0.3, 0.3),
+        bm,
+        0.2,
+        0.85,
+        -0.318,
+        torso,
+      );
+      bdg.rotation.y = Math.PI;
+      const bk = mesh(
+        new THREE.PlaneGeometry(0.85, 0.85),
+        bm,
+        0,
+        0.62,
+        0.32,
+        torso,
+      );
+      const hd_ = new THREE.Group();
+      hd_.position.set(0, 1.64, 0);
+      torso.add(hd_);
+      sp_(0.3, sk, 0, 0, 0, hd_, 1, 1.1, 1);
+      const cap = mesh(
+        new THREE.SphereGeometry(0.322, 26, 14, 0, 6.283, 0, 1.28),
+        hr,
+        0,
+        0.06,
+        0.03,
+        hd_,
+      );
+      cap.scale.set(1, 1.08, 1.04);
+      cap.castShadow = !LOW;
+      [-0.115, 0.115].forEach((x) => {
+        const b = mesh(
+          new THREE.BoxGeometry(0.1, 0.016, 0.02),
+          hr,
+          x,
+          0.1,
+          -0.29,
+          hd_,
+        );
+        b.rotation.z = x > 0 ? -0.12 : 0.12;
+      });
+      [
+        [-0.115, 0],
+        [0.115, 0],
+      ].forEach((e) => {
+        sp_(0.042, sh, e[0], 0.03, -0.275, hd_, 1.1, 0.8, 0.6);
+        sp_(0.026, ey, e[0], 0.03, -0.292, hd_);
+      });
+      sp_(0.045, sk, 0, -0.03, -0.305, hd_, 1, 1, 1.1);
+      const mo = mesh(
+        new THREE.BoxGeometry(0.12, 0.018, 0.02),
+        new THREE.MeshBasicMaterial({ color: 0x6b2f2a }),
+        0,
+        -0.13,
+        -0.285,
+        hd_,
+      );
+      [-0.3, 0.3].forEach((x) => sp_(0.06, sk, x, 0, 0, hd_, 0.6, 1, 1));
+      function arm(s) {
+        const sh_ = new THREE.Group();
+        sh_.position.set(s * 0.6, 1.08, 0);
+        torso.add(sh_);
+        sp_(0.16, su, 0, 0, 0, sh_);
+        cy(0.11, 0.09, 0.62, su, 0, -0.31, 0, sh_);
+        const el = new THREE.Group();
+        el.position.y = -0.62;
+        sh_.add(el);
+        sp_(0.095, su, 0, 0, 0, el);
+        cy(0.09, 0.07, 0.56, su, 0, -0.28, 0, el);
+        sp_(0.085, sk, 0, -0.6, 0, el);
+        return { sh: sh_, el };
+      }
+      function leg(s) {
+        const hp = new THREE.Group();
+        hp.position.set(s * 0.21, 0, 0);
+        body.add(hp);
+        hp.position.y = 1.75;
+        cy(0.17, 0.13, 0.86, su, 0, -0.43, 0, hp);
+        const kn = new THREE.Group();
+        kn.position.y = -0.86;
+        hp.add(kn);
+        sp_(0.13, su, 0, 0, 0, kn);
+        cy(0.13, 0.1, 0.8, su, 0, -0.4, 0, kn);
+        sp_(0.16, so, 0, -0.86, -0.09, kn, 1, 0.55, 1.9);
+        return { hp, kn };
+      }
+      J.la = arm(-1);
+      J.ra = arm(1);
+      J.ll = leg(-1);
+      J.rl = leg(1);
+      const blob = mesh(
+        new THREE.CircleGeometry(0.9, 32),
+        new THREE.MeshBasicMaterial({
+          color: 0,
+          transparent: true,
+          opacity: 0.35,
+          depthWrite: false,
+        }),
+        0,
+        0.03,
+        0,
+        man,
+      );
+      blob.rotation.x = -Math.PI / 2;
+      man.scale.setScalar(1.05);
+      S.add(man);
+      // ---------- input & loop
+      const K = {},
+        pad = {};
+      let yaw = 0,
+        pit = 0.3,
+        drag = null,
+        px = 0,
+        pz = 3,
+        phase = 0,
+        vx = 0,
+        vy = 0,
+        hd = 0,
+        introT = -1,
+        lastS = 0,
+        sm = null;
+      addEventListener("keydown", (e) => {
+        K[e.key.toLowerCase()] = 1;
+        if (e.key.startsWith("Arrow") && started) e.preventDefault();
+      });
+      addEventListener("keyup", (e) => (K[e.key.toLowerCase()] = 0));
+      document.querySelectorAll("#pad button").forEach((b) => {
+        const k = b.dataset.k;
+        b.onpointerdown = (e) => {
+          e.preventDefault();
+          pad[k] = 1;
+        };
+        ["pointerup", "pointerleave", "pointercancel"].forEach((ev) =>
+          b.addEventListener(ev, () => (pad[k] = 0)),
+        );
+      });
+      const RC = new THREE.Raycaster(),
+        mv2 = new THREE.Vector2();
+      canvas.onpointerdown = (e) => {
+        drag = { x: e.clientX, y: e.clientY, sx: e.clientX, sy: e.clientY };
+        canvas.setPointerCapture(e.pointerId);
+        canvas.style.cursor = "grabbing";
+      };
+      canvas.onpointermove = (e) => {
+        if (!drag) return;
+        yaw += (e.clientX - drag.x) * 0.006;
+        pit = Math.max(0.05, Math.min(0.8, pit + (e.clientY - drag.y) * 0.004));
+        drag.x = e.clientX;
+        drag.y = e.clientY;
+      };
+      canvas.onpointerup = (e) => {
+        if (
+          drag &&
+          started &&
+          Math.hypot(e.clientX - drag.sx, e.clientY - drag.sy) < 6
+        ) {
+          mv2.set(
+            (e.clientX / innerWidth) * 2 - 1,
+            -(e.clientY / innerHeight) * 2 + 1,
+          );
+          RC.setFromCamera(mv2, cam);
+          const h = RC.intersectObjects(signs)[0];
+          if (h) goTo(h.object.userData.k);
+        }
+        drag = null;
+        canvas.style.cursor = "grab";
+      };
+      canvas.addEventListener(
+        "wheel",
+        (e) => {
+          if (started) {
+            Q = [];
+            K.wheel = -Math.sign(e.deltaY) * 0.6;
+            clearTimeout(K.wt);
+            K.wt = setTimeout(() => (K.wheel = 0), 120);
+          }
+        },
+        { passive: true },
+      );
+      // ---------- intro: hold to open, then a cinematic reveal
+      let opened = false,
+        holding = false,
+        pp = 0,
+        t0 = 0;
+      const openDoor = () => {
+        if (opened) return;
+        opened = true;
+        holding = false;
+        audioInit();
+        whoosh();
+        const i = $("intro");
+        i.classList.add("open");
+        setTimeout(() => $("flash").classList.add("go"), 750);
+        setTimeout(() => {
+          i.classList.add("gone");
+          started = true;
+          introT = 0;
+          chime(0);
+          setTimeout(
+            () => showCard("Bajaj Finance", "The Product Rotunda"),
+            900,
+          );
+          $("help").style.opacity = 1;
+          setTimeout(() => ($("help").style.opacity = 0), 12000);
+        }, 1350);
+      };
+      const dw = $("doorw"),
+        setP = (v) => {
+          pp = v;
+          $("intro").style.setProperty("--p", v);
+        };
+      function charge() {
+        if (opened) return;
+        if (!holding) {
+          setP(Math.max(0, pp - 0.05));
+          $("hint").textContent = "Hold the logo to open the door";
+          if (pp > 0) requestAnimationFrame(charge);
+          return;
+        }
+        setP(Math.min(1, pp + 0.017));
+        $("hint").textContent =
+          pp > 0.6 ? "Something is waiting inside…" : "Keep holding…";
+        if (pp >= 1) {
+          openDoor();
+          return;
+        }
+        requestAnimationFrame(charge);
+      }
+      dw.onpointerdown = (e) => {
+        if (opened) return;
+        audioInit();
+        t0 = performance.now();
+        holding = true;
+        charge();
+      };
+      ["pointerup", "pointerleave", "pointercancel"].forEach((ev) =>
+        dw.addEventListener(ev, () => {
+          if (holding && performance.now() - t0 < 260) openDoor();
+          holding = false;
+          if (!opened) charge();
+        }),
+      );
+      dw.onkeydown = (e) => {
+        if (e.key === "Enter" || e.key === " ") openDoor();
+      };
+      $("intro").addEventListener("pointermove", (e) => {
+        const s = $("stage").style;
+        s.setProperty("--mx", ((e.clientX / innerWidth - 0.5) * 2).toFixed(2));
+        s.setProperty("--my", ((e.clientY / innerHeight - 0.5) * 2).toFixed(2));
+      });
+      document.querySelectorAll("[data-n]").forEach((el) => {
+        const n = +el.dataset.n,
+          d = +(el.dataset.d || 0),
+          pre = el.dataset.pre || "",
+          suf = el.dataset.suf || "",
+          s0 = performance.now();
+        (function f(t) {
+          const k = Math.min(1, (t - s0) / 1800),
+            v = n * (1 - Math.pow(1 - k, 3));
+          el.textContent =
+            pre +
+            (d ? v.toFixed(d) : Math.round(v).toLocaleString("en-IN")) +
+            suf;
+          if (k < 1) requestAnimationFrame(f);
+        })(s0);
+      });
+      (function () {
+        const c = $("ic"),
+          x = c.getContext("2d");
+        let w,
+          h,
+          S2 = [],
+          sh2 = null;
+        const rz = () => {
+          w = c.width = innerWidth;
+          h = c.height = innerHeight;
+          S2 = Array.from({ length: Math.round((w * h) / 9000) }, () => ({
+            x: Math.random() * w,
+            y: Math.random() * h,
+            r: Math.random() * 1.4 + 0.3,
+            p: Math.random() * 6.28,
+            s: Math.random() * 0.02 + 0.005,
+          }));
+        };
+        rz();
+        addEventListener("resize", rz);
+        (function f() {
+          if ($("intro").classList.contains("gone")) return;
+          requestAnimationFrame(f);
+          x.clearRect(0, 0, w, h);
+          S2.forEach((s) => {
+            s.p += s.s;
+            x.globalAlpha = 0.35 + 0.65 * Math.abs(Math.sin(s.p));
+            x.fillStyle = "#cfe4ff";
+            x.fillRect(s.x, s.y, s.r, s.r);
+          });
+          if (!sh2 && Math.random() < 0.008)
+            sh2 = {
+              x: Math.random() * w * 0.7,
+              y: Math.random() * h * 0.4,
+              l: 0,
+            };
+          if (sh2) {
+            sh2.l += 14;
+            sh2.x += 14;
+            sh2.y += 6;
+            x.globalAlpha = 1;
+            const g = x.createLinearGradient(
+              sh2.x,
+              sh2.y,
+              sh2.x - 90,
+              sh2.y - 40,
+            );
+            g.addColorStop(0, "#fff");
+            g.addColorStop(1, "rgba(255,255,255,0)");
+            x.strokeStyle = g;
+            x.lineWidth = 1.5;
+            x.beginPath();
+            x.moveTo(sh2.x, sh2.y);
+            x.lineTo(sh2.x - 90, sh2.y - 40);
+            x.stroke();
+            if (sh2.l > 800) sh2 = null;
+          }
+        })();
+      })();
+      rs();
+      addEventListener("resize", rs);
+      const wrap = (a) => Math.atan2(Math.sin(a), Math.cos(a)),
+        ease = (t) =>
+          t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+      let fN = 0,
+        fT = 0;
+      const clock = new THREE.Clock(),
+        chip = $("chip"),
+        cpos = new THREE.Vector3(),
+        ctar = new THREE.Vector3(),
+        sp0 = new THREE.Vector3(5, 1.1, 7.5),
+        st0 = new THREE.Vector3(0, 10.5, 0);
+      function tick() {
+        requestAnimationFrame(tick);
+        const dt = Math.min(clock.getDelta(), 0.05),
+          t = clock.elapsedTime;
+        let iz = 0,
+          tr = 0;
+        if ((started && introT >= 1) || (started && introT < 0)) {
+          if (K.w || K.arrowup || pad.u) iz += 1;
+          if (K.s || K.arrowdown || pad.d) iz -= 1;
+          if (K.wheel) iz += K.wheel;
+          if (K.a || K.arrowleft || pad.l) tr += 1;
+          if (K.d || K.arrowright || pad.r) tr -= 1;
+          if (Math.abs(iz) > 0.01) {
+            Q = [];
+            if (tour) stopTour();
+          }
+          yaw += tr * 1.9 * dt;
+          if (tour && !Q.length) {
+            if (tourW <= 0) {
+              if (tourI >= N) stopTour();
+              else {
+                Q = route(tourI++);
+                tourW = 8;
+              }
+            } else tourW -= dt;
+          }
+        }
+        let mx = -Math.sin(yaw) * iz,
+          mz = -Math.cos(yaw) * iz;
+        if (Q.length && started && introT >= 1) {
+          const w = Q[0],
+            dx = w.x - px,
+            dz = w.z - pz,
+            d = Math.hypot(dx, dz);
+          if (d < 0.6) Q.shift();
+          else {
+            mx = dx / d;
+            mz = dz / d;
+            yaw += wrap(Math.atan2(-mx, -mz) - yaw) * Math.min(1, dt * 1.6);
+          }
+        }
+        const mv = Math.hypot(mx, mz);
+        if (mv > 0.01) {
+          const sp = (K.shift ? 9 : 5.5) * Math.min(1, mv);
+          let nx = px + (mx / mv) * sp * dt,
+            nz = pz + (mz / mv) * sp * dt;
+          if (!walk(nx, nz, 0.5)) {
+            if (walk(nx, pz, 0.5)) nz = pz;
+            else if (walk(px, nz, 0.5)) nx = px;
+            else {
+              nx = px;
+              nz = pz;
+            }
+          }
+          px = nx;
+          pz = nz;
+          phase += sp * dt * 1.75;
+          hd += wrap(Math.atan2(-mx, -mz) - hd) * Math.min(1, dt * 10);
+        }
+        const k = mv > 0.01 ? Math.min(mv, 1) : 0,
+          s = Math.sin(phase),
+          c = Math.cos(phase);
+        // joint-based walk cycle
+        J.ll.hp.rotation.x = s * 0.7 * k;
+        J.rl.hp.rotation.x = -s * 0.7 * k;
+        J.ll.kn.rotation.x = -Math.max(0, c) * 0.95 * k;
+        J.rl.kn.rotation.x = -Math.max(0, -c) * 0.95 * k;
+        J.la.sh.rotation.x = -s * 0.55 * k + Math.sin(t * 1.3) * 0.03;
+        J.ra.sh.rotation.x = s * 0.55 * k + Math.sin(t * 1.3 + 1) * 0.03;
+        J.la.el.rotation.x = 0.25 + Math.max(0, s) * 0.5 * k;
+        J.ra.el.rotation.x = 0.25 + Math.max(0, -s) * 0.5 * k;
+        body.position.y =
+          Math.abs(Math.cos(phase)) * 0.09 * k +
+          Math.sin(t * 1.8) * 0.012 * (1 - k);
+        torso.rotation.y = -s * 0.14 * k;
+        torso.rotation.x = 0.04 * k + Math.sin(t * 1.8) * 0.01;
+        hd_.rotation.y = Math.sin(t * 0.6) * 0.18 * (1 - k);
+        const sg = Math.sign(s);
+        if (k > 0.3 && sg !== lastS) {
+          step();
+          lastS = sg;
+        }
+        man.position.set(px, 0, pz);
+        man.rotation.y = hd;
+        // portals dissolve as you approach; comets run along the guide lines
+        gates.forEach((g) => {
+          const c2 = pt(g.k, R),
+            near = Math.hypot(px - c2.x, pz - c2.z) < 7,
+            to = near ? 0 : 0.55 + 0.1 * Math.sin(t * 2 + g.k);
+          g.o += (to - g.o) * Math.min(1, dt * 3);
+          g.vm.opacity = g.o;
+          g.vt.offset.x = t * 0.05 * (g.k % 2 ? 1 : -1);
+        });
+        comets.forEach((cm) => {
+          const u = 5.8 + ((t * 0.22 + cm.o) % 1) * (R - 7.5),
+            p = pt(cm.k, u);
+          cm.s.position.set(p.x, 0.25, p.z);
+          cm.s.material.opacity = Math.sin(((u - 5.8) / (R - 7.5)) * Math.PI);
+        });
+        const zn = zone(px, pz),
+          inK = zn.k >= 0 && zn.u > R + 3 ? zn.k : -1;
+        if (started && introT >= 1 && inK !== room) enter(inK);
+        let nk = -1;
+        if (started && introT >= 1 && inK < 0) {
+          let b = 9.5;
+          for (let q = 0; q < N; q++) {
+            const c2 = pt(q, R),
+              d = Math.hypot(px - c2.x, pz - c2.z);
+            if (d < b) {
+              b = d;
+              nk = q;
+            }
+          }
+        }
+        if (nk !== chipK) {
+          chipK = nk;
+          if (nk >= 0) {
+            chip.innerHTML =
+              "Door 0" + (nk + 1) + " · <b>" + P[nk].n + "</b> — walk in";
+            chip.classList.add("show");
+          } else chip.classList.remove("show");
+        }
+        $("me").style.left = 50 + px * MSP + "%";
+        $("me").style.top = 50 + pz * MSP + "%";
+        // camera: intro hero shot (looking up at the emblem) sweeps down and settles behind the traveller
+        const asp = innerWidth / innerHeight,
+          D = asp < 1 ? 10.8 : 9,
+          cp = Math.cos(pit);
+        let cx,
+          cz,
+          dd = D;
+        for (; dd > 1.4; dd -= 0.5) {
+          cx = px + Math.sin(yaw) * cp * dd;
+          cz = pz + Math.cos(yaw) * cp * dd;
+          if (walk(cx, cz, 0.3)) break;
+        }
+        cpos.set(cx, 2.6 + Math.sin(pit) * dd, cz);
+        ctar.set(px, 2.4, pz);
+        let fov = asp < 1 ? 64 : 55;
+        if (!started) {
+          cpos.copy(sp0);
+          ctar.copy(st0);
+          fov = 78;
+        } else if (introT < 1) {
+          introT = Math.min(1, introT + dt / 4.6);
+          const e = ease(introT);
+          cpos.lerpVectors(sp0, cpos, e);
+          ctar.lerpVectors(st0, ctar, e);
+          fov = 78 + (fov - 78) * e;
+        }
+        if (!sm) {
+          sm = { p: cpos.clone(), t: ctar.clone() };
+        }
+        const kd = started && introT >= 1 ? Math.min(1, dt * 9) : 1;
+        sm.p.lerp(cpos, kd);
+        sm.t.lerp(ctar, kd);
+        cam.position.copy(sm.p);
+        cam.lookAt(sm.t);
+        if (Math.abs(cam.fov - fov) > 0.05) {
+          cam.fov = fov;
+          cam.updateProjectionMatrix();
+        }
+        const open = room >= 0 && started && !minimised,
+          mob = MQ.matches;
+        vx += ((open && !mob ? -0.17 : 0) - vx) * 0.06;
+        vy += ((open && mob ? 0.19 : 0) - vy) * 0.06;
+        cam.setViewOffset(
+          innerWidth,
+          innerHeight,
+          vx * innerWidth,
+          vy * innerHeight,
+          innerWidth,
+          innerHeight,
+        );
+        key.position.set(px + 6, 16, pz + 5);
+        key.target.position.set(px, 0, pz);
+        const my = asp < 1 ? 13.5 : 10.5;
+        mono.position.y = my;
+        orbs.position.y = my;
+        rings.forEach((r) => (r.position.y = my));
+        mono.rotation.y = t * 0.4;
+        rings.forEach(
+          (r, i) => (r.rotation.z = t * (0.15 + i * 0.1) * (i ? -1 : 1)),
+        );
+        orbs.rotation.y = -t * 0.3;
+        swirl.forEach((s2, i) => (s2.rotation.y += 0.004 * (i % 2 ? 1 : -1)));
+        spin.forEach((o, i) => (o.rotation.y += 0.005 + i * 0.0002));
+        float.forEach(
+          (f) => (f.o.position.y = 3.7 + Math.sin(t * 0.9 + f.s) * 0.45),
+        );
+        frames.forEach((f, i) => (f.rotation.x = Math.sin(t * 0.7 + i) * 0.01));
+        stars.rotation.y = t * 0.004;
+        if (started && introT >= 1 && !LOW && fxOn) {
+          fN++;
+          fT += dt;
+          if (fN === 150) {
+            if (fT / 150 > 0.045) setFX(false, true);
+          }
+        }
+        if (comp && fxOn) comp.render();
+        else W.render(S, cam);
+      }
+      enter(-1);
+      tick();
+    </script>
+  </body>
+</html>

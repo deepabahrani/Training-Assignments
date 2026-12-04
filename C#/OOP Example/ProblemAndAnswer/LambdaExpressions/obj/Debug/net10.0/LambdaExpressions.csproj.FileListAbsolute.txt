@@ -1,0 +1,15 @@
+C:\Users\hp\Desktop\.net\C#\OOP Example\ProblemAndAnswer\LambdaExpressions\bin\Debug\net10.0\LambdaExpressions.exe
+C:\Users\hp\Desktop\.net\C#\OOP Example\ProblemAndAnswer\LambdaExpressions\bin\Debug\net10.0\LambdaExpressions.deps.json
+C:\Users\hp\Desktop\.net\C#\OOP Example\ProblemAndAnswer\LambdaExpressions\bin\Debug\net10.0\LambdaExpressions.runtimeconfig.json
+C:\Users\hp\Desktop\.net\C#\OOP Example\ProblemAndAnswer\LambdaExpressions\bin\Debug\net10.0\LambdaExpressions.dll
+C:\Users\hp\Desktop\.net\C#\OOP Example\ProblemAndAnswer\LambdaExpressions\bin\Debug\net10.0\LambdaExpressions.pdb
+C:\Users\hp\Desktop\.net\C#\OOP Example\ProblemAndAnswer\LambdaExpressions\obj\Debug\net10.0\LambdaExpressions.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Desktop\.net\C#\OOP Example\ProblemAndAnswer\LambdaExpressions\obj\Debug\net10.0\LambdaExpressions.AssemblyInfoInputs.cache
+C:\Users\hp\Desktop\.net\C#\OOP Example\ProblemAndAnswer\LambdaExpressions\obj\Debug\net10.0\LambdaExpressions.AssemblyInfo.cs
+C:\Users\hp\Desktop\.net\C#\OOP Example\ProblemAndAnswer\LambdaExpressions\obj\Debug\net10.0\LambdaExpressions.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\.net\C#\OOP Example\ProblemAndAnswer\LambdaExpressions\obj\Debug\net10.0\LambdaExpressions.dll
+C:\Users\hp\Desktop\.net\C#\OOP Example\ProblemAndAnswer\LambdaExpressions\obj\Debug\net10.0\refint\LambdaExpressions.dll
+C:\Users\hp\Desktop\.net\C#\OOP Example\ProblemAndAnswer\LambdaExpressions\obj\Debug\net10.0\LambdaExpressions.pdb
+C:\Users\hp\Desktop\.net\C#\OOP Example\ProblemAndAnswer\LambdaExpressions\obj\Debug\net10.0\LambdaExpressions.genruntimeconfig.cache
+C:\Users\hp\Desktop\.net\C#\OOP Example\ProblemAndAnswer\LambdaExpressions\obj\Debug\net10.0\ref\LambdaExpressions.dll
+C:\Users\hp\Desktop\.net\C#\OOP Example\ProblemAndAnswer\LambdaExpressions\obj\Debug\net10.0\LambdaEx.4084BFAF.Up2Date

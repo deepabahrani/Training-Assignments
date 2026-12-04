@@ -1,0 +1,217 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hp\\Desktop\\.net\\C#\\DisconnectedApproach_Task\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\hp\\Desktop\\.net\\C#\\DisconnectedApproach_Task\\Database\\EmployeeStoredProcedures.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Database\\EmployeeStoredProcedures.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|PO.DAL\\PO.DAL.csproj|c:\\users\\hp\\desktop\\.net\\c#\\disconnectedapproach_task\\po.dal\\productcrudoperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|PO.DAL\\PO.DAL.csproj|solutionrelative:po.dal\\productcrudoperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|PO.DAL\\PO.DAL.csproj|c:\\users\\hp\\desktop\\.net\\c#\\disconnectedapproach_task\\po.dal\\employeecrudoperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|PO.DAL\\PO.DAL.csproj|solutionrelative:po.dal\\employeecrudoperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{222BE454-E1E9-18B8-E1E5-7A4910870BE3}|PO.UI\\PO.UI.csproj|c:\\users\\hp\\desktop\\.net\\c#\\disconnectedapproach_task\\po.ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{222BE454-E1E9-18B8-E1E5-7A4910870BE3}|PO.UI\\PO.UI.csproj|solutionrelative:po.ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{042FAD7A-08B5-8C59-696E-03E1C265FC9E}|PO.Models\\PO.Models.csproj|c:\\users\\hp\\desktop\\.net\\c#\\disconnectedapproach_task\\po.models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{042FAD7A-08B5-8C59-696E-03E1C265FC9E}|PO.Models\\PO.Models.csproj|solutionrelative:po.models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{042FAD7A-08B5-8C59-696E-03E1C265FC9E}|PO.Models\\PO.Models.csproj|c:\\users\\hp\\desktop\\.net\\c#\\disconnectedapproach_task\\po.models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{042FAD7A-08B5-8C59-696E-03E1C265FC9E}|PO.Models\\PO.Models.csproj|solutionrelative:po.models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{042FAD7A-08B5-8C59-696E-03E1C265FC9E}|PO.Models\\PO.Models.csproj|c:\\users\\hp\\desktop\\.net\\c#\\disconnectedapproach_task\\po.models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{042FAD7A-08B5-8C59-696E-03E1C265FC9E}|PO.Models\\PO.Models.csproj|solutionrelative:po.models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{042FAD7A-08B5-8C59-696E-03E1C265FC9E}|PO.Models\\PO.Models.csproj|c:\\users\\hp\\desktop\\.net\\c#\\disconnectedapproach_task\\po.models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{042FAD7A-08B5-8C59-696E-03E1C265FC9E}|PO.Models\\PO.Models.csproj|solutionrelative:po.models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|PO.DAL\\PO.DAL.csproj|c:\\users\\hp\\desktop\\.net\\c#\\disconnectedapproach_task\\po.dal\\customercrudoperation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|PO.DAL\\PO.DAL.csproj|solutionrelative:po.dal\\customercrudoperation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|PO.DAL\\PO.DAL.csproj|c:\\users\\hp\\desktop\\.net\\c#\\disconnectedapproach_task\\po.dal\\categorycrudoperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|PO.DAL\\PO.DAL.csproj|solutionrelative:po.dal\\categorycrudoperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|PO.DAL\\PO.DAL.csproj|c:\\users\\hp\\desktop\\.net\\c#\\disconnectedapproach_task\\po.dal\\po.dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|PO.DAL\\PO.DAL.csproj|solutionrelative:po.dal\\po.dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\hp\\Desktop\\.net\\C#\\DisconnectedApproach_Task\\Database\\EmployeeStoredProcedures.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Database\\EmployeeStoredProcedures.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeeStoredProcedures.sql ",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\DisconnectedApproach_Task\\Database\\EmployeeStoredProcedures.sql",
+              "RelativeDocumentMoniker": "Database\\EmployeeStoredProcedures.sql",
+              "ToolTip": "EmployeeStoredProcedures.sql ",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-11-18T02:28:23.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PO.DAL.csproj",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\DisconnectedApproach_Task\\PO.DAL\\PO.DAL.csproj",
+              "RelativeDocumentMoniker": "PO.DAL\\PO.DAL.csproj",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\DisconnectedApproach_Task\\PO.DAL\\PO.DAL.csproj",
+              "RelativeToolTip": "PO.DAL\\PO.DAL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-17T18:55:45.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CategoryCrudOperations.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\DisconnectedApproach_Task\\PO.DAL\\CategoryCrudOperations.cs",
+              "RelativeDocumentMoniker": "PO.DAL\\CategoryCrudOperations.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\DisconnectedApproach_Task\\PO.DAL\\CategoryCrudOperations.cs",
+              "RelativeToolTip": "PO.DAL\\CategoryCrudOperations.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T18:57:59.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmployeeCrudOperations.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\DisconnectedApproach_Task\\PO.DAL\\EmployeeCrudOperations.cs",
+              "RelativeDocumentMoniker": "PO.DAL\\EmployeeCrudOperations.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\DisconnectedApproach_Task\\PO.DAL\\EmployeeCrudOperations.cs",
+              "RelativeToolTip": "PO.DAL\\EmployeeCrudOperations.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAD4vxwAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T18:56:45.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CustomerCrudOperation.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\DisconnectedApproach_Task\\PO.DAL\\CustomerCrudOperation.cs",
+              "RelativeDocumentMoniker": "PO.DAL\\CustomerCrudOperation.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\DisconnectedApproach_Task\\PO.DAL\\CustomerCrudOperation.cs",
+              "RelativeToolTip": "PO.DAL\\CustomerCrudOperation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T18:56:17.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\DisconnectedApproach_Task\\PO.Models\\Customer.cs",
+              "RelativeDocumentMoniker": "PO.Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\DisconnectedApproach_Task\\PO.Models\\Customer.cs",
+              "RelativeToolTip": "PO.Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T18:55:37.274Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\DisconnectedApproach_Task\\PO.Models\\Product.cs",
+              "RelativeDocumentMoniker": "PO.Models\\Product.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\DisconnectedApproach_Task\\PO.Models\\Product.cs",
+              "RelativeToolTip": "PO.Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T18:53:32.947Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\DisconnectedApproach_Task\\PO.Models\\Category.cs",
+              "RelativeDocumentMoniker": "PO.Models\\Category.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\DisconnectedApproach_Task\\PO.Models\\Category.cs",
+              "RelativeToolTip": "PO.Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T18:52:27.091Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\DisconnectedApproach_Task\\PO.UI\\Program.cs",
+              "RelativeDocumentMoniker": "PO.UI\\Program.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\DisconnectedApproach_Task\\PO.UI\\Program.cs",
+              "RelativeToolTip": "PO.UI\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T18:50:51.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductCrudOperations.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\DisconnectedApproach_Task\\PO.DAL\\ProductCrudOperations.cs",
+              "RelativeDocumentMoniker": "PO.DAL\\ProductCrudOperations.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\DisconnectedApproach_Task\\PO.DAL\\ProductCrudOperations.cs",
+              "RelativeToolTip": "PO.DAL\\ProductCrudOperations.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAACMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T18:50:24.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\DisconnectedApproach_Task\\PO.Models\\Employee.cs",
+              "RelativeDocumentMoniker": "PO.Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\DisconnectedApproach_Task\\PO.Models\\Employee.cs",
+              "RelativeToolTip": "PO.Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T18:49:46.96Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+C:\Users\hp\Desktop\.net\C#\OOP Example\BajajInterviewApp\BajajInterviewApp\bin\Debug\net10.0\BajajInterviewApp.exe
+C:\Users\hp\Desktop\.net\C#\OOP Example\BajajInterviewApp\BajajInterviewApp\bin\Debug\net10.0\BajajInterviewApp.deps.json
+C:\Users\hp\Desktop\.net\C#\OOP Example\BajajInterviewApp\BajajInterviewApp\bin\Debug\net10.0\BajajInterviewApp.runtimeconfig.json
+C:\Users\hp\Desktop\.net\C#\OOP Example\BajajInterviewApp\BajajInterviewApp\bin\Debug\net10.0\BajajInterviewApp.dll
+C:\Users\hp\Desktop\.net\C#\OOP Example\BajajInterviewApp\BajajInterviewApp\bin\Debug\net10.0\BajajInterviewApp.pdb
+C:\Users\hp\Desktop\.net\C#\OOP Example\BajajInterviewApp\BajajInterviewApp\obj\Debug\net10.0\BajajInterviewApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Desktop\.net\C#\OOP Example\BajajInterviewApp\BajajInterviewApp\obj\Debug\net10.0\BajajInterviewApp.AssemblyInfoInputs.cache
+C:\Users\hp\Desktop\.net\C#\OOP Example\BajajInterviewApp\BajajInterviewApp\obj\Debug\net10.0\BajajInterviewApp.AssemblyInfo.cs
+C:\Users\hp\Desktop\.net\C#\OOP Example\BajajInterviewApp\BajajInterviewApp\obj\Debug\net10.0\BajajInterviewApp.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\.net\C#\OOP Example\BajajInterviewApp\BajajInterviewApp\obj\Debug\net10.0\BajajInterviewApp.dll
+C:\Users\hp\Desktop\.net\C#\OOP Example\BajajInterviewApp\BajajInterviewApp\obj\Debug\net10.0\refint\BajajInterviewApp.dll
+C:\Users\hp\Desktop\.net\C#\OOP Example\BajajInterviewApp\BajajInterviewApp\obj\Debug\net10.0\BajajInterviewApp.pdb
+C:\Users\hp\Desktop\.net\C#\OOP Example\BajajInterviewApp\BajajInterviewApp\obj\Debug\net10.0\BajajInterviewApp.genruntimeconfig.cache
+C:\Users\hp\Desktop\.net\C#\OOP Example\BajajInterviewApp\BajajInterviewApp\obj\Debug\net10.0\ref\BajajInterviewApp.dll
+C:\Users\hp\Desktop\.net\C#\OOP Example\BajajInterviewApp\BajajInterviewApp\obj\Debug\net10.0\BajajInt.BBCC631B.Up2Date

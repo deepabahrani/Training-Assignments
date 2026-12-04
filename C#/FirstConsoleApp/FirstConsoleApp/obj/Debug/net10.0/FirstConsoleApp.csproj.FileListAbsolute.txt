@@ -1,0 +1,15 @@
+C:\Users\hp\Desktop\.net\C#\FirstConsoleApp\FirstConsoleApp\bin\Debug\net10.0\FirstConsoleApp.exe
+C:\Users\hp\Desktop\.net\C#\FirstConsoleApp\FirstConsoleApp\bin\Debug\net10.0\FirstConsoleApp.deps.json
+C:\Users\hp\Desktop\.net\C#\FirstConsoleApp\FirstConsoleApp\bin\Debug\net10.0\FirstConsoleApp.runtimeconfig.json
+C:\Users\hp\Desktop\.net\C#\FirstConsoleApp\FirstConsoleApp\bin\Debug\net10.0\FirstConsoleApp.dll
+C:\Users\hp\Desktop\.net\C#\FirstConsoleApp\FirstConsoleApp\bin\Debug\net10.0\FirstConsoleApp.pdb
+C:\Users\hp\Desktop\.net\C#\FirstConsoleApp\FirstConsoleApp\obj\Debug\net10.0\FirstConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Desktop\.net\C#\FirstConsoleApp\FirstConsoleApp\obj\Debug\net10.0\FirstConsoleApp.AssemblyInfoInputs.cache
+C:\Users\hp\Desktop\.net\C#\FirstConsoleApp\FirstConsoleApp\obj\Debug\net10.0\FirstConsoleApp.AssemblyInfo.cs
+C:\Users\hp\Desktop\.net\C#\FirstConsoleApp\FirstConsoleApp\obj\Debug\net10.0\FirstConsoleApp.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\.net\C#\FirstConsoleApp\FirstConsoleApp\obj\Debug\net10.0\FirstConsoleApp.dll
+C:\Users\hp\Desktop\.net\C#\FirstConsoleApp\FirstConsoleApp\obj\Debug\net10.0\refint\FirstConsoleApp.dll
+C:\Users\hp\Desktop\.net\C#\FirstConsoleApp\FirstConsoleApp\obj\Debug\net10.0\FirstConsoleApp.pdb
+C:\Users\hp\Desktop\.net\C#\FirstConsoleApp\FirstConsoleApp\obj\Debug\net10.0\FirstConsoleApp.genruntimeconfig.cache
+C:\Users\hp\Desktop\.net\C#\FirstConsoleApp\FirstConsoleApp\obj\Debug\net10.0\ref\FirstConsoleApp.dll
+C:\Users\hp\Desktop\.net\C#\FirstConsoleApp\FirstConsoleApp\obj\Debug\net10.0\FirstCon.484EE96D.Up2Date

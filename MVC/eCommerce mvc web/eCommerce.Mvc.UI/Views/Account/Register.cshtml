@@ -1,0 +1,40 @@
+@model RegisterViewModel
+@{
+    ViewData["Title"] = "Sign up";
+}
+<section class="container section-wrap narrow">
+    <div class="auth-card">
+        <span class="eyebrow">JOIN SEREIN</span>
+        <h1 class="auth-title">Create your account</h1>
+
+        <form method="post" asp-controller="Account" asp-action="Register">
+            <input type="hidden" asp-for="ReturnUrl" />
+            <div asp-validation-summary="ModelOnly" class="alert-box"></div>
+
+            <div class="field">
+                <label asp-for="FullName">Full name</label>
+                <input asp-for="FullName" autocomplete="name" required />
+                <span asp-validation-for="FullName" class="field-error"></span>
+            </div>
+            <div class="field">
+                <label asp-for="Email">Email</label>
+                <input asp-for="Email" type="email" autocomplete="username" required />
+                <span asp-validation-for="Email" class="field-error"></span>
+            </div>
+            <div class="field">
+                <label asp-for="Password">Password</label>
+                <input asp-for="Password" autocomplete="new-password" required minlength="6" />
+                <span asp-validation-for="Password" class="field-error"></span>
+            </div>
+            <div class="field">
+                <label asp-for="ConfirmPassword">Confirm password</label>
+                <input asp-for="ConfirmPassword" autocomplete="new-password" required />
+                <span asp-validation-for="ConfirmPassword" class="field-error"></span>
+            </div>
+
+            <button class="btn-ink w-100" type="submit">Sign up</button>
+        </form>
+
+        <p class="auth-switch">Already have an account? <a asp-controller="Account" asp-action="Login" asp-route-returnUrl="@Model.ReturnUrl">Log in</a></p>
+    </div>
+</section>

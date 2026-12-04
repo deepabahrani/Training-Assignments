@@ -1,0 +1,12 @@
+C:\Users\hp\Desktop\.net\WebApi\PO\PO.Models\bin\Debug\net10.0\PO.Models.deps.json
+C:\Users\hp\Desktop\.net\WebApi\PO\PO.Models\bin\Debug\net10.0\PO.Models.dll
+C:\Users\hp\Desktop\.net\WebApi\PO\PO.Models\bin\Debug\net10.0\PO.Models.pdb
+C:\Users\hp\Desktop\.net\WebApi\PO\PO.Models\obj\Debug\net10.0\PO.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Desktop\.net\WebApi\PO\PO.Models\obj\Debug\net10.0\PO.Models.AssemblyInfoInputs.cache
+C:\Users\hp\Desktop\.net\WebApi\PO\PO.Models\obj\Debug\net10.0\PO.Models.AssemblyInfo.cs
+C:\Users\hp\Desktop\.net\WebApi\PO\PO.Models\obj\Debug\net10.0\PO.Models.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\.net\WebApi\PO\PO.Models\obj\Debug\net10.0\PO.Models.dll
+C:\Users\hp\Desktop\.net\WebApi\PO\PO.Models\obj\Debug\net10.0\refint\PO.Models.dll
+C:\Users\hp\Desktop\.net\WebApi\PO\PO.Models\obj\Debug\net10.0\PO.Models.pdb
+C:\Users\hp\Desktop\.net\WebApi\PO\PO.Models\obj\Debug\net10.0\ref\PO.Models.dll
+C:\Users\hp\Desktop\.net\WebApi\PO\PO.Models\obj\Debug\net10.0\PO.Models.csproj.Up2Date

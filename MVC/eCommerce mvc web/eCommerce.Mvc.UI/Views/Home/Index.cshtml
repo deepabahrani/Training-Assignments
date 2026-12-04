@@ -1,0 +1,60 @@
+@model StoreHomeViewModel
+@{
+    ViewData["Title"] = "Footwear for everyday";
+    var hero = Model.Featured.FirstOrDefault();
+}
+<section class="hero-section">
+    <div class="container hero-grid">
+        <div class="hero-copy">
+            <span class="eyebrow">NEW SEASON</span>
+            <h1>Shoes that feel <em>just right.</em></h1>
+            <p>Boots, loafers, sneakers and football studs — simple, comfortable and made to last.</p>
+            <a class="btn-ink" asp-area="Products" asp-controller="Home" asp-action="Index">Shop the collection →</a>
+        </div>
+        <div class="hero-art">
+            @if (hero is not null)
+            {
+                <a asp-area="Products" asp-controller="Home" asp-action="Details" asp-route-id="@hero.ProductId">
+                    <img src="@Url.ImageUrl(hero.Picture)" alt="@hero.ProductName" />
+                    <span class="hero-caption">@hero.ProductName · @StoreFormat.Price(hero.DiscountedPrice)</span>
+                </a>
+            }
+        </div>
+    </div>
+</section>
+
+<section class="trust-strip">
+    <div class="container trust-items">
+        <span>Easy 7-day returns</span><span>Quality checked</span><span>Secure bag</span><span>Prices in ₹</span>
+    </div>
+</section>
+
+<section class="section-wrap container">
+    <div class="section-heading">
+        <div><span class="eyebrow">BROWSE</span><h2>Shop by category</h2></div>
+        <a class="text-link" asp-area="Categories" asp-controller="Home" asp-action="Index">All categories →</a>
+    </div>
+    @if (Model.Categories.Any())
+    {
+        <div class="category-grid">
+            @foreach (var category in Model.Categories.Take(4)) { <partial name="_CategoryTile" model="category" /> }
+        </div>
+    }
+    else { <div class="empty-state">Categories will appear here once they are added.</div> }
+</section>
+
+<section class="product-section">
+    <div class="container section-wrap">
+        <div class="section-heading">
+            <div><span class="eyebrow">TOP RATED</span><h2>Customer favourites</h2></div>
+            <a class="text-link" asp-area="Products" asp-controller="Home" asp-action="Index">Shop all →</a>
+        </div>
+        @if (Model.Featured.Any())
+        {
+            <div class="product-grid">
+                @foreach (var product in Model.Featured) { <partial name="_ProductCard" model="product" /> }
+            </div>
+        }
+        else { <div class="empty-state">No products yet.</div> }
+    </div>
+</section>

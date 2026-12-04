@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\DifferentTypesOfClassesExample\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CD9DEEB9-5D99-45C7-805F-B6AE8434F497}|DifferentTypesOfClassesExample\\DifferentTypesOfClassesExample.csproj|c:\\users\\hp\\desktop\\.net\\c#\\oop example\\differenttypesofclassesexample\\differenttypesofclassesexample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD9DEEB9-5D99-45C7-805F-B6AE8434F497}|DifferentTypesOfClassesExample\\DifferentTypesOfClassesExample.csproj|solutionrelative:differenttypesofclassesexample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD9DEEB9-5D99-45C7-805F-B6AE8434F497}|DifferentTypesOfClassesExample\\DifferentTypesOfClassesExample.csproj|c:\\users\\hp\\desktop\\.net\\c#\\oop example\\differenttypesofclassesexample\\differenttypesofclassesexample\\parent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD9DEEB9-5D99-45C7-805F-B6AE8434F497}|DifferentTypesOfClassesExample\\DifferentTypesOfClassesExample.csproj|solutionrelative:differenttypesofclassesexample\\parent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD9DEEB9-5D99-45C7-805F-B6AE8434F497}|DifferentTypesOfClassesExample\\DifferentTypesOfClassesExample.csproj|c:\\users\\hp\\desktop\\.net\\c#\\oop example\\differenttypesofclassesexample\\differenttypesofclassesexample\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD9DEEB9-5D99-45C7-805F-B6AE8434F497}|DifferentTypesOfClassesExample\\DifferentTypesOfClassesExample.csproj|solutionrelative:differenttypesofclassesexample\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD9DEEB9-5D99-45C7-805F-B6AE8434F497}|DifferentTypesOfClassesExample\\DifferentTypesOfClassesExample.csproj|c:\\users\\hp\\desktop\\.net\\c#\\oop example\\differenttypesofclassesexample\\differenttypesofclassesexample\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD9DEEB9-5D99-45C7-805F-B6AE8434F497}|DifferentTypesOfClassesExample\\DifferentTypesOfClassesExample.csproj|solutionrelative:differenttypesofclassesexample\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Parent.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\DifferentTypesOfClassesExample\\DifferentTypesOfClassesExample\\Parent.cs",
+              "RelativeDocumentMoniker": "DifferentTypesOfClassesExample\\Parent.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\DifferentTypesOfClassesExample\\DifferentTypesOfClassesExample\\Parent.cs",
+              "RelativeToolTip": "DifferentTypesOfClassesExample\\Parent.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAYwBYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T11:35:05.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\DifferentTypesOfClassesExample\\DifferentTypesOfClassesExample\\Customer.cs",
+              "RelativeDocumentMoniker": "DifferentTypesOfClassesExample\\Customer.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\DifferentTypesOfClassesExample\\DifferentTypesOfClassesExample\\Customer.cs",
+              "RelativeToolTip": "DifferentTypesOfClassesExample\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T10:54:20.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Person.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\DifferentTypesOfClassesExample\\DifferentTypesOfClassesExample\\Person.cs",
+              "RelativeDocumentMoniker": "DifferentTypesOfClassesExample\\Person.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\DifferentTypesOfClassesExample\\DifferentTypesOfClassesExample\\Person.cs",
+              "RelativeToolTip": "DifferentTypesOfClassesExample\\Person.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T10:38:31.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\DifferentTypesOfClassesExample\\DifferentTypesOfClassesExample\\Program.cs",
+              "RelativeDocumentMoniker": "DifferentTypesOfClassesExample\\Program.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\DifferentTypesOfClassesExample\\DifferentTypesOfClassesExample\\Program.cs",
+              "RelativeToolTip": "DifferentTypesOfClassesExample\\Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAzwAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T10:36:20.268Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

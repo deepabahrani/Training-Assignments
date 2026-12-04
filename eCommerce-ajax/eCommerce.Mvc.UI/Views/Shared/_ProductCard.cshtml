@@ -1,0 +1,30 @@
+@model eCommerce.Domain.Product
+@{
+    var soldOut = Model.Quantity <= 0;
+}
+<article class="product-card">
+    <a class="product-media" asp-area="Products" asp-controller="Home" asp-action="Details" asp-route-id="@Model.ProductId" tabindex="-1" aria-hidden="true">
+        <img src="@Url.ImageUrl(Model.Picture)" alt="" loading="lazy" width="600" height="600" />
+        @if (soldOut)
+        {
+            <span class="tag tag-muted">Sold out</span>
+        }
+        else if (Model.Discount > 0)
+        {
+            <span class="tag">@Model.Discount% off</span>
+        }
+    </a>
+    <div class="product-body">
+        <p class="product-category">@(Model.Category?.CategoryName ?? "Footwear")</p>
+        <h3 class="product-name"><a asp-area="Products" asp-controller="Home" asp-action="Details" asp-route-id="@Model.ProductId">@Model.ProductName</a></h3>
+        <p class="product-rating"><span class="star" aria-hidden="true">★</span> @Model.Rating.RatingText() <span class="muted">(@Model.ReviewCount)</span><span class="sr-only"> out of 5 stars, @Model.ReviewCount reviews</span></p>
+        <p class="product-price">
+            <strong>@Model.DiscountedPrice.Inr()</strong>
+            @if (Model.Discount > 0)
+            {
+                <del class="muted"><span class="sr-only">Original price </span>@Model.UnitPrice.Inr()</del>
+            }
+        </p>
+    </div>
+    <button class="btn btn-outline btn-block" type="button" data-add-to-cart="@Model.ProductId" disabled="@soldOut">@(soldOut ? "Sold out" : "Add to bag")</button>
+</article>

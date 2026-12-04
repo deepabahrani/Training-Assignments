@@ -1,0 +1,13 @@
+C:\Users\hp\Desktop\.net\C#\eCommerce\eCommerce.Infrastructure\bin\Debug\net10.0\eCommerce.Infrastructure.deps.json
+C:\Users\hp\Desktop\.net\C#\eCommerce\eCommerce.Infrastructure\bin\Debug\net10.0\eCommerce.Infrastructure.dll
+C:\Users\hp\Desktop\.net\C#\eCommerce\eCommerce.Infrastructure\bin\Debug\net10.0\eCommerce.Infrastructure.pdb
+C:\Users\hp\Desktop\.net\C#\eCommerce\eCommerce.Infrastructure\obj\Debug\net10.0\eCommerce.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Desktop\.net\C#\eCommerce\eCommerce.Infrastructure\obj\Debug\net10.0\eCommerce.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\hp\Desktop\.net\C#\eCommerce\eCommerce.Infrastructure\obj\Debug\net10.0\eCommerce.Infrastructure.AssemblyInfo.cs
+C:\Users\hp\Desktop\.net\C#\eCommerce\eCommerce.Infrastructure\obj\Debug\net10.0\eCommerce.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\.net\C#\eCommerce\eCommerce.Infrastructure\obj\Debug\net10.0\eCommerce.Infrastructure.dll
+C:\Users\hp\Desktop\.net\C#\eCommerce\eCommerce.Infrastructure\obj\Debug\net10.0\refint\eCommerce.Infrastructure.dll
+C:\Users\hp\Desktop\.net\C#\eCommerce\eCommerce.Infrastructure\obj\Debug\net10.0\eCommerce.Infrastructure.pdb
+C:\Users\hp\Desktop\.net\C#\eCommerce\eCommerce.Infrastructure\obj\Debug\net10.0\ref\eCommerce.Infrastructure.dll
+C:\Users\hp\Desktop\.net\C#\eCommerce\eCommerce.Infrastructure\obj\Debug\net10.0\eCommerc.0C272DDA.Up2Date
+C:\Users\hp\Desktop\.net\C#\eCommerce\eCommerce.Infrastructure\obj\Debug\net10.0\eCommerce.Infrastructure.csproj.AssemblyReference.cache

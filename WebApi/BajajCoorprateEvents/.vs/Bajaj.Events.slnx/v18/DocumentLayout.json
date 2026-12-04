@@ -1,0 +1,938 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B7D427B8-9993-B1C7-0681-878C1B9D0D3C}|Bajaj.Events.Api\\Bajaj.Events.Api.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajaj.events.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7D427B8-9993-B1C7-0681-878C1B9D0D3C}|Bajaj.Events.Api\\Bajaj.Events.Api.csproj|solutionrelative:bajaj.events.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7D427B8-9993-B1C7-0681-878C1B9D0D3C}|Bajaj.Events.Api\\Bajaj.Events.Api.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajaj.events.api\\controllers\\v1\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7D427B8-9993-B1C7-0681-878C1B9D0D3C}|Bajaj.Events.Api\\Bajaj.Events.Api.csproj|solutionrelative:bajaj.events.api\\controllers\\v1\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5BA94E6-1DE4-462C-99CE-3F20F23EFA2D}|Bajaj.Reverse.Proxy\\Bajaj.Reverse.Proxy.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajaj.reverse.proxy\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F5BA94E6-1DE4-462C-99CE-3F20F23EFA2D}|Bajaj.Reverse.Proxy\\Bajaj.Reverse.Proxy.csproj|solutionrelative:bajaj.reverse.proxy\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7D427B8-9993-B1C7-0681-878C1B9D0D3C}|Bajaj.Events.Api\\Bajaj.Events.Api.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajaj.events.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B7D427B8-9993-B1C7-0681-878C1B9D0D3C}|Bajaj.Events.Api\\Bajaj.Events.Api.csproj|solutionrelative:bajaj.events.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8ACF183-2E43-6B5E-8034-C7FE9CEA8CE6}|BajajCoorprateEvents.Domain\\Bajaj.Events.Domain.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajajcoorprateevents.domain\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8ACF183-2E43-6B5E-8034-C7FE9CEA8CE6}|BajajCoorprateEvents.Domain\\Bajaj.Events.Domain.csproj|solutionrelative:bajajcoorprateevents.domain\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7D427B8-9993-B1C7-0681-878C1B9D0D3C}|Bajaj.Events.Api\\Bajaj.Events.Api.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajaj.events.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B7D427B8-9993-B1C7-0681-878C1B9D0D3C}|Bajaj.Events.Api\\Bajaj.Events.Api.csproj|solutionrelative:bajaj.events.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5BA94E6-1DE4-462C-99CE-3F20F23EFA2D}|Bajaj.Reverse.Proxy\\Bajaj.Reverse.Proxy.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajaj.reverse.proxy\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5BA94E6-1DE4-462C-99CE-3F20F23EFA2D}|Bajaj.Reverse.Proxy\\Bajaj.Reverse.Proxy.csproj|solutionrelative:bajaj.reverse.proxy\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5BA94E6-1DE4-462C-99CE-3F20F23EFA2D}|Bajaj.Reverse.Proxy\\Bajaj.Reverse.Proxy.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajaj.reverse.proxy\\bajaj.reverse.proxy.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F5BA94E6-1DE4-462C-99CE-3F20F23EFA2D}|Bajaj.Reverse.Proxy\\Bajaj.Reverse.Proxy.csproj|solutionrelative:bajaj.reverse.proxy\\bajaj.reverse.proxy.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31BCF322-8D9A-869D-EB64-96B178A5EE8B}|BajajCoorprateEvents.Application\\Bajaj.Events.Application.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajajcoorprateevents.application\\services\\tokengeneratorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31BCF322-8D9A-869D-EB64-96B178A5EE8B}|BajajCoorprateEvents.Application\\Bajaj.Events.Application.csproj|solutionrelative:bajajcoorprateevents.application\\services\\tokengeneratorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31BCF322-8D9A-869D-EB64-96B178A5EE8B}|BajajCoorprateEvents.Application\\Bajaj.Events.Application.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajajcoorprateevents.application\\services\\securityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31BCF322-8D9A-869D-EB64-96B178A5EE8B}|BajajCoorprateEvents.Application\\Bajaj.Events.Application.csproj|solutionrelative:bajajcoorprateevents.application\\services\\securityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31BCF322-8D9A-869D-EB64-96B178A5EE8B}|BajajCoorprateEvents.Application\\Bajaj.Events.Application.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajajcoorprateevents.application\\serviceextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31BCF322-8D9A-869D-EB64-96B178A5EE8B}|BajajCoorprateEvents.Application\\Bajaj.Events.Application.csproj|solutionrelative:bajajcoorprateevents.application\\serviceextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31BCF322-8D9A-869D-EB64-96B178A5EE8B}|BajajCoorprateEvents.Application\\Bajaj.Events.Application.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajajcoorprateevents.application\\contracts\\itokengenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31BCF322-8D9A-869D-EB64-96B178A5EE8B}|BajajCoorprateEvents.Application\\Bajaj.Events.Application.csproj|solutionrelative:bajajcoorprateevents.application\\contracts\\itokengenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31BCF322-8D9A-869D-EB64-96B178A5EE8B}|BajajCoorprateEvents.Application\\Bajaj.Events.Application.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajajcoorprateevents.application\\services\\rolesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31BCF322-8D9A-869D-EB64-96B178A5EE8B}|BajajCoorprateEvents.Application\\Bajaj.Events.Application.csproj|solutionrelative:bajajcoorprateevents.application\\services\\rolesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31BCF322-8D9A-869D-EB64-96B178A5EE8B}|BajajCoorprateEvents.Application\\Bajaj.Events.Application.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajajcoorprateevents.application\\services\\eventsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31BCF322-8D9A-869D-EB64-96B178A5EE8B}|BajajCoorprateEvents.Application\\Bajaj.Events.Application.csproj|solutionrelative:bajajcoorprateevents.application\\services\\eventsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31BCF322-8D9A-869D-EB64-96B178A5EE8B}|BajajCoorprateEvents.Application\\Bajaj.Events.Application.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajajcoorprateevents.application\\contracts\\icommonrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31BCF322-8D9A-869D-EB64-96B178A5EE8B}|BajajCoorprateEvents.Application\\Bajaj.Events.Application.csproj|solutionrelative:bajajcoorprateevents.application\\contracts\\icommonrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31BCF322-8D9A-869D-EB64-96B178A5EE8B}|BajajCoorprateEvents.Application\\Bajaj.Events.Application.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajajcoorprateevents.application\\services\\organizationsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31BCF322-8D9A-869D-EB64-96B178A5EE8B}|BajajCoorprateEvents.Application\\Bajaj.Events.Application.csproj|solutionrelative:bajajcoorprateevents.application\\services\\organizationsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31BCF322-8D9A-869D-EB64-96B178A5EE8B}|BajajCoorprateEvents.Application\\Bajaj.Events.Application.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajajcoorprateevents.application\\contracts\\isecurityrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31BCF322-8D9A-869D-EB64-96B178A5EE8B}|BajajCoorprateEvents.Application\\Bajaj.Events.Application.csproj|solutionrelative:bajajcoorprateevents.application\\contracts\\isecurityrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7D427B8-9993-B1C7-0681-878C1B9D0D3C}|Bajaj.Events.Api\\Bajaj.Events.Api.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajaj.events.api\\controllers\\v1\\securitycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7D427B8-9993-B1C7-0681-878C1B9D0D3C}|Bajaj.Events.Api\\Bajaj.Events.Api.csproj|solutionrelative:bajaj.events.api\\controllers\\v1\\securitycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Dal\\Migrations\\20261130061907_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BajajCoorprateEvents.Dal\\Migrations\\20261130061907_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1C7F181-658B-D42B-6083-244F601FF686}|Bajaj.Events.Infrastructure\\Bajaj.Events.Infrastructure.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajaj.events.infrastructure\\securityrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1C7F181-658B-D42B-6083-244F601FF686}|Bajaj.Events.Infrastructure\\Bajaj.Events.Infrastructure.csproj|solutionrelative:bajaj.events.infrastructure\\securityrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1C7F181-658B-D42B-6083-244F601FF686}|Bajaj.Events.Infrastructure\\Bajaj.Events.Infrastructure.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajaj.events.infrastructure\\repositoryextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1C7F181-658B-D42B-6083-244F601FF686}|Bajaj.Events.Infrastructure\\Bajaj.Events.Infrastructure.csproj|solutionrelative:bajaj.events.infrastructure\\repositoryextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7D427B8-9993-B1C7-0681-878C1B9D0D3C}|Bajaj.Events.Api\\Bajaj.Events.Api.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajaj.events.api\\controllers\\v1\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7D427B8-9993-B1C7-0681-878C1B9D0D3C}|Bajaj.Events.Api\\Bajaj.Events.Api.csproj|solutionrelative:bajaj.events.api\\controllers\\v1\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C1C7F181-658B-D42B-6083-244F601FF686}|Bajaj.Events.Infrastructure\\Bajaj.Events.Infrastructure.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajaj.events.infrastructure\\commonrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C1C7F181-658B-D42B-6083-244F601FF686}|Bajaj.Events.Infrastructure\\Bajaj.Events.Infrastructure.csproj|solutionrelative:bajaj.events.infrastructure\\commonrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7D427B8-9993-B1C7-0681-878C1B9D0D3C}|Bajaj.Events.Api\\Bajaj.Events.Api.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajaj.events.api\\controllers\\v1\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7D427B8-9993-B1C7-0681-878C1B9D0D3C}|Bajaj.Events.Api\\Bajaj.Events.Api.csproj|solutionrelative:bajaj.events.api\\controllers\\v1\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8ACF183-2E43-6B5E-8034-C7FE9CEA8CE6}|BajajCoorprateEvents.Domain\\Bajaj.Events.Domain.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajajcoorprateevents.domain\\vms\\authenticationresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8ACF183-2E43-6B5E-8034-C7FE9CEA8CE6}|BajajCoorprateEvents.Domain\\Bajaj.Events.Domain.csproj|solutionrelative:bajajcoorprateevents.domain\\vms\\authenticationresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7D427B8-9993-B1C7-0681-878C1B9D0D3C}|Bajaj.Events.Api\\Bajaj.Events.Api.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajaj.events.api\\controllers\\v1\\eventregistrationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7D427B8-9993-B1C7-0681-878C1B9D0D3C}|Bajaj.Events.Api\\Bajaj.Events.Api.csproj|solutionrelative:bajaj.events.api\\controllers\\v1\\eventregistrationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7D427B8-9993-B1C7-0681-878C1B9D0D3C}|Bajaj.Events.Api\\Bajaj.Events.Api.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajaj.events.api\\controllers\\v1\\eventfeedbackscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7D427B8-9993-B1C7-0681-878C1B9D0D3C}|Bajaj.Events.Api\\Bajaj.Events.Api.csproj|solutionrelative:bajaj.events.api\\controllers\\v1\\eventfeedbackscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7D427B8-9993-B1C7-0681-878C1B9D0D3C}|Bajaj.Events.Api\\Bajaj.Events.Api.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajaj.events.api\\controllers\\v1\\eventcategoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7D427B8-9993-B1C7-0681-878C1B9D0D3C}|Bajaj.Events.Api\\Bajaj.Events.Api.csproj|solutionrelative:bajaj.events.api\\controllers\\v1\\eventcategoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7D427B8-9993-B1C7-0681-878C1B9D0D3C}|Bajaj.Events.Api\\Bajaj.Events.Api.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajaj.events.api\\controllers\\v1\\departmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7D427B8-9993-B1C7-0681-878C1B9D0D3C}|Bajaj.Events.Api\\Bajaj.Events.Api.csproj|solutionrelative:bajaj.events.api\\controllers\\v1\\departmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7D427B8-9993-B1C7-0681-878C1B9D0D3C}|Bajaj.Events.Api\\Bajaj.Events.Api.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajaj.events.api\\controllers\\v1\\venuescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7D427B8-9993-B1C7-0681-878C1B9D0D3C}|Bajaj.Events.Api\\Bajaj.Events.Api.csproj|solutionrelative:bajaj.events.api\\controllers\\v1\\venuescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7D427B8-9993-B1C7-0681-878C1B9D0D3C}|Bajaj.Events.Api\\Bajaj.Events.Api.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajaj.events.api\\controllers\\v1\\organizationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7D427B8-9993-B1C7-0681-878C1B9D0D3C}|Bajaj.Events.Api\\Bajaj.Events.Api.csproj|solutionrelative:bajaj.events.api\\controllers\\v1\\organizationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7D427B8-9993-B1C7-0681-878C1B9D0D3C}|Bajaj.Events.Api\\Bajaj.Events.Api.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajaj.events.api\\controllers\\v1\\eventsessionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7D427B8-9993-B1C7-0681-878C1B9D0D3C}|Bajaj.Events.Api\\Bajaj.Events.Api.csproj|solutionrelative:bajaj.events.api\\controllers\\v1\\eventsessionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7D427B8-9993-B1C7-0681-878C1B9D0D3C}|Bajaj.Events.Api\\Bajaj.Events.Api.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajaj.events.api\\controllers\\v1\\eventscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7D427B8-9993-B1C7-0681-878C1B9D0D3C}|Bajaj.Events.Api\\Bajaj.Events.Api.csproj|solutionrelative:bajaj.events.api\\controllers\\v1\\eventscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B42B7F-C02A-601E-85C5-6D6A36E99D00}|BajajCoorprateEvents.Dal\\Bajaj.Events.Dal.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajajcoorprateevents.dal\\bajajeventsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4B42B7F-C02A-601E-85C5-6D6A36E99D00}|BajajCoorprateEvents.Dal\\Bajaj.Events.Dal.csproj|solutionrelative:bajajcoorprateevents.dal\\bajajeventsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31BCF322-8D9A-869D-EB64-96B178A5EE8B}|BajajCoorprateEvents.Application\\Bajaj.Events.Application.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajajcoorprateevents.application\\services\\venuesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31BCF322-8D9A-869D-EB64-96B178A5EE8B}|BajajCoorprateEvents.Application\\Bajaj.Events.Application.csproj|solutionrelative:bajajcoorprateevents.application\\services\\venuesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31BCF322-8D9A-869D-EB64-96B178A5EE8B}|BajajCoorprateEvents.Application\\Bajaj.Events.Application.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajajcoorprateevents.application\\services\\usersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31BCF322-8D9A-869D-EB64-96B178A5EE8B}|BajajCoorprateEvents.Application\\Bajaj.Events.Application.csproj|solutionrelative:bajajcoorprateevents.application\\services\\usersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31BCF322-8D9A-869D-EB64-96B178A5EE8B}|BajajCoorprateEvents.Application\\Bajaj.Events.Application.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajajcoorprateevents.application\\services\\eventsessionsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31BCF322-8D9A-869D-EB64-96B178A5EE8B}|BajajCoorprateEvents.Application\\Bajaj.Events.Application.csproj|solutionrelative:bajajcoorprateevents.application\\services\\eventsessionsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31BCF322-8D9A-869D-EB64-96B178A5EE8B}|BajajCoorprateEvents.Application\\Bajaj.Events.Application.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajajcoorprateevents.application\\services\\eventregistrationsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31BCF322-8D9A-869D-EB64-96B178A5EE8B}|BajajCoorprateEvents.Application\\Bajaj.Events.Application.csproj|solutionrelative:bajajcoorprateevents.application\\services\\eventregistrationsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31BCF322-8D9A-869D-EB64-96B178A5EE8B}|BajajCoorprateEvents.Application\\Bajaj.Events.Application.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajajcoorprateevents.application\\services\\eventfeedbacksservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31BCF322-8D9A-869D-EB64-96B178A5EE8B}|BajajCoorprateEvents.Application\\Bajaj.Events.Application.csproj|solutionrelative:bajajcoorprateevents.application\\services\\eventfeedbacksservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31BCF322-8D9A-869D-EB64-96B178A5EE8B}|BajajCoorprateEvents.Application\\Bajaj.Events.Application.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajajcoorprateevents.application\\services\\eventcategoriesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31BCF322-8D9A-869D-EB64-96B178A5EE8B}|BajajCoorprateEvents.Application\\Bajaj.Events.Application.csproj|solutionrelative:bajajcoorprateevents.application\\services\\eventcategoriesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31BCF322-8D9A-869D-EB64-96B178A5EE8B}|BajajCoorprateEvents.Application\\Bajaj.Events.Application.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajajcoorprateevents.application\\services\\departmentsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31BCF322-8D9A-869D-EB64-96B178A5EE8B}|BajajCoorprateEvents.Application\\Bajaj.Events.Application.csproj|solutionrelative:bajajcoorprateevents.application\\services\\departmentsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31BCF322-8D9A-869D-EB64-96B178A5EE8B}|BajajCoorprateEvents.Application\\Bajaj.Events.Application.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajajcoorprateevents.application\\services\\employeesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31BCF322-8D9A-869D-EB64-96B178A5EE8B}|BajajCoorprateEvents.Application\\Bajaj.Events.Application.csproj|solutionrelative:bajajcoorprateevents.application\\services\\employeesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\harsh\\Downloads\\Bajaj Training Yojana-20261114T063029Z-1-001\\Bajaj Training Yojana\\Lecture\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Dal\\Migrations\\20261129181742_AddEntitiesTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8ACF183-2E43-6B5E-8034-C7FE9CEA8CE6}|BajajCoorprateEvents.Domain\\Bajaj.Events.Domain.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajajcoorprateevents.domain\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8ACF183-2E43-6B5E-8034-C7FE9CEA8CE6}|BajajCoorprateEvents.Domain\\Bajaj.Events.Domain.csproj|solutionrelative:bajajcoorprateevents.domain\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8ACF183-2E43-6B5E-8034-C7FE9CEA8CE6}|BajajCoorprateEvents.Domain\\Bajaj.Events.Domain.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajajcoorprateevents.domain\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8ACF183-2E43-6B5E-8034-C7FE9CEA8CE6}|BajajCoorprateEvents.Domain\\Bajaj.Events.Domain.csproj|solutionrelative:bajajcoorprateevents.domain\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8ACF183-2E43-6B5E-8034-C7FE9CEA8CE6}|BajajCoorprateEvents.Domain\\Bajaj.Events.Domain.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajajcoorprateevents.domain\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8ACF183-2E43-6B5E-8034-C7FE9CEA8CE6}|BajajCoorprateEvents.Domain\\Bajaj.Events.Domain.csproj|solutionrelative:bajajcoorprateevents.domain\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8ACF183-2E43-6B5E-8034-C7FE9CEA8CE6}|BajajCoorprateEvents.Domain\\Bajaj.Events.Domain.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajajcoorprateevents.domain\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8ACF183-2E43-6B5E-8034-C7FE9CEA8CE6}|BajajCoorprateEvents.Domain\\Bajaj.Events.Domain.csproj|solutionrelative:bajajcoorprateevents.domain\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8ACF183-2E43-6B5E-8034-C7FE9CEA8CE6}|BajajCoorprateEvents.Domain\\Bajaj.Events.Domain.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajajcoorprateevents.domain\\eventregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8ACF183-2E43-6B5E-8034-C7FE9CEA8CE6}|BajajCoorprateEvents.Domain\\Bajaj.Events.Domain.csproj|solutionrelative:bajajcoorprateevents.domain\\eventregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8ACF183-2E43-6B5E-8034-C7FE9CEA8CE6}|BajajCoorprateEvents.Domain\\Bajaj.Events.Domain.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajajcoorprateevents.domain\\eventcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8ACF183-2E43-6B5E-8034-C7FE9CEA8CE6}|BajajCoorprateEvents.Domain\\Bajaj.Events.Domain.csproj|solutionrelative:bajajcoorprateevents.domain\\eventcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8ACF183-2E43-6B5E-8034-C7FE9CEA8CE6}|BajajCoorprateEvents.Domain\\Bajaj.Events.Domain.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajajcoorprateevents.domain\\organization.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8ACF183-2E43-6B5E-8034-C7FE9CEA8CE6}|BajajCoorprateEvents.Domain\\Bajaj.Events.Domain.csproj|solutionrelative:bajajcoorprateevents.domain\\organization.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8ACF183-2E43-6B5E-8034-C7FE9CEA8CE6}|BajajCoorprateEvents.Domain\\Bajaj.Events.Domain.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajajcoorprateevents.domain\\eventfeedback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8ACF183-2E43-6B5E-8034-C7FE9CEA8CE6}|BajajCoorprateEvents.Domain\\Bajaj.Events.Domain.csproj|solutionrelative:bajajcoorprateevents.domain\\eventfeedback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8ACF183-2E43-6B5E-8034-C7FE9CEA8CE6}|BajajCoorprateEvents.Domain\\Bajaj.Events.Domain.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajajcoorprateevents.domain\\eventsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8ACF183-2E43-6B5E-8034-C7FE9CEA8CE6}|BajajCoorprateEvents.Domain\\Bajaj.Events.Domain.csproj|solutionrelative:bajajcoorprateevents.domain\\eventsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8ACF183-2E43-6B5E-8034-C7FE9CEA8CE6}|BajajCoorprateEvents.Domain\\Bajaj.Events.Domain.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajajcoorprateevents.domain\\venue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8ACF183-2E43-6B5E-8034-C7FE9CEA8CE6}|BajajCoorprateEvents.Domain\\Bajaj.Events.Domain.csproj|solutionrelative:bajajcoorprateevents.domain\\venue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7D427B8-9993-B1C7-0681-878C1B9D0D3C}|Bajaj.Events.Api\\Bajaj.Events.Api.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajaj.events.api\\bajaj.events.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{B7D427B8-9993-B1C7-0681-878C1B9D0D3C}|Bajaj.Events.Api\\Bajaj.Events.Api.csproj|solutionrelative:bajaj.events.api\\bajaj.events.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31BCF322-8D9A-869D-EB64-96B178A5EE8B}|BajajCoorprateEvents.Application\\Bajaj.Events.Application.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajajcoorprateevents.application\\bajaj.events.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{31BCF322-8D9A-869D-EB64-96B178A5EE8B}|BajajCoorprateEvents.Application\\Bajaj.Events.Application.csproj|solutionrelative:bajajcoorprateevents.application\\bajaj.events.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B42B7F-C02A-601E-85C5-6D6A36E99D00}|BajajCoorprateEvents.Dal\\Bajaj.Events.Dal.csproj|c:\\users\\hp\\desktop\\.net\\webapi\\bajajcoorprateevents\\bajajcoorprateevents.dal\\migrations\\20261129181905_addentitiestables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4B42B7F-C02A-601E-85C5-6D6A36E99D00}|BajajCoorprateEvents.Dal\\Bajaj.Events.Dal.csproj|solutionrelative:bajajcoorprateevents.dal\\migrations\\20261129181905_addentitiestables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 39,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\Bajaj.Reverse.Proxy\\appsettings.json",
+              "RelativeDocumentMoniker": "Bajaj.Reverse.Proxy\\appsettings.json",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\Bajaj.Reverse.Proxy\\appsettings.json",
+              "RelativeToolTip": "Bajaj.Reverse.Proxy\\appsettings.json",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABsAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-30T10:34:46.465Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\Bajaj.Events.Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Bajaj.Events.Api\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\Bajaj.Events.Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Bajaj.Events.Api\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-30T10:33:17.317Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\Bajaj.Reverse.Proxy\\Program.cs",
+              "RelativeDocumentMoniker": "Bajaj.Reverse.Proxy\\Program.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\Bajaj.Reverse.Proxy\\Program.cs",
+              "RelativeToolTip": "Bajaj.Reverse.Proxy\\Program.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAuwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T10:22:39.441Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Bajaj.Reverse.Proxy",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\Bajaj.Reverse.Proxy\\Bajaj.Reverse.Proxy.csproj",
+              "RelativeDocumentMoniker": "Bajaj.Reverse.Proxy\\Bajaj.Reverse.Proxy.csproj",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\Bajaj.Reverse.Proxy\\Bajaj.Reverse.Proxy.csproj",
+              "RelativeToolTip": "Bajaj.Reverse.Proxy\\Bajaj.Reverse.Proxy.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-30T10:21:23.219Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TokenGeneratorService.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Application\\Services\\TokenGeneratorService.cs",
+              "RelativeDocumentMoniker": "BajajCoorprateEvents.Application\\Services\\TokenGeneratorService.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Application\\Services\\TokenGeneratorService.cs",
+              "RelativeToolTip": "BajajCoorprateEvents.Application\\Services\\TokenGeneratorService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T06:53:19.354Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ITokenGenerator.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Application\\Contracts\\ITokenGenerator.cs",
+              "RelativeDocumentMoniker": "BajajCoorprateEvents.Application\\Contracts\\ITokenGenerator.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Application\\Contracts\\ITokenGenerator.cs",
+              "RelativeToolTip": "BajajCoorprateEvents.Application\\Contracts\\ITokenGenerator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T06:50:04.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "20261130061907_Initial.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Dal\\Migrations\\20261130061907_Initial.cs",
+              "RelativeDocumentMoniker": "BajajCoorprateEvents.Dal\\Migrations\\20261130061907_Initial.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Dal\\Migrations\\20261130061907_Initial.cs",
+              "RelativeToolTip": "BajajCoorprateEvents.Dal\\Migrations\\20261130061907_Initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T06:19:07.922Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CommonRepository.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\Bajaj.Events.Infrastructure\\CommonRepository.cs",
+              "RelativeDocumentMoniker": "Bajaj.Events.Infrastructure\\CommonRepository.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\Bajaj.Events.Infrastructure\\CommonRepository.cs",
+              "RelativeToolTip": "Bajaj.Events.Infrastructure\\CommonRepository.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAmwCUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T09:29:54.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SecurityController.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\Bajaj.Events.Api\\Controllers\\V1\\SecurityController.cs",
+              "RelativeDocumentMoniker": "Bajaj.Events.Api\\Controllers\\V1\\SecurityController.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\Bajaj.Events.Api\\Controllers\\V1\\SecurityController.cs",
+              "RelativeToolTip": "Bajaj.Events.Api\\Controllers\\V1\\SecurityController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAmwBUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T04:46:41.897Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SecurityService.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Application\\Services\\SecurityService.cs",
+              "RelativeDocumentMoniker": "BajajCoorprateEvents.Application\\Services\\SecurityService.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Application\\Services\\SecurityService.cs",
+              "RelativeToolTip": "BajajCoorprateEvents.Application\\Services\\SecurityService.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBEAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T04:42:07.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "RepositoryExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\Bajaj.Events.Infrastructure\\RepositoryExtensions.cs",
+              "RelativeDocumentMoniker": "Bajaj.Events.Infrastructure\\RepositoryExtensions.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\Bajaj.Events.Infrastructure\\RepositoryExtensions.cs",
+              "RelativeToolTip": "Bajaj.Events.Infrastructure\\RepositoryExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T04:40:06.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "SecurityRepository.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\Bajaj.Events.Infrastructure\\SecurityRepository.cs",
+              "RelativeDocumentMoniker": "Bajaj.Events.Infrastructure\\SecurityRepository.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\Bajaj.Events.Infrastructure\\SecurityRepository.cs",
+              "RelativeToolTip": "Bajaj.Events.Infrastructure\\SecurityRepository.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAIwBYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T04:30:37.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ICommonRepository.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Application\\Contracts\\ICommonRepository.cs",
+              "RelativeDocumentMoniker": "BajajCoorprateEvents.Application\\Contracts\\ICommonRepository.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Application\\Contracts\\ICommonRepository.cs",
+              "RelativeToolTip": "BajajCoorprateEvents.Application\\Contracts\\ICommonRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T09:29:07.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "EventRegistrationsController.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\Bajaj.Events.Api\\Controllers\\V1\\EventRegistrationsController.cs",
+              "RelativeDocumentMoniker": "Bajaj.Events.Api\\Controllers\\V1\\EventRegistrationsController.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\Bajaj.Events.Api\\Controllers\\V1\\EventRegistrationsController.cs",
+              "RelativeToolTip": "Bajaj.Events.Api\\Controllers\\V1\\EventRegistrationsController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwCYAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T18:06:12.878Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\Bajaj.Events.Api\\Controllers\\V1\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "Bajaj.Events.Api\\Controllers\\V1\\EmployeesController.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\Bajaj.Events.Api\\Controllers\\V1\\EmployeesController.cs",
+              "RelativeToolTip": "Bajaj.Events.Api\\Controllers\\V1\\EmployeesController.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAA2wGIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T18:04:14.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\Bajaj.Events.Api\\Controllers\\V1\\UsersController.cs",
+              "RelativeDocumentMoniker": "Bajaj.Events.Api\\Controllers\\V1\\UsersController.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\Bajaj.Events.Api\\Controllers\\V1\\UsersController.cs",
+              "RelativeToolTip": "Bajaj.Events.Api\\Controllers\\V1\\UsersController.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAswCoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T05:23:18.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AuthenticationResponse.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Domain\\Vms\\AuthenticationResponse.cs",
+              "RelativeDocumentMoniker": "BajajCoorprateEvents.Domain\\Vms\\AuthenticationResponse.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Domain\\Vms\\AuthenticationResponse.cs",
+              "RelativeToolTip": "BajajCoorprateEvents.Domain\\Vms\\AuthenticationResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T04:50:47.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "EventFeedbacksController.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\Bajaj.Events.Api\\Controllers\\V1\\EventFeedbacksController.cs",
+              "RelativeDocumentMoniker": "Bajaj.Events.Api\\Controllers\\V1\\EventFeedbacksController.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\Bajaj.Events.Api\\Controllers\\V1\\EventFeedbacksController.cs",
+              "RelativeToolTip": "Bajaj.Events.Api\\Controllers\\V1\\EventFeedbacksController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwCUAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T18:06:35.077Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "EventCategoriesController.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\Bajaj.Events.Api\\Controllers\\V1\\EventCategoriesController.cs",
+              "RelativeDocumentMoniker": "Bajaj.Events.Api\\Controllers\\V1\\EventCategoriesController.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\Bajaj.Events.Api\\Controllers\\V1\\EventCategoriesController.cs",
+              "RelativeToolTip": "Bajaj.Events.Api\\Controllers\\V1\\EventCategoriesController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACYAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T18:04:38.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "DepartmentsController.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\Bajaj.Events.Api\\Controllers\\V1\\DepartmentsController.cs",
+              "RelativeDocumentMoniker": "Bajaj.Events.Api\\Controllers\\V1\\DepartmentsController.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\Bajaj.Events.Api\\Controllers\\V1\\DepartmentsController.cs",
+              "RelativeToolTip": "Bajaj.Events.Api\\Controllers\\V1\\DepartmentsController.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAYwCYAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T18:03:50.623Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "EventsController.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\Bajaj.Events.Api\\Controllers\\V1\\EventsController.cs",
+              "RelativeDocumentMoniker": "Bajaj.Events.Api\\Controllers\\V1\\EventsController.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\Bajaj.Events.Api\\Controllers\\V1\\EventsController.cs",
+              "RelativeToolTip": "Bajaj.Events.Api\\Controllers\\V1\\EventsController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwFUAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T18:05:23.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RolesController.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\Bajaj.Events.Api\\Controllers\\V1\\RolesController.cs",
+              "RelativeDocumentMoniker": "Bajaj.Events.Api\\Controllers\\V1\\RolesController.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\Bajaj.Events.Api\\Controllers\\V1\\RolesController.cs",
+              "RelativeToolTip": "Bajaj.Events.Api\\Controllers\\V1\\RolesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T09:46:46.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "OrganizationsController.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\Bajaj.Events.Api\\Controllers\\V1\\OrganizationsController.cs",
+              "RelativeDocumentMoniker": "Bajaj.Events.Api\\Controllers\\V1\\OrganizationsController.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\Bajaj.Events.Api\\Controllers\\V1\\OrganizationsController.cs",
+              "RelativeToolTip": "Bajaj.Events.Api\\Controllers\\V1\\OrganizationsController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwGIAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T18:03:00.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "VenuesController.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\Bajaj.Events.Api\\Controllers\\V1\\VenuesController.cs",
+              "RelativeDocumentMoniker": "Bajaj.Events.Api\\Controllers\\V1\\VenuesController.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\Bajaj.Events.Api\\Controllers\\V1\\VenuesController.cs",
+              "RelativeToolTip": "Bajaj.Events.Api\\Controllers\\V1\\VenuesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T18:05:01.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "EventSessionsController.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\Bajaj.Events.Api\\Controllers\\V1\\EventSessionsController.cs",
+              "RelativeDocumentMoniker": "Bajaj.Events.Api\\Controllers\\V1\\EventSessionsController.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\Bajaj.Events.Api\\Controllers\\V1\\EventSessionsController.cs",
+              "RelativeToolTip": "Bajaj.Events.Api\\Controllers\\V1\\EventSessionsController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwFMAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T18:05:46.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "BajajEventsDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Dal\\BajajEventsDbContext.cs",
+              "RelativeDocumentMoniker": "BajajCoorprateEvents.Dal\\BajajEventsDbContext.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Dal\\BajajEventsDbContext.cs",
+              "RelativeToolTip": "BajajCoorprateEvents.Dal\\BajajEventsDbContext.cs",
+              "ViewState": "AgIAAIcAAAAAAAAAAAAuwJQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T09:23:11.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ISecurityRepository.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Application\\Contracts\\ISecurityRepository.cs",
+              "RelativeDocumentMoniker": "BajajCoorprateEvents.Application\\Contracts\\ISecurityRepository.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Application\\Contracts\\ISecurityRepository.cs",
+              "RelativeToolTip": "BajajCoorprateEvents.Application\\Contracts\\ISecurityRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T04:28:45.226Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ServiceExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Application\\ServiceExtensions.cs",
+              "RelativeDocumentMoniker": "BajajCoorprateEvents.Application\\ServiceExtensions.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Application\\ServiceExtensions.cs",
+              "RelativeToolTip": "BajajCoorprateEvents.Application\\ServiceExtensions.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T09:39:27.424Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "VenuesService.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Application\\Services\\VenuesService.cs",
+              "RelativeDocumentMoniker": "BajajCoorprateEvents.Application\\Services\\VenuesService.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Application\\Services\\VenuesService.cs",
+              "RelativeToolTip": "BajajCoorprateEvents.Application\\Services\\VenuesService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T17:55:07.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "UsersService.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Application\\Services\\UsersService.cs",
+              "RelativeDocumentMoniker": "BajajCoorprateEvents.Application\\Services\\UsersService.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Application\\Services\\UsersService.cs",
+              "RelativeToolTip": "BajajCoorprateEvents.Application\\Services\\UsersService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T09:34:22.484Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RolesService.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Application\\Services\\RolesService.cs",
+              "RelativeDocumentMoniker": "BajajCoorprateEvents.Application\\Services\\RolesService.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Application\\Services\\RolesService.cs",
+              "RelativeToolTip": "BajajCoorprateEvents.Application\\Services\\RolesService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T09:37:23.203Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EventsService.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Application\\Services\\EventsService.cs",
+              "RelativeDocumentMoniker": "BajajCoorprateEvents.Application\\Services\\EventsService.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Application\\Services\\EventsService.cs",
+              "RelativeToolTip": "BajajCoorprateEvents.Application\\Services\\EventsService.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAqwAQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T17:55:23.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "EventSessionsService.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Application\\Services\\EventSessionsService.cs",
+              "RelativeDocumentMoniker": "BajajCoorprateEvents.Application\\Services\\EventSessionsService.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Application\\Services\\EventSessionsService.cs",
+              "RelativeToolTip": "BajajCoorprateEvents.Application\\Services\\EventSessionsService.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAqwAQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T17:55:40.213Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "EventRegistrationsService.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Application\\Services\\EventRegistrationsService.cs",
+              "RelativeDocumentMoniker": "BajajCoorprateEvents.Application\\Services\\EventRegistrationsService.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Application\\Services\\EventRegistrationsService.cs",
+              "RelativeToolTip": "BajajCoorprateEvents.Application\\Services\\EventRegistrationsService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T17:56:00.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "EventFeedbacksService.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Application\\Services\\EventFeedbacksService.cs",
+              "RelativeDocumentMoniker": "BajajCoorprateEvents.Application\\Services\\EventFeedbacksService.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Application\\Services\\EventFeedbacksService.cs",
+              "RelativeToolTip": "BajajCoorprateEvents.Application\\Services\\EventFeedbacksService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T17:56:16.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "EventCategoriesService.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Application\\Services\\EventCategoriesService.cs",
+              "RelativeDocumentMoniker": "BajajCoorprateEvents.Application\\Services\\EventCategoriesService.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Application\\Services\\EventCategoriesService.cs",
+              "RelativeToolTip": "BajajCoorprateEvents.Application\\Services\\EventCategoriesService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T17:54:49.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "DepartmentsService.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Application\\Services\\DepartmentsService.cs",
+              "RelativeDocumentMoniker": "BajajCoorprateEvents.Application\\Services\\DepartmentsService.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Application\\Services\\DepartmentsService.cs",
+              "RelativeToolTip": "BajajCoorprateEvents.Application\\Services\\DepartmentsService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T04:42:30.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "EmployeesService.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Application\\Services\\EmployeesService.cs",
+              "RelativeDocumentMoniker": "BajajCoorprateEvents.Application\\Services\\EmployeesService.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Application\\Services\\EmployeesService.cs",
+              "RelativeToolTip": "BajajCoorprateEvents.Application\\Services\\EmployeesService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T17:54:32.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\Bajaj.Events.Api\\Program.cs",
+              "RelativeDocumentMoniker": "Bajaj.Events.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\Bajaj.Events.Api\\Program.cs",
+              "RelativeToolTip": "Bajaj.Events.Api\\Program.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T08:56:29.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "20261129181742_AddEntitiesTables.cs",
+              "DocumentMoniker": "C:\\Users\\harsh\\Downloads\\Bajaj Training Yojana-20261114T063029Z-1-001\\Bajaj Training Yojana\\Lecture\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Dal\\Migrations\\20261129181742_AddEntitiesTables.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\harsh\\Downloads\\Bajaj Training Yojana-20261114T063029Z-1-001\\Bajaj Training Yojana\\Lecture\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Dal\\Migrations\\20261129181742_AddEntitiesTables.cs",
+              "ToolTip": "C:\\Users\\harsh\\Downloads\\Bajaj Training Yojana-20261114T063029Z-1-001\\Bajaj Training Yojana\\Lecture\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Dal\\Migrations\\20261129181742_AddEntitiesTables.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\harsh\\Downloads\\Bajaj Training Yojana-20261114T063029Z-1-001\\Bajaj Training Yojana\\Lecture\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Dal\\Migrations\\20261129181742_AddEntitiesTables.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T18:17:42.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "20261129181905_AddEntitiesTables.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Dal\\Migrations\\20261129181905_AddEntitiesTables.cs",
+              "RelativeDocumentMoniker": "BajajCoorprateEvents.Dal\\Migrations\\20261129181905_AddEntitiesTables.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Dal\\Migrations\\20261129181905_AddEntitiesTables.cs",
+              "RelativeToolTip": "BajajCoorprateEvents.Dal\\Migrations\\20261129181905_AddEntitiesTables.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAwwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T18:19:05.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Domain\\User.cs",
+              "RelativeDocumentMoniker": "BajajCoorprateEvents.Domain\\User.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Domain\\User.cs",
+              "RelativeToolTip": "BajajCoorprateEvents.Domain\\User.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAcwBYAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T09:04:31.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "OrganizationsService.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Application\\Services\\OrganizationsService.cs",
+              "RelativeDocumentMoniker": "BajajCoorprateEvents.Application\\Services\\OrganizationsService.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Application\\Services\\OrganizationsService.cs",
+              "RelativeToolTip": "BajajCoorprateEvents.Application\\Services\\OrganizationsService.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAYwA8AAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T17:53:43.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Domain\\Department.cs",
+              "RelativeDocumentMoniker": "BajajCoorprateEvents.Domain\\Department.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Domain\\Department.cs",
+              "RelativeToolTip": "BajajCoorprateEvents.Domain\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T17:49:41.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "EventRegistration.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Domain\\EventRegistration.cs",
+              "RelativeDocumentMoniker": "BajajCoorprateEvents.Domain\\EventRegistration.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Domain\\EventRegistration.cs",
+              "RelativeToolTip": "BajajCoorprateEvents.Domain\\EventRegistration.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAgwBAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T17:47:17.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Domain\\Employee.cs",
+              "RelativeDocumentMoniker": "BajajCoorprateEvents.Domain\\Employee.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Domain\\Employee.cs",
+              "RelativeToolTip": "BajajCoorprateEvents.Domain\\Employee.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowCgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T17:45:38.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Event.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Domain\\Event.cs",
+              "RelativeDocumentMoniker": "BajajCoorprateEvents.Domain\\Event.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Domain\\Event.cs",
+              "RelativeToolTip": "BajajCoorprateEvents.Domain\\Event.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAA9wDIAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T17:46:36.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Organization.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Domain\\Organization.cs",
+              "RelativeDocumentMoniker": "BajajCoorprateEvents.Domain\\Organization.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Domain\\Organization.cs",
+              "RelativeToolTip": "BajajCoorprateEvents.Domain\\Organization.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T17:44:37.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "EventFeedback.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Domain\\EventFeedback.cs",
+              "RelativeDocumentMoniker": "BajajCoorprateEvents.Domain\\EventFeedback.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Domain\\EventFeedback.cs",
+              "RelativeToolTip": "BajajCoorprateEvents.Domain\\EventFeedback.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T17:47:42.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "EventSession.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Domain\\EventSession.cs",
+              "RelativeDocumentMoniker": "BajajCoorprateEvents.Domain\\EventSession.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Domain\\EventSession.cs",
+              "RelativeToolTip": "BajajCoorprateEvents.Domain\\EventSession.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T17:47:02.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "EventCategory.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Domain\\EventCategory.cs",
+              "RelativeDocumentMoniker": "BajajCoorprateEvents.Domain\\EventCategory.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Domain\\EventCategory.cs",
+              "RelativeToolTip": "BajajCoorprateEvents.Domain\\EventCategory.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T17:45:59.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Venue.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Domain\\Venue.cs",
+              "RelativeDocumentMoniker": "BajajCoorprateEvents.Domain\\Venue.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Domain\\Venue.cs",
+              "RelativeToolTip": "BajajCoorprateEvents.Domain\\Venue.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAA5wBcAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T17:46:19.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Domain\\Role.cs",
+              "RelativeDocumentMoniker": "BajajCoorprateEvents.Domain\\Role.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Domain\\Role.cs",
+              "RelativeToolTip": "BajajCoorprateEvents.Domain\\Role.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAcwBMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T08:50:47.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Bajaj.Events.Api.http",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\Bajaj.Events.Api\\Bajaj.Events.Api.http",
+              "RelativeDocumentMoniker": "Bajaj.Events.Api\\Bajaj.Events.Api.http",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\Bajaj.Events.Api\\Bajaj.Events.Api.http",
+              "RelativeToolTip": "Bajaj.Events.Api\\Bajaj.Events.Api.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-11-27T10:10:13.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\Bajaj.Events.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "Bajaj.Events.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\Bajaj.Events.Api\\appsettings.json",
+              "RelativeToolTip": "Bajaj.Events.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-27T10:04:38.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Bajaj.Events.Application.csproj",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Application\\Bajaj.Events.Application.csproj",
+              "RelativeDocumentMoniker": "BajajCoorprateEvents.Application\\Bajaj.Events.Application.csproj",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\BajajCoorprateEvents\\BajajCoorprateEvents.Application\\Bajaj.Events.Application.csproj",
+              "RelativeToolTip": "BajajCoorprateEvents.Application\\Bajaj.Events.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-27T08:57:35.282Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

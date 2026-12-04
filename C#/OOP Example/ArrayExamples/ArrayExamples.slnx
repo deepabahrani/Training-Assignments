@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="JaggedArray/JaggedArray.csproj" Id="1a3f7856-b984-4e13-86cf-831dbf835144" />
+  <Project Path="OneDArray/OneDArray.csproj" />
+  <Project Path="TwoDArray/TwoDArray.csproj" />
+</Solution>

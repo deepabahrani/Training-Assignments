@@ -1,0 +1,15 @@
+C:\Users\hp\Desktop\.net\C#\eCommerce\eCommerce.Application\bin\Debug\net10.0\eCommerce.Application.deps.json
+C:\Users\hp\Desktop\.net\C#\eCommerce\eCommerce.Application\bin\Debug\net10.0\eCommerce.Application.dll
+C:\Users\hp\Desktop\.net\C#\eCommerce\eCommerce.Application\bin\Debug\net10.0\eCommerce.Application.pdb
+C:\Users\hp\Desktop\.net\C#\eCommerce\eCommerce.Application\obj\Debug\net10.0\eCommerce.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Desktop\.net\C#\eCommerce\eCommerce.Application\obj\Debug\net10.0\eCommerce.Application.AssemblyInfoInputs.cache
+C:\Users\hp\Desktop\.net\C#\eCommerce\eCommerce.Application\obj\Debug\net10.0\eCommerce.Application.AssemblyInfo.cs
+C:\Users\hp\Desktop\.net\C#\eCommerce\eCommerce.Application\obj\Debug\net10.0\eCommerce.Application.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\.net\C#\eCommerce\eCommerce.Application\obj\Debug\net10.0\eCommerce.Application.dll
+C:\Users\hp\Desktop\.net\C#\eCommerce\eCommerce.Application\obj\Debug\net10.0\refint\eCommerce.Application.dll
+C:\Users\hp\Desktop\.net\C#\eCommerce\eCommerce.Application\obj\Debug\net10.0\eCommerce.Application.pdb
+C:\Users\hp\Desktop\.net\C#\eCommerce\eCommerce.Application\obj\Debug\net10.0\ref\eCommerce.Application.dll
+C:\Users\hp\Desktop\.net\C#\eCommerce\eCommerce.Application\obj\Debug\net10.0\eCommerc.FF2FEB98.Up2Date
+C:\Users\hp\Desktop\.net\C#\eCommerce\eCommerce.Application\bin\Debug\net10.0\eCommerce.Domain.dll
+C:\Users\hp\Desktop\.net\C#\eCommerce\eCommerce.Application\bin\Debug\net10.0\eCommerce.Domain.pdb
+C:\Users\hp\Desktop\.net\C#\eCommerce\eCommerce.Application\obj\Debug\net10.0\eCommerce.Application.csproj.AssemblyReference.cache

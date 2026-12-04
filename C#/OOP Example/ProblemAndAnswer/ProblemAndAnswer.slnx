@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="Product.cs" />
+    <File Path="Products.xml" />
+  </Folder>
+  <Project Path="LambdaExpressions/LambdaExpressions.csproj" Id="481c0005-322c-452f-b255-530028c23329" />
+  <Project Path="ProblemStatement/ProblemStatement.csproj" />
+</Solution>

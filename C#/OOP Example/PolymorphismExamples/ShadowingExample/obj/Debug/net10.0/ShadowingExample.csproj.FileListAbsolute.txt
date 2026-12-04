@@ -1,0 +1,15 @@
+C:\Users\hp\Desktop\.net\C#\OOP Example\PolymorphismExamples\ShadowingExample\obj\Debug\net10.0\ShadowingExample.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Desktop\.net\C#\OOP Example\PolymorphismExamples\ShadowingExample\obj\Debug\net10.0\ShadowingExample.AssemblyInfoInputs.cache
+C:\Users\hp\Desktop\.net\C#\OOP Example\PolymorphismExamples\ShadowingExample\obj\Debug\net10.0\ShadowingExample.AssemblyInfo.cs
+C:\Users\hp\Desktop\.net\C#\OOP Example\PolymorphismExamples\ShadowingExample\obj\Debug\net10.0\ShadowingExample.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\.net\C#\OOP Example\PolymorphismExamples\ShadowingExample\bin\Debug\net10.0\ShadowingExample.exe
+C:\Users\hp\Desktop\.net\C#\OOP Example\PolymorphismExamples\ShadowingExample\bin\Debug\net10.0\ShadowingExample.deps.json
+C:\Users\hp\Desktop\.net\C#\OOP Example\PolymorphismExamples\ShadowingExample\bin\Debug\net10.0\ShadowingExample.runtimeconfig.json
+C:\Users\hp\Desktop\.net\C#\OOP Example\PolymorphismExamples\ShadowingExample\bin\Debug\net10.0\ShadowingExample.dll
+C:\Users\hp\Desktop\.net\C#\OOP Example\PolymorphismExamples\ShadowingExample\bin\Debug\net10.0\ShadowingExample.pdb
+C:\Users\hp\Desktop\.net\C#\OOP Example\PolymorphismExamples\ShadowingExample\obj\Debug\net10.0\ShadowingExample.dll
+C:\Users\hp\Desktop\.net\C#\OOP Example\PolymorphismExamples\ShadowingExample\obj\Debug\net10.0\refint\ShadowingExample.dll
+C:\Users\hp\Desktop\.net\C#\OOP Example\PolymorphismExamples\ShadowingExample\obj\Debug\net10.0\ShadowingExample.pdb
+C:\Users\hp\Desktop\.net\C#\OOP Example\PolymorphismExamples\ShadowingExample\obj\Debug\net10.0\ShadowingExample.genruntimeconfig.cache
+C:\Users\hp\Desktop\.net\C#\OOP Example\PolymorphismExamples\ShadowingExample\obj\Debug\net10.0\ref\ShadowingExample.dll
+C:\Users\hp\Desktop\.net\C#\OOP Example\PolymorphismExamples\ShadowingExample\obj\Debug\net10.0\Shadowin.95167236.Up2Date

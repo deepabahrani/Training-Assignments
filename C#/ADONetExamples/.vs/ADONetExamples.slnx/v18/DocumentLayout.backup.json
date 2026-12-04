@@ -1,0 +1,73 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hp\\Desktop\\.net\\C#\\ADONetExamples\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{72BF8E58-EB71-F81A-783C-3AB649384380}|CUDDisconnectedApp\\CUDDisconnectedApp.csproj|c:\\users\\hp\\desktop\\.net\\c#\\adonetexamples\\cuddisconnectedapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72BF8E58-EB71-F81A-783C-3AB649384380}|CUDDisconnectedApp\\CUDDisconnectedApp.csproj|solutionrelative:cuddisconnectedapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72BF8E58-EB71-F81A-783C-3AB649384380}|CUDDisconnectedApp\\CUDDisconnectedApp.csproj|c:\\users\\hp\\desktop\\.net\\c#\\adonetexamples\\cuddisconnectedapp\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72BF8E58-EB71-F81A-783C-3AB649384380}|CUDDisconnectedApp\\CUDDisconnectedApp.csproj|solutionrelative:cuddisconnectedapp\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B5C12F6-25EE-710D-4D71-3D13EE308048}|DisconnectApp\\DisconnectApp.csproj|c:\\users\\hp\\desktop\\.net\\c#\\adonetexamples\\disconnectapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B5C12F6-25EE-710D-4D71-3D13EE308048}|DisconnectApp\\DisconnectApp.csproj|solutionrelative:disconnectapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\ADONetExamples\\CUDDisconnectedApp\\Customer.cs",
+              "RelativeDocumentMoniker": "CUDDisconnectedApp\\Customer.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\ADONetExamples\\CUDDisconnectedApp\\Customer.cs",
+              "RelativeToolTip": "CUDDisconnectedApp\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T06:30:35.897Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\ADONetExamples\\CUDDisconnectedApp\\Program.cs",
+              "RelativeDocumentMoniker": "CUDDisconnectedApp\\Program.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\ADONetExamples\\CUDDisconnectedApp\\Program.cs",
+              "RelativeToolTip": "CUDDisconnectedApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T06:28:22.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\ADONetExamples\\DisconnectApp\\Program.cs",
+              "RelativeDocumentMoniker": "DisconnectApp\\Program.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\ADONetExamples\\DisconnectApp\\Program.cs",
+              "RelativeToolTip": "DisconnectApp\\Program.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwB4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T04:43:11.075Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

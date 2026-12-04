@@ -1,0 +1,15 @@
+C:\Users\hp\Desktop\.net\C#\OOP Example\ArrayExamples\OneDArray\bin\Debug\net10.0\OneDArray.exe
+C:\Users\hp\Desktop\.net\C#\OOP Example\ArrayExamples\OneDArray\bin\Debug\net10.0\OneDArray.deps.json
+C:\Users\hp\Desktop\.net\C#\OOP Example\ArrayExamples\OneDArray\bin\Debug\net10.0\OneDArray.runtimeconfig.json
+C:\Users\hp\Desktop\.net\C#\OOP Example\ArrayExamples\OneDArray\bin\Debug\net10.0\OneDArray.dll
+C:\Users\hp\Desktop\.net\C#\OOP Example\ArrayExamples\OneDArray\bin\Debug\net10.0\OneDArray.pdb
+C:\Users\hp\Desktop\.net\C#\OOP Example\ArrayExamples\OneDArray\obj\Debug\net10.0\OneDArray.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Desktop\.net\C#\OOP Example\ArrayExamples\OneDArray\obj\Debug\net10.0\OneDArray.AssemblyInfoInputs.cache
+C:\Users\hp\Desktop\.net\C#\OOP Example\ArrayExamples\OneDArray\obj\Debug\net10.0\OneDArray.AssemblyInfo.cs
+C:\Users\hp\Desktop\.net\C#\OOP Example\ArrayExamples\OneDArray\obj\Debug\net10.0\OneDArray.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\.net\C#\OOP Example\ArrayExamples\OneDArray\obj\Debug\net10.0\OneDArray.dll
+C:\Users\hp\Desktop\.net\C#\OOP Example\ArrayExamples\OneDArray\obj\Debug\net10.0\refint\OneDArray.dll
+C:\Users\hp\Desktop\.net\C#\OOP Example\ArrayExamples\OneDArray\obj\Debug\net10.0\OneDArray.pdb
+C:\Users\hp\Desktop\.net\C#\OOP Example\ArrayExamples\OneDArray\obj\Debug\net10.0\OneDArray.genruntimeconfig.cache
+C:\Users\hp\Desktop\.net\C#\OOP Example\ArrayExamples\OneDArray\obj\Debug\net10.0\ref\OneDArray.dll
+C:\Users\hp\Desktop\.net\C#\OOP Example\ArrayExamples\OneDArray\obj\Debug\net10.0\OneDArray.csproj.Up2Date

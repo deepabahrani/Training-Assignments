@@ -1,0 +1,72 @@
+@model eCommerce.Mvc.UI.Models.StoreHomeViewModel
+@{
+    ViewData["Title"] = "Footwear for every day";
+}
+
+<section class="hero">
+    <div class="container hero-grid">
+        <div class="hero-copy">
+            <h1>Footwear for every day.</h1>
+            <p class="lead">Boots, loafers, sneakers and football boots from brands you already know, with prices shown before and after discount.</p>
+            <div class="hero-actions">
+                <a class="btn btn-primary" asp-area="Products" asp-controller="Home" asp-action="Index">Shop all footwear</a>
+                <a class="text-link" asp-area="Categories" asp-controller="Home" asp-action="Index">Browse categories</a>
+            </div>
+        </div>
+        <div class="hero-media">
+            <img src="~/Images/bata_b_m_1.jpg" alt="A brown leather hiking boot with red laces" width="1100" height="808" fetchpriority="high" />
+        </div>
+    </div>
+</section>
+
+<section class="section container">
+    <div class="section-head">
+        <h2>Shop by category</h2>
+        <a class="text-link" asp-area="Categories" asp-controller="Home" asp-action="Index">All categories</a>
+    </div>
+    @if (Model.Categories.Any())
+    {
+        <div class="category-grid">
+            @foreach (var category in Model.Categories.Take(4))
+            {
+                <a class="category-tile" asp-area="Products" asp-controller="Home" asp-action="Index" asp-route-categoryId="@category.CategoryId">
+                    <span class="category-media"><img src="@Url.ImageUrl(category.Picture)" alt="" loading="lazy" width="600" height="600" /></span>
+                    <span class="category-name">@category.CategoryName</span>
+                    <span class="category-desc">@category.Description</span>
+                </a>
+            }
+        </div>
+    }
+    else
+    {
+        <div class="empty">
+            <p><strong>No categories yet.</strong></p>
+            <p class="muted">Add categories to the database and they will show up here.</p>
+        </div>
+    }
+</section>
+
+<section class="section section-tint">
+    <div class="container">
+        <div class="section-head">
+            <h2>Top rated right now</h2>
+            <a class="text-link" asp-area="Products" asp-controller="Home" asp-action="Index" asp-route-sort="TopRated">See all top rated</a>
+        </div>
+        @if (Model.Products.Any())
+        {
+            <div class="product-grid">
+                @foreach (var product in Model.Products)
+                {
+                    <partial name="_ProductCard" model="product" />
+                }
+            </div>
+        }
+        else
+        {
+            <div class="empty">
+                <p><strong>No products in stock.</strong></p>
+                <p class="muted">Add products to the database, or turn on <code>Seed:Enabled</code> in appsettings.Development.json for a starter catalogue.</p>
+            </div>
+        }
+    </div>
+</section>

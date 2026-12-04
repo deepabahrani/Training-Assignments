@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\ATM_DelegatesEvents\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{96B1C0BE-10C5-4586-8D81-965F1EFAFB82}|ATM_DelegatesEvents\\ATM_DelegatesEvents.csproj|c:\\users\\hp\\desktop\\.net\\c#\\oop example\\atm_delegatesevents\\atm_delegatesevents\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96B1C0BE-10C5-4586-8D81-965F1EFAFB82}|ATM_DelegatesEvents\\ATM_DelegatesEvents.csproj|solutionrelative:atm_delegatesevents\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\ATM_DelegatesEvents\\ATM_DelegatesEvents\\Program.cs",
+              "RelativeDocumentMoniker": "ATM_DelegatesEvents\\Program.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\ATM_DelegatesEvents\\ATM_DelegatesEvents\\Program.cs*",
+              "RelativeToolTip": "ATM_DelegatesEvents\\Program.cs*",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAAGMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-13T02:09:03.406Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

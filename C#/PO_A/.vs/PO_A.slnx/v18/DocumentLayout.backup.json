@@ -1,0 +1,504 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|PO.DAL\\PO.DAL.csproj|c:\\users\\hp\\desktop\\.net\\c#\\po_a\\po.dal\\pocontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|PO.DAL\\PO.DAL.csproj|solutionrelative:po.dal\\pocontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|PO.DAL\\PO.DAL.csproj|c:\\users\\hp\\desktop\\.net\\c#\\po_a\\po.dal\\pocontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|PO.DAL\\PO.DAL.csproj|solutionrelative:po.dal\\pocontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|PO.DAL\\PO.DAL.csproj|c:\\users\\hp\\desktop\\.net\\c#\\po_a\\po.dal\\configurations\\invoiceconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|PO.DAL\\PO.DAL.csproj|solutionrelative:po.dal\\configurations\\invoiceconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|PO.DAL\\PO.DAL.csproj|c:\\users\\hp\\desktop\\.net\\c#\\po_a\\po.dal\\configurations\\orderdetailsconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|PO.DAL\\PO.DAL.csproj|solutionrelative:po.dal\\configurations\\orderdetailsconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|PO.DAL\\PO.DAL.csproj|c:\\users\\hp\\desktop\\.net\\c#\\po_a\\po.dal\\configurations\\orderconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|PO.DAL\\PO.DAL.csproj|solutionrelative:po.dal\\configurations\\orderconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|PO.DAL\\PO.DAL.csproj|c:\\users\\hp\\desktop\\.net\\c#\\po_a\\po.dal\\configurations\\employeeconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|PO.DAL\\PO.DAL.csproj|solutionrelative:po.dal\\configurations\\employeeconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|PO.DAL\\PO.DAL.csproj|c:\\users\\hp\\desktop\\.net\\c#\\po_a\\po.dal\\configurations\\shipperconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|PO.DAL\\PO.DAL.csproj|solutionrelative:po.dal\\configurations\\shipperconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|PO.DAL\\PO.DAL.csproj|c:\\users\\hp\\desktop\\.net\\c#\\po_a\\po.dal\\configurations\\supplierconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|PO.DAL\\PO.DAL.csproj|solutionrelative:po.dal\\configurations\\supplierconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|PO.DAL\\PO.DAL.csproj|c:\\users\\hp\\desktop\\.net\\c#\\po_a\\po.dal\\configurations\\customerconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|PO.DAL\\PO.DAL.csproj|solutionrelative:po.dal\\configurations\\customerconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|PO.DAL\\PO.DAL.csproj|c:\\users\\hp\\desktop\\.net\\c#\\po_a\\po.dal\\configurations\\productconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|PO.DAL\\PO.DAL.csproj|solutionrelative:po.dal\\configurations\\productconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|PO.DAL\\PO.DAL.csproj|c:\\users\\hp\\desktop\\.net\\c#\\po_a\\po.dal\\configurations\\categoryconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|PO.DAL\\PO.DAL.csproj|solutionrelative:po.dal\\configurations\\categoryconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|PO.DAL\\PO.DAL.csproj|c:\\users\\hp\\desktop\\.net\\c#\\po_a\\po.dal\\po.dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|PO.DAL\\PO.DAL.csproj|solutionrelative:po.dal\\po.dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5E2B992-0EF0-4442-0CAA-5BC33143766C}|PO.Entities\\PO.Entities.csproj|c:\\users\\hp\\desktop\\.net\\c#\\po_a\\po.entities\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5E2B992-0EF0-4442-0CAA-5BC33143766C}|PO.Entities\\PO.Entities.csproj|solutionrelative:po.entities\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5E2B992-0EF0-4442-0CAA-5BC33143766C}|PO.Entities\\PO.Entities.csproj|c:\\users\\hp\\desktop\\.net\\c#\\po_a\\po.entities\\orderdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5E2B992-0EF0-4442-0CAA-5BC33143766C}|PO.Entities\\PO.Entities.csproj|solutionrelative:po.entities\\orderdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5E2B992-0EF0-4442-0CAA-5BC33143766C}|PO.Entities\\PO.Entities.csproj|c:\\users\\hp\\desktop\\.net\\c#\\po_a\\po.entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5E2B992-0EF0-4442-0CAA-5BC33143766C}|PO.Entities\\PO.Entities.csproj|solutionrelative:po.entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5E2B992-0EF0-4442-0CAA-5BC33143766C}|PO.Entities\\PO.Entities.csproj|c:\\users\\hp\\desktop\\.net\\c#\\po_a\\po.entities\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5E2B992-0EF0-4442-0CAA-5BC33143766C}|PO.Entities\\PO.Entities.csproj|solutionrelative:po.entities\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5E2B992-0EF0-4442-0CAA-5BC33143766C}|PO.Entities\\PO.Entities.csproj|c:\\users\\hp\\desktop\\.net\\c#\\po_a\\po.entities\\shipper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5E2B992-0EF0-4442-0CAA-5BC33143766C}|PO.Entities\\PO.Entities.csproj|solutionrelative:po.entities\\shipper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5E2B992-0EF0-4442-0CAA-5BC33143766C}|PO.Entities\\PO.Entities.csproj|c:\\users\\hp\\desktop\\.net\\c#\\po_a\\po.entities\\supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5E2B992-0EF0-4442-0CAA-5BC33143766C}|PO.Entities\\PO.Entities.csproj|solutionrelative:po.entities\\supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5E2B992-0EF0-4442-0CAA-5BC33143766C}|PO.Entities\\PO.Entities.csproj|c:\\users\\hp\\desktop\\.net\\c#\\po_a\\po.entities\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5E2B992-0EF0-4442-0CAA-5BC33143766C}|PO.Entities\\PO.Entities.csproj|solutionrelative:po.entities\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5E2B992-0EF0-4442-0CAA-5BC33143766C}|PO.Entities\\PO.Entities.csproj|c:\\users\\hp\\desktop\\.net\\c#\\po_a\\po.entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5E2B992-0EF0-4442-0CAA-5BC33143766C}|PO.Entities\\PO.Entities.csproj|solutionrelative:po.entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5E2B992-0EF0-4442-0CAA-5BC33143766C}|PO.Entities\\PO.Entities.csproj|c:\\users\\hp\\desktop\\.net\\c#\\po_a\\po.entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5E2B992-0EF0-4442-0CAA-5BC33143766C}|PO.Entities\\PO.Entities.csproj|solutionrelative:po.entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E10FB75-B50F-41E2-81F2-D80AA263510A}|PO.Repository\\PO.Repository.csproj|c:\\users\\hp\\desktop\\.net\\c#\\po_a\\po.repository\\po.repository.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{2E10FB75-B50F-41E2-81F2-D80AA263510A}|PO.Repository\\PO.Repository.csproj|solutionrelative:po.repository\\po.repository.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EE145C9-F43B-41A1-A7A0-53F99E8DE4D5}|PO.DAL.Mock\\PO.DAL.Mock.csproj|c:\\users\\hp\\desktop\\.net\\c#\\po_a\\po.dal.mock\\po.dal.mock.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1EE145C9-F43B-41A1-A7A0-53F99E8DE4D5}|PO.DAL.Mock\\PO.DAL.Mock.csproj|solutionrelative:po.dal.mock\\po.dal.mock.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DD79284-10E1-43F7-8D6A-4483D36A08E9}|PO.UI.A\\PO.UI.A.csproj|c:\\users\\hp\\desktop\\.net\\c#\\po_a\\po.ui.a\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DD79284-10E1-43F7-8D6A-4483D36A08E9}|PO.UI.A\\PO.UI.A.csproj|solutionrelative:po.ui.a\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E10FB75-B50F-41E2-81F2-D80AA263510A}|PO.Repository\\PO.Repository.csproj|c:\\users\\hp\\desktop\\.net\\c#\\po_a\\po.repository\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E10FB75-B50F-41E2-81F2-D80AA263510A}|PO.Repository\\PO.Repository.csproj|solutionrelative:po.repository\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EE145C9-F43B-41A1-A7A0-53F99E8DE4D5}|PO.DAL.Mock\\PO.DAL.Mock.csproj|c:\\users\\hp\\desktop\\.net\\c#\\po_a\\po.dal.mock\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1EE145C9-F43B-41A1-A7A0-53F99E8DE4D5}|PO.DAL.Mock\\PO.DAL.Mock.csproj|solutionrelative:po.dal.mock\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A137AAD-4A1D-41BD-831E-3F33FDABC038}|PO.Application\\PO.Application.csproj|c:\\users\\hp\\desktop\\.net\\c#\\po_a\\po.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A137AAD-4A1D-41BD-831E-3F33FDABC038}|PO.Application\\PO.Application.csproj|solutionrelative:po.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|PO.DAL\\PO.DAL.csproj|c:\\users\\hp\\desktop\\.net\\c#\\po_a\\po.dal\\migrations\\20261120024539_po_assignment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|PO.DAL\\PO.DAL.csproj|solutionrelative:po.dal\\migrations\\20261120024539_po_assignment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 173,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 19,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "InvoiceConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.DAL\\Configurations\\InvoiceConfiguration.cs",
+              "RelativeDocumentMoniker": "PO.DAL\\Configurations\\InvoiceConfiguration.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.DAL\\Configurations\\InvoiceConfiguration.cs",
+              "RelativeToolTip": "PO.DAL\\Configurations\\InvoiceConfiguration.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAkwB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T02:40:09.804Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrderDetailsConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.DAL\\Configurations\\OrderDetailsConfiguration.cs",
+              "RelativeDocumentMoniker": "PO.DAL\\Configurations\\OrderDetailsConfiguration.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.DAL\\Configurations\\OrderDetailsConfiguration.cs",
+              "RelativeToolTip": "PO.DAL\\Configurations\\OrderDetailsConfiguration.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAkwBgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T02:39:55.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrderConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.DAL\\Configurations\\OrderConfiguration.cs",
+              "RelativeDocumentMoniker": "PO.DAL\\Configurations\\OrderConfiguration.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.DAL\\Configurations\\OrderConfiguration.cs",
+              "RelativeToolTip": "PO.DAL\\Configurations\\OrderConfiguration.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAkwBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T02:39:42.818Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmployeeConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.DAL\\Configurations\\EmployeeConfiguration.cs",
+              "RelativeDocumentMoniker": "PO.DAL\\Configurations\\EmployeeConfiguration.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.DAL\\Configurations\\EmployeeConfiguration.cs",
+              "RelativeToolTip": "PO.DAL\\Configurations\\EmployeeConfiguration.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAkwCAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T02:39:29.402Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ShipperConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.DAL\\Configurations\\ShipperConfiguration.cs",
+              "RelativeDocumentMoniker": "PO.DAL\\Configurations\\ShipperConfiguration.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.DAL\\Configurations\\ShipperConfiguration.cs",
+              "RelativeToolTip": "PO.DAL\\Configurations\\ShipperConfiguration.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAkwBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T02:39:09.993Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SupplierConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.DAL\\Configurations\\SupplierConfiguration.cs",
+              "RelativeDocumentMoniker": "PO.DAL\\Configurations\\SupplierConfiguration.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.DAL\\Configurations\\SupplierConfiguration.cs",
+              "RelativeToolTip": "PO.DAL\\Configurations\\SupplierConfiguration.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAkwB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T02:38:53.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CustomerConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.DAL\\Configurations\\CustomerConfiguration.cs",
+              "RelativeDocumentMoniker": "PO.DAL\\Configurations\\CustomerConfiguration.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.DAL\\Configurations\\CustomerConfiguration.cs",
+              "RelativeToolTip": "PO.DAL\\Configurations\\CustomerConfiguration.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAkwCMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T02:38:38.396Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.DAL\\Configurations\\ProductConfiguration.cs",
+              "RelativeDocumentMoniker": "PO.DAL\\Configurations\\ProductConfiguration.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.DAL\\Configurations\\ProductConfiguration.cs",
+              "RelativeToolTip": "PO.DAL\\Configurations\\ProductConfiguration.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAkwBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T02:38:23.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CategoryConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.DAL\\Configurations\\CategoryConfiguration.cs",
+              "RelativeDocumentMoniker": "PO.DAL\\Configurations\\CategoryConfiguration.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.DAL\\Configurations\\CategoryConfiguration.cs",
+              "RelativeToolTip": "PO.DAL\\Configurations\\CategoryConfiguration.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAkwBsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T02:38:06.659Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PO.DAL",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.DAL\\PO.DAL.csproj",
+              "RelativeDocumentMoniker": "PO.DAL\\PO.DAL.csproj",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.DAL\\PO.DAL.csproj",
+              "RelativeToolTip": "PO.DAL\\PO.DAL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-23T02:37:07.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "PO.Repository",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.Repository\\PO.Repository.csproj",
+              "RelativeDocumentMoniker": "PO.Repository\\PO.Repository.csproj",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.Repository\\PO.Repository.csproj",
+              "RelativeToolTip": "PO.Repository\\PO.Repository.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-23T02:30:55.148Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "PO.DAL.Mock",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.DAL.Mock\\PO.DAL.Mock.csproj",
+              "RelativeDocumentMoniker": "PO.DAL.Mock\\PO.DAL.Mock.csproj",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.DAL.Mock\\PO.DAL.Mock.csproj",
+              "RelativeToolTip": "PO.DAL.Mock\\PO.DAL.Mock.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-23T02:30:28.357Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.UI.A\\Program.cs",
+              "RelativeDocumentMoniker": "PO.UI.A\\Program.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.UI.A\\Program.cs",
+              "RelativeToolTip": "PO.UI.A\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T02:21:20.039Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.Repository\\Class1.cs",
+              "RelativeDocumentMoniker": "PO.Repository\\Class1.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.Repository\\Class1.cs",
+              "RelativeToolTip": "PO.Repository\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T02:19:27.136Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.DAL.Mock\\Class1.cs",
+              "RelativeDocumentMoniker": "PO.DAL.Mock\\Class1.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.DAL.Mock\\Class1.cs",
+              "RelativeToolTip": "PO.DAL.Mock\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T02:18:49.669Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.Application\\Class1.cs",
+              "RelativeDocumentMoniker": "PO.Application\\Class1.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.Application\\Class1.cs",
+              "RelativeToolTip": "PO.Application\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T02:17:48.605Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "20261120024539_PO_Assignment.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.DAL\\Migrations\\20261120024539_PO_Assignment.cs",
+              "RelativeDocumentMoniker": "PO.DAL\\Migrations\\20261120024539_PO_Assignment.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.DAL\\Migrations\\20261120024539_PO_Assignment.cs",
+              "RelativeToolTip": "PO.DAL\\Migrations\\20261120024539_PO_Assignment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T02:45:39.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "POContextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.DAL\\POContextFactory.cs",
+              "RelativeDocumentMoniker": "PO.DAL\\POContextFactory.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.DAL\\POContextFactory.cs",
+              "RelativeToolTip": "PO.DAL\\POContextFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T02:41:13.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "POContext.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.DAL\\POContext.cs",
+              "RelativeDocumentMoniker": "PO.DAL\\POContext.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.DAL\\POContext.cs",
+              "RelativeToolTip": "PO.DAL\\POContext.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAkwB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T01:59:25.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Shipper.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.Entities\\Shipper.cs",
+              "RelativeDocumentMoniker": "PO.Entities\\Shipper.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.Entities\\Shipper.cs",
+              "RelativeToolTip": "PO.Entities\\Shipper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAkwBcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T01:58:59.964Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.Entities\\Employee.cs",
+              "RelativeDocumentMoniker": "PO.Entities\\Employee.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.Entities\\Employee.cs",
+              "RelativeToolTip": "PO.Entities\\Employee.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAkwB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T01:58:18.559Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "OrderDetails.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.Entities\\OrderDetails.cs",
+              "RelativeDocumentMoniker": "PO.Entities\\OrderDetails.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.Entities\\OrderDetails.cs",
+              "RelativeToolTip": "PO.Entities\\OrderDetails.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAkwB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T01:57:45.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.Entities\\Order.cs",
+              "RelativeDocumentMoniker": "PO.Entities\\Order.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.Entities\\Order.cs",
+              "RelativeToolTip": "PO.Entities\\Order.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAkwCgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T01:57:28.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Supplier.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.Entities\\Supplier.cs",
+              "RelativeDocumentMoniker": "PO.Entities\\Supplier.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.Entities\\Supplier.cs",
+              "RelativeToolTip": "PO.Entities\\Supplier.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAkwB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T01:57:15.185Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.Entities\\Customer.cs",
+              "RelativeDocumentMoniker": "PO.Entities\\Customer.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.Entities\\Customer.cs",
+              "RelativeToolTip": "PO.Entities\\Customer.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAkwCAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T01:56:59.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.Entities\\Category.cs",
+              "RelativeDocumentMoniker": "PO.Entities\\Category.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.Entities\\Category.cs",
+              "RelativeToolTip": "PO.Entities\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T01:56:42.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.Entities\\Product.cs",
+              "RelativeDocumentMoniker": "PO.Entities\\Product.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.Entities\\Product.cs",
+              "RelativeToolTip": "PO.Entities\\Product.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAkwCkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T01:56:23.475Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Invoice.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.Entities\\Invoice.cs",
+              "RelativeDocumentMoniker": "PO.Entities\\Invoice.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO_A\\PO.Entities\\Invoice.cs",
+              "RelativeToolTip": "PO.Entities\\Invoice.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAkwCAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T01:55:59.718Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

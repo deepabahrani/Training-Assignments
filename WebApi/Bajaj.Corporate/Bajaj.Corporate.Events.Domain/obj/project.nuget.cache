@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "N4t+N/ZHD/8=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\hp\\Desktop\\.net\\WebApi\\Bajaj.Corporate\\Bajaj.Corporate.Events.Domain\\Bajaj.Corporate.Events.Domain.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\hp\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.13\\microsoft.extensions.dependencyinjection.abstractions.10.0.13.nupkg.sha512",
+    "C:\\Users\\hp\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.13\\microsoft.extensions.logging.abstractions.10.0.13.nupkg.sha512",
+    "C:\\Users\\hp\\.nuget\\packages\\respite\\3.4.35\\respite.3.4.35.nupkg.sha512",
+    "C:\\Users\\hp\\.nuget\\packages\\stackexchange.redis\\3.4.35\\stackexchange.redis.3.4.35.nupkg.sha512",
+    "C:\\Users\\hp\\.nuget\\packages\\system.io.hashing\\10.0.13\\system.io.hashing.10.0.13.nupkg.sha512"
+  ],
+  "logs": []
+}

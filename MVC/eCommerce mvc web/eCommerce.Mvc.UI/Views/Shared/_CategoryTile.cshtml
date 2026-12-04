@@ -1,0 +1,8 @@
+@model Category
+<a class="category-tile" asp-area="Products" asp-controller="Home" asp-action="Index" asp-route-categoryId="@Model.CategoryId">
+    <div class="category-image">
+        <img src="@Url.ImageUrl(Model.Picture)" alt="@Model.CategoryName" loading="lazy" />
+    </div>
+    <div class="category-meta"><h3>@Model.CategoryName</h3><span>Shop →</span></div>
+    <p>@Model.Description</p>
+</a>

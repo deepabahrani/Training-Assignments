@@ -1,0 +1,42 @@
+
+@PO.Api_HostAddress = https://localhost:7001
+
+### GET ALL
+GET {{PO.Api_HostAddress}}/api/customer
+
+###
+
+### GET BY ID
+GET {{PO.Api_HostAddress}}/api/customer/1
+
+###
+
+### POST
+POST {{PO.Api_HostAddress}}/api/customer
+Content-Type: application/json
+
+{
+    "customerName": "Deepa",
+    "email": "deepa@gmail.com",
+    "phone": "9876543210",
+    "city": "Mumbai"
+}
+
+###
+
+### UPDATE
+PUT {{PO.Api_HostAddress}}/api/customer
+Content-Type: application/json
+
+{
+    "customerId": 1,
+    "customerName": "Deepa Behrani",
+    "email": "deepa@gmail.com",
+    "phone": "9876543210",
+    "city": "Pune"
+}
+
+###
+
+### DELETE
+DELETE {{PO.Api_HostAddress}}/api/customer/1

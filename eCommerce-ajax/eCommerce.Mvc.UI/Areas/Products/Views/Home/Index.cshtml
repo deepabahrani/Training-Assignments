@@ -1,0 +1,64 @@
+@using eCommerce.Application.Models
+@model ProductListViewModel
+@{
+    ViewData["Title"] = Model.ActiveCategory?.CategoryName ?? "Shop";
+}
+<section class="page-head">
+    <div class="container">
+        <h1 id="shop-heading">@Model.Heading</h1>
+        <p class="lead" id="shop-lead">@Model.Lead</p>
+    </div>
+</section>
+
+<section class="container section-tight">
+    @* Plain GET form: works without JavaScript (Apply button). With JavaScript, the shop-*.js files
+       update the results as you type or choose, and the Apply button is hidden. *@
+    <form class="filters" id="product-filters" method="get" role="search" asp-area="Products" asp-controller="Home" asp-action="Index">
+        <label class="field field-grow">
+            <span>Search</span>
+            <input type="search" name="q" value="@Model.Search" placeholder="Name, type or category" maxlength="100" autocomplete="off" />
+        </label>
+        <label class="field">
+            <span>Category</span>
+            <select name="categoryId">
+                <option value="">All</option>
+                @foreach (var category in Model.Categories)
+                {
+                    <option value="@category.CategoryId" selected="@(Model.CategoryId == category.CategoryId)">@category.CategoryName</option>
+                }
+            </select>
+        </label>
+        <label class="field">
+            <span>For</span>
+            <select name="gender">
+                <option value="">Everyone</option>
+                <option value="Men" selected="@(Model.Gender == "Men")">Men</option>
+                <option value="Women" selected="@(Model.Gender == "Women")">Women</option>
+            </select>
+        </label>
+        <label class="field">
+            <span>Sort by</span>
+            <select name="sort">
+                @foreach (var option in Enum.GetValues<ProductSort>())
+                {
+                    <option value="@option" selected="@(Model.Sort == option)">@option.SortLabel()</option>
+                }
+            </select>
+        </label>
+        <button class="btn btn-primary" type="submit" data-apply>Apply</button>
+    </form>
+
+    <p class="sr-only" id="results-live" role="status"></p>
+
+    <div id="product-results" data-list-url="@Url.Action("List", "Home", new { area = "Products" })" data-page-url="@Url.Action("Index", "Home", new { area = "Products" })">
+        <partial name="_ProductList" model="Model" />
+    </div>
+</section>
+
+@section Scripts {
+    @* Order matters: shop-list.js is the core; the other three plug into it. *@
+    <script src="~/js/shop/shop-list.js" asp-append-version="true"></script>
+    <script src="~/js/shop/shop-filter.js" asp-append-version="true"></script>
+    <script src="~/js/shop/shop-sort.js" asp-append-version="true"></script>
+    <script src="~/js/shop/shop-pagination.js" asp-append-version="true"></script>
+}

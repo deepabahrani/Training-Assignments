@@ -1,0 +1,158 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C009CD2B-5DF8-8409-2624-E47F22B0FAE8}|PO.Entites\\PO.Entites.csproj|c:\\users\\hp\\desktop\\.net\\c#\\po\\po.entites\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C009CD2B-5DF8-8409-2624-E47F22B0FAE8}|PO.Entites\\PO.Entites.csproj|solutionrelative:po.entites\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C009CD2B-5DF8-8409-2624-E47F22B0FAE8}|PO.Entites\\PO.Entites.csproj|c:\\users\\hp\\desktop\\.net\\c#\\po\\po.entites\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C009CD2B-5DF8-8409-2624-E47F22B0FAE8}|PO.Entites\\PO.Entites.csproj|solutionrelative:po.entites\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|PO.Dal\\PO.Dal.csproj|c:\\users\\hp\\desktop\\.net\\c#\\po\\po.dal\\migrations\\20261119122018_addisactiveincustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|PO.Dal\\PO.Dal.csproj|solutionrelative:po.dal\\migrations\\20261119122018_addisactiveincustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|PO.Dal\\PO.Dal.csproj|c:\\users\\hp\\desktop\\.net\\c#\\po\\po.dal\\migrations\\20261119115013_initialmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|PO.Dal\\PO.Dal.csproj|solutionrelative:po.dal\\migrations\\20261119115013_initialmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|PO.Dal\\PO.Dal.csproj|c:\\users\\hp\\desktop\\.net\\c#\\po\\po.dal\\podbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62095E22-3C45-6C7A-BE0F-BE9898E372B7}|PO.Dal\\PO.Dal.csproj|solutionrelative:po.dal\\podbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C009CD2B-5DF8-8409-2624-E47F22B0FAE8}|PO.Entites\\PO.Entites.csproj|c:\\users\\hp\\desktop\\.net\\c#\\po\\po.entites\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C009CD2B-5DF8-8409-2624-E47F22B0FAE8}|PO.Entites\\PO.Entites.csproj|solutionrelative:po.entites\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C009CD2B-5DF8-8409-2624-E47F22B0FAE8}|PO.Entites\\PO.Entites.csproj|c:\\users\\hp\\desktop\\.net\\c#\\po\\po.entites\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C009CD2B-5DF8-8409-2624-E47F22B0FAE8}|PO.Entites\\PO.Entites.csproj|solutionrelative:po.entites\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C009CD2B-5DF8-8409-2624-E47F22B0FAE8}|PO.Entites\\PO.Entites.csproj|c:\\users\\hp\\desktop\\.net\\c#\\po\\po.entites\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C009CD2B-5DF8-8409-2624-E47F22B0FAE8}|PO.Entites\\PO.Entites.csproj|solutionrelative:po.entites\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO\\PO.Entites\\Category.cs",
+              "RelativeDocumentMoniker": "PO.Entites\\Category.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO\\PO.Entites\\Category.cs",
+              "RelativeToolTip": "PO.Entites\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T12:22:42.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20261119122018_AddIsActiveInCustomer.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO\\PO.Dal\\Migrations\\20261119122018_AddIsActiveInCustomer.cs",
+              "RelativeDocumentMoniker": "PO.Dal\\Migrations\\20261119122018_AddIsActiveInCustomer.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO\\PO.Dal\\Migrations\\20261119122018_AddIsActiveInCustomer.cs",
+              "RelativeToolTip": "PO.Dal\\Migrations\\20261119122018_AddIsActiveInCustomer.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T12:20:18.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20261119115013_InitialMigration.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO\\PO.Dal\\Migrations\\20261119115013_InitialMigration.cs",
+              "RelativeDocumentMoniker": "PO.Dal\\Migrations\\20261119115013_InitialMigration.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO\\PO.Dal\\Migrations\\20261119115013_InitialMigration.cs",
+              "RelativeToolTip": "PO.Dal\\Migrations\\20261119115013_InitialMigration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T11:50:14.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PoDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO\\PO.Dal\\PoDbContext.cs",
+              "RelativeDocumentMoniker": "PO.Dal\\PoDbContext.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO\\PO.Dal\\PoDbContext.cs",
+              "RelativeToolTip": "PO.Dal\\PoDbContext.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAuwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T11:14:29.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO\\PO.Entites\\Order.cs",
+              "RelativeDocumentMoniker": "PO.Entites\\Order.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO\\PO.Entites\\Order.cs",
+              "RelativeToolTip": "PO.Entites\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T10:37:32.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO\\PO.Entites\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "PO.Entites\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO\\PO.Entites\\BaseEntity.cs",
+              "RelativeToolTip": "PO.Entites\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T10:35:46.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO\\PO.Entites\\Customer.cs",
+              "RelativeDocumentMoniker": "PO.Entites\\Customer.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO\\PO.Entites\\Customer.cs",
+              "RelativeToolTip": "PO.Entites\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T10:35:26.49Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Person.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO\\PO.Entites\\Person.cs",
+              "RelativeDocumentMoniker": "PO.Entites\\Person.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\PO\\PO.Entites\\Person.cs",
+              "RelativeToolTip": "PO.Entites\\Person.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBIAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T10:34:45.923Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

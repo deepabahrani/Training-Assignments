@@ -1,0 +1,15 @@
+C:\Users\hp\Desktop\.net\C#\OOP Example\ArrayExamples\TwoDArray\obj\Debug\net10.0\TwoDArray.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Desktop\.net\C#\OOP Example\ArrayExamples\TwoDArray\obj\Debug\net10.0\TwoDArray.AssemblyInfoInputs.cache
+C:\Users\hp\Desktop\.net\C#\OOP Example\ArrayExamples\TwoDArray\obj\Debug\net10.0\TwoDArray.AssemblyInfo.cs
+C:\Users\hp\Desktop\.net\C#\OOP Example\ArrayExamples\TwoDArray\obj\Debug\net10.0\TwoDArray.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\.net\C#\OOP Example\ArrayExamples\TwoDArray\bin\Debug\net10.0\TwoDArray.exe
+C:\Users\hp\Desktop\.net\C#\OOP Example\ArrayExamples\TwoDArray\bin\Debug\net10.0\TwoDArray.deps.json
+C:\Users\hp\Desktop\.net\C#\OOP Example\ArrayExamples\TwoDArray\bin\Debug\net10.0\TwoDArray.runtimeconfig.json
+C:\Users\hp\Desktop\.net\C#\OOP Example\ArrayExamples\TwoDArray\bin\Debug\net10.0\TwoDArray.dll
+C:\Users\hp\Desktop\.net\C#\OOP Example\ArrayExamples\TwoDArray\bin\Debug\net10.0\TwoDArray.pdb
+C:\Users\hp\Desktop\.net\C#\OOP Example\ArrayExamples\TwoDArray\obj\Debug\net10.0\TwoDArray.dll
+C:\Users\hp\Desktop\.net\C#\OOP Example\ArrayExamples\TwoDArray\obj\Debug\net10.0\refint\TwoDArray.dll
+C:\Users\hp\Desktop\.net\C#\OOP Example\ArrayExamples\TwoDArray\obj\Debug\net10.0\TwoDArray.pdb
+C:\Users\hp\Desktop\.net\C#\OOP Example\ArrayExamples\TwoDArray\obj\Debug\net10.0\TwoDArray.genruntimeconfig.cache
+C:\Users\hp\Desktop\.net\C#\OOP Example\ArrayExamples\TwoDArray\obj\Debug\net10.0\ref\TwoDArray.dll
+C:\Users\hp\Desktop\.net\C#\OOP Example\ArrayExamples\TwoDArray\obj\Debug\net10.0\TwoDArray.csproj.Up2Date

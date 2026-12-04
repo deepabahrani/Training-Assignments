@@ -1,0 +1,17 @@
+﻿@model int
+@{
+    ViewData["Title"] = "Oops";
+    var (heading, text) = Model switch
+    {
+        404 => ("Page not found", "We couldn't find the page you were looking for."),
+        403 => ("Access denied", "You don't have permission to open this page."),
+        429 => ("Too many attempts", "Please wait a minute and try again."),
+        _ => ("Something went wrong", "Please try again in a moment.")
+    };
+}
+<section class="container section-wrap narrow text-center">
+    <span class="eyebrow">ERROR @Model</span>
+    <h1 class="page-title">@heading</h1>
+    <p class="muted">@text</p>
+    <a class="btn-ink" asp-area="" asp-controller="Home" asp-action="Index">Back to home</a>
+</section>

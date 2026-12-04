@@ -1,0 +1,17 @@
+C:\Users\hp\Downloads\BankingManagementSystem\BankingManagementSystem\Banking.Repository\bin\Debug\net10.0\Banking.Repository.deps.json
+C:\Users\hp\Downloads\BankingManagementSystem\BankingManagementSystem\Banking.Repository\bin\Debug\net10.0\Banking.Repository.dll
+C:\Users\hp\Downloads\BankingManagementSystem\BankingManagementSystem\Banking.Repository\bin\Debug\net10.0\Banking.Repository.pdb
+C:\Users\hp\Downloads\BankingManagementSystem\BankingManagementSystem\Banking.Repository\bin\Debug\net10.0\Banking.DAL.dll
+C:\Users\hp\Downloads\BankingManagementSystem\BankingManagementSystem\Banking.Repository\bin\Debug\net10.0\Banking.Entities.dll
+C:\Users\hp\Downloads\BankingManagementSystem\BankingManagementSystem\Banking.Repository\bin\Debug\net10.0\Banking.DAL.pdb
+C:\Users\hp\Downloads\BankingManagementSystem\BankingManagementSystem\Banking.Repository\bin\Debug\net10.0\Banking.Entities.pdb
+C:\Users\hp\Downloads\BankingManagementSystem\BankingManagementSystem\Banking.Repository\obj\Debug\net10.0\Banking.Repository.csproj.AssemblyReference.cache
+C:\Users\hp\Downloads\BankingManagementSystem\BankingManagementSystem\Banking.Repository\obj\Debug\net10.0\Banking.Repository.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Downloads\BankingManagementSystem\BankingManagementSystem\Banking.Repository\obj\Debug\net10.0\Banking.Repository.AssemblyInfoInputs.cache
+C:\Users\hp\Downloads\BankingManagementSystem\BankingManagementSystem\Banking.Repository\obj\Debug\net10.0\Banking.Repository.AssemblyInfo.cs
+C:\Users\hp\Downloads\BankingManagementSystem\BankingManagementSystem\Banking.Repository\obj\Debug\net10.0\Banking.Repository.csproj.CoreCompileInputs.cache
+C:\Users\hp\Downloads\BankingManagementSystem\BankingManagementSystem\Banking.Repository\obj\Debug\net10.0\Banking..2F8D60CE.Up2Date
+C:\Users\hp\Downloads\BankingManagementSystem\BankingManagementSystem\Banking.Repository\obj\Debug\net10.0\Banking.Repository.dll
+C:\Users\hp\Downloads\BankingManagementSystem\BankingManagementSystem\Banking.Repository\obj\Debug\net10.0\refint\Banking.Repository.dll
+C:\Users\hp\Downloads\BankingManagementSystem\BankingManagementSystem\Banking.Repository\obj\Debug\net10.0\Banking.Repository.pdb
+C:\Users\hp\Downloads\BankingManagementSystem\BankingManagementSystem\Banking.Repository\obj\Debug\net10.0\ref\Banking.Repository.dll

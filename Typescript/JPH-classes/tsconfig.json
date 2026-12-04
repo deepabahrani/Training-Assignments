@@ -1,0 +1,11 @@
+{
+    "compilerOptions":{
+        "outDir": "Src",
+        "sourceMap": true, //used for debugging
+        "noEmitOnError": true,
+        "target": "es2025",
+        "strictPropertyInitialization": false, //means making it not strict and avaibale at runtime
+        "module": "nodenext",
+        "moduleResolution":"nodenext"
+    }
+}

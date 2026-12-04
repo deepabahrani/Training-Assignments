@@ -1,0 +1,15 @@
+C:\Users\hp\Desktop\.net\C#\OOP Example\ProblemAndAnswer\ProblemStatement\bin\Debug\net10.0\ProblemStatement.exe
+C:\Users\hp\Desktop\.net\C#\OOP Example\ProblemAndAnswer\ProblemStatement\bin\Debug\net10.0\ProblemStatement.deps.json
+C:\Users\hp\Desktop\.net\C#\OOP Example\ProblemAndAnswer\ProblemStatement\bin\Debug\net10.0\ProblemStatement.runtimeconfig.json
+C:\Users\hp\Desktop\.net\C#\OOP Example\ProblemAndAnswer\ProblemStatement\bin\Debug\net10.0\ProblemStatement.dll
+C:\Users\hp\Desktop\.net\C#\OOP Example\ProblemAndAnswer\ProblemStatement\bin\Debug\net10.0\ProblemStatement.pdb
+C:\Users\hp\Desktop\.net\C#\OOP Example\ProblemAndAnswer\ProblemStatement\obj\Debug\net10.0\ProblemStatement.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Desktop\.net\C#\OOP Example\ProblemAndAnswer\ProblemStatement\obj\Debug\net10.0\ProblemStatement.AssemblyInfoInputs.cache
+C:\Users\hp\Desktop\.net\C#\OOP Example\ProblemAndAnswer\ProblemStatement\obj\Debug\net10.0\ProblemStatement.AssemblyInfo.cs
+C:\Users\hp\Desktop\.net\C#\OOP Example\ProblemAndAnswer\ProblemStatement\obj\Debug\net10.0\ProblemStatement.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\.net\C#\OOP Example\ProblemAndAnswer\ProblemStatement\obj\Debug\net10.0\ProblemStatement.dll
+C:\Users\hp\Desktop\.net\C#\OOP Example\ProblemAndAnswer\ProblemStatement\obj\Debug\net10.0\refint\ProblemStatement.dll
+C:\Users\hp\Desktop\.net\C#\OOP Example\ProblemAndAnswer\ProblemStatement\obj\Debug\net10.0\ProblemStatement.pdb
+C:\Users\hp\Desktop\.net\C#\OOP Example\ProblemAndAnswer\ProblemStatement\obj\Debug\net10.0\ProblemStatement.genruntimeconfig.cache
+C:\Users\hp\Desktop\.net\C#\OOP Example\ProblemAndAnswer\ProblemStatement\obj\Debug\net10.0\ref\ProblemStatement.dll
+C:\Users\hp\Desktop\.net\C#\OOP Example\ProblemAndAnswer\ProblemStatement\obj\Debug\net10.0\ProblemS.3CB8E7F8.Up2Date

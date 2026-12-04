@@ -1,0 +1,10 @@
+{
+    
+  "compilerOptions": {
+    "outDir":"Src", // output directory for compiled files
+    "sourceMap": true, // its a mediator , maps the 2 files used to link 
+    "noEmitOnError": true, // if there is an error in the code it will not compile
+    "target": "es2025" ,// target version of JavaScript to compile to
+    "strictPropertyInitialization":false
+  }
+}

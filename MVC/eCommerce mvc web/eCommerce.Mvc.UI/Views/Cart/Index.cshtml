@@ -1,0 +1,72 @@
+@model CartViewModel
+@{
+    ViewData["Title"] = "Your bag";
+}
+<section class="listing-hero compact">
+    <div class="container">
+        <span class="eyebrow">YOUR BAG</span>
+        <h1>Shopping bag</h1>
+    </div>
+</section>
+<section class="container section-wrap">
+    @if (!Model.Lines.Any())
+    {
+        <div class="empty-state">
+            Your bag is empty.<br />
+            <a class="btn-ink mt-3" asp-area="Products" asp-controller="Home" asp-action="Index">Start shopping</a>
+        </div>
+    }
+    else
+    {
+        <div class="cart-layout">
+            <div class="cart-lines">
+                @foreach (var line in Model.Lines)
+                {
+                    var max = Math.Min(10, line.Product.Quantity);
+                    <div class="cart-line">
+                        <a class="cart-thumb" asp-area="Products" asp-controller="Home" asp-action="Details" asp-route-id="@line.Product.ProductId">
+                            <img src="@Url.ImageUrl(line.Product.Picture)" alt="@line.Product.ProductName" />
+                        </a>
+                        <div class="cart-line-info">
+                            <a class="cart-name" asp-area="Products" asp-controller="Home" asp-action="Details" asp-route-id="@line.Product.ProductId">@line.Product.ProductName</a>
+                            <span class="muted">@(line.Product.Category?.CategoryName) · @line.Product.Gender</span>
+                            <span>@StoreFormat.Price(line.Product.DiscountedPrice)
+                                @if (line.Product.Discount > 0) { <del class="muted">@StoreFormat.Price(line.Product.UnitPrice)</del> }
+                            </span>
+                        </div>
+                        <form class="cart-qty" method="post" asp-controller="Cart" asp-action="Update">
+                            <input type="hidden" name="productId" value="@line.Product.ProductId" />
+                            <select name="quantity" aria-label="Quantity" onchange="this.form.submit()">
+                                @for (var i = 1; i <= max; i++)
+                                {
+                                    <option value="@i" selected="@(i == line.Quantity)">@i</option>
+                                }
+                            </select>
+                        </form>
+                        <div class="cart-total">@StoreFormat.Price(line.LineTotal)</div>
+                        <form method="post" asp-controller="Cart" asp-action="Remove">
+                            <input type="hidden" name="productId" value="@line.Product.ProductId" />
+                            <button class="link-button" type="submit" aria-label="Remove @line.Product.ProductName">Remove</button>
+                        </form>
+                    </div>
+                }
+                <form method="post" asp-controller="Cart" asp-action="Clear">
+                    <button class="link-button" type="submit">Clear bag</button>
+                </form>
+            </div>
+
+            <aside class="cart-summary">
+                <h2>Order summary</h2>
+                <div class="summary-row"><span>Items (@Model.ItemCount)</span><span>@StoreFormat.Price(Model.Subtotal)</span></div>
+                @if (Model.Savings > 0)
+                {
+                    <div class="summary-row saving"><span>You save</span><span>− @StoreFormat.Price(Model.Savings)</span></div>
+                }
+                <div class="summary-row"><span>Delivery</span><span>Free</span></div>
+                <div class="summary-row total"><span>Total</span><span>@StoreFormat.Price(Model.Subtotal)</span></div>
+                <a class="btn-ink w-100" asp-controller="Checkout" asp-action="Index">Proceed to checkout</a>
+                <a class="text-link d-block mt-3" asp-area="Products" asp-controller="Home" asp-action="Index">← Continue shopping</a>
+            </aside>
+        </div>
+    }
+</section>

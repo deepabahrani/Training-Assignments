@@ -1,0 +1,6 @@
+﻿<product>
+	<productId>1</productId>
+	<productName>Product 1</productName>
+	<price>10.00</price>		
+	Discount = "22"
+</product>

@@ -1,0 +1,12 @@
+C:\Users\hp\Downloads\BankingManagementSystem\BankingManagementSystem\Banking.UI\bin\Debug\net10.0\Banking.UI.deps.json
+C:\Users\hp\Downloads\BankingManagementSystem\BankingManagementSystem\Banking.UI\bin\Debug\net10.0\Banking.UI.dll
+C:\Users\hp\Downloads\BankingManagementSystem\BankingManagementSystem\Banking.UI\bin\Debug\net10.0\Banking.UI.pdb
+C:\Users\hp\Downloads\BankingManagementSystem\BankingManagementSystem\Banking.UI\obj\Debug\net10.0\Banking.UI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Downloads\BankingManagementSystem\BankingManagementSystem\Banking.UI\obj\Debug\net10.0\Banking.UI.AssemblyInfoInputs.cache
+C:\Users\hp\Downloads\BankingManagementSystem\BankingManagementSystem\Banking.UI\obj\Debug\net10.0\Banking.UI.AssemblyInfo.cs
+C:\Users\hp\Downloads\BankingManagementSystem\BankingManagementSystem\Banking.UI\obj\Debug\net10.0\Banking.UI.csproj.CoreCompileInputs.cache
+C:\Users\hp\Downloads\BankingManagementSystem\BankingManagementSystem\Banking.UI\obj\Debug\net10.0\Banking.UI.dll
+C:\Users\hp\Downloads\BankingManagementSystem\BankingManagementSystem\Banking.UI\obj\Debug\net10.0\refint\Banking.UI.dll
+C:\Users\hp\Downloads\BankingManagementSystem\BankingManagementSystem\Banking.UI\obj\Debug\net10.0\Banking.UI.pdb
+C:\Users\hp\Downloads\BankingManagementSystem\BankingManagementSystem\Banking.UI\obj\Debug\net10.0\ref\Banking.UI.dll
+C:\Users\hp\Downloads\BankingManagementSystem\BankingManagementSystem\Banking.UI\obj\Debug\net10.0\Banking.UI.csproj.Up2Date

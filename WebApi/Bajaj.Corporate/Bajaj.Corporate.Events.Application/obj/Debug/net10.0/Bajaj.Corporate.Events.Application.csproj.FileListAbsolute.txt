@@ -1,0 +1,15 @@
+C:\Users\hp\Desktop\.net\WebApi\Bajaj.Corporate\Bajaj.Corporate.Events.Application\obj\Debug\net10.0\Bajaj.Corporate.Events.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Desktop\.net\WebApi\Bajaj.Corporate\Bajaj.Corporate.Events.Application\obj\Debug\net10.0\Bajaj.Corporate.Events.Application.AssemblyInfoInputs.cache
+C:\Users\hp\Desktop\.net\WebApi\Bajaj.Corporate\Bajaj.Corporate.Events.Application\obj\Debug\net10.0\Bajaj.Corporate.Events.Application.AssemblyInfo.cs
+C:\Users\hp\Desktop\.net\WebApi\Bajaj.Corporate\Bajaj.Corporate.Events.Application\obj\Debug\net10.0\Bajaj.Corporate.Events.Application.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\.net\WebApi\Bajaj.Corporate\Bajaj.Corporate.Events.Application\obj\Debug\net10.0\Bajaj.Corporate.Events.Application.csproj.AssemblyReference.cache
+C:\Users\hp\Desktop\.net\WebApi\Bajaj.Corporate\Bajaj.Corporate.Events.Application\bin\Debug\net10.0\Bajaj.Corporate.Events.Application.deps.json
+C:\Users\hp\Desktop\.net\WebApi\Bajaj.Corporate\Bajaj.Corporate.Events.Application\bin\Debug\net10.0\Bajaj.Corporate.Events.Application.dll
+C:\Users\hp\Desktop\.net\WebApi\Bajaj.Corporate\Bajaj.Corporate.Events.Application\bin\Debug\net10.0\Bajaj.Corporate.Events.Application.pdb
+C:\Users\hp\Desktop\.net\WebApi\Bajaj.Corporate\Bajaj.Corporate.Events.Application\bin\Debug\net10.0\Bajaj.Corporate.Events.Domain.dll
+C:\Users\hp\Desktop\.net\WebApi\Bajaj.Corporate\Bajaj.Corporate.Events.Application\bin\Debug\net10.0\Bajaj.Corporate.Events.Domain.pdb
+C:\Users\hp\Desktop\.net\WebApi\Bajaj.Corporate\Bajaj.Corporate.Events.Application\obj\Debug\net10.0\Bajaj.Co.D54B6D43.Up2Date
+C:\Users\hp\Desktop\.net\WebApi\Bajaj.Corporate\Bajaj.Corporate.Events.Application\obj\Debug\net10.0\Bajaj.Corporate.Events.Application.dll
+C:\Users\hp\Desktop\.net\WebApi\Bajaj.Corporate\Bajaj.Corporate.Events.Application\obj\Debug\net10.0\refint\Bajaj.Corporate.Events.Application.dll
+C:\Users\hp\Desktop\.net\WebApi\Bajaj.Corporate\Bajaj.Corporate.Events.Application\obj\Debug\net10.0\Bajaj.Corporate.Events.Application.pdb
+C:\Users\hp\Desktop\.net\WebApi\Bajaj.Corporate\Bajaj.Corporate.Events.Application\obj\Debug\net10.0\ref\Bajaj.Corporate.Events.Application.dll

@@ -1,0 +1,12 @@
+C:\Users\hp\Desktop\.net\C#\OOP Example\LayeredArchitectureExample\BajajCalculation\bin\Debug\net10.0\BajajCalculation.deps.json
+C:\Users\hp\Desktop\.net\C#\OOP Example\LayeredArchitectureExample\BajajCalculation\bin\Debug\net10.0\BajajCalculation.dll
+C:\Users\hp\Desktop\.net\C#\OOP Example\LayeredArchitectureExample\BajajCalculation\bin\Debug\net10.0\BajajCalculation.pdb
+C:\Users\hp\Desktop\.net\C#\OOP Example\LayeredArchitectureExample\BajajCalculation\obj\Debug\net10.0\BajajCalculation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Desktop\.net\C#\OOP Example\LayeredArchitectureExample\BajajCalculation\obj\Debug\net10.0\BajajCalculation.AssemblyInfoInputs.cache
+C:\Users\hp\Desktop\.net\C#\OOP Example\LayeredArchitectureExample\BajajCalculation\obj\Debug\net10.0\BajajCalculation.AssemblyInfo.cs
+C:\Users\hp\Desktop\.net\C#\OOP Example\LayeredArchitectureExample\BajajCalculation\obj\Debug\net10.0\BajajCalculation.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\.net\C#\OOP Example\LayeredArchitectureExample\BajajCalculation\obj\Debug\net10.0\BajajCalculation.dll
+C:\Users\hp\Desktop\.net\C#\OOP Example\LayeredArchitectureExample\BajajCalculation\obj\Debug\net10.0\refint\BajajCalculation.dll
+C:\Users\hp\Desktop\.net\C#\OOP Example\LayeredArchitectureExample\BajajCalculation\obj\Debug\net10.0\BajajCalculation.pdb
+C:\Users\hp\Desktop\.net\C#\OOP Example\LayeredArchitectureExample\BajajCalculation\obj\Debug\net10.0\ref\BajajCalculation.dll
+C:\Users\hp\Desktop\.net\C#\OOP Example\LayeredArchitectureExample\BajajCalculation\obj\Debug\net10.0\BajajCal.8778856F.Up2Date

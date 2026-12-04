@@ -1,0 +1,74 @@
+@{
+    var cartCount = Context.Session.CartCount();
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] · Serein</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body data-add-url="@Url.Action("Add", "Cart", new { area = "" })">
+    <div class="announcement">Free returns within 7 days · Footwear for every day</div>
+    <header class="store-header">
+        <nav class="navbar navbar-expand-lg container">
+            <a class="brand-mark" asp-area="" asp-controller="Home" asp-action="Index">serein<span>.</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#storeNav" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="storeNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" asp-area="" asp-controller="Home" asp-action="Index">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" asp-area="Products" asp-controller="Home" asp-action="Index">Shop all</a></li>
+                    <li class="nav-item"><a class="nav-link" asp-area="Categories" asp-controller="Home" asp-action="Index">Categories</a></li>
+                </ul>
+                <form class="nav-search" method="get" asp-area="Products" asp-controller="Home" asp-action="Index">
+                    <input type="search" name="q" placeholder="Search shoes" aria-label="Search shoes" />
+                </form>
+                <div class="account-links">
+                    @if (User.Identity?.IsAuthenticated == true)
+                    {
+                        <a asp-area="" asp-controller="Orders" asp-action="Index">My orders</a>
+                        <span class="account-name">Hi, @(User.FindFirst("FullName")?.Value ?? User.Identity?.Name)</span>
+                        <form method="post" asp-area="" asp-controller="Account" asp-action="Logout">
+                            <button class="link-button" type="submit">Logout</button>
+                        </form>
+                    }
+                    else
+                    {
+                        <a asp-area="" asp-controller="Account" asp-action="Login">Log in</a>
+                        <a class="signup-link" asp-area="" asp-controller="Account" asp-action="Register">Sign up</a>
+                    }
+                </div>
+                <a class="cart-pill" asp-area="" asp-controller="Cart" asp-action="Index" aria-label="Shopping bag">
+                    Bag <span id="cart-count">@cartCount</span>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main>@RenderBody()</main>
+
+    <footer class="store-footer">
+        <div class="container footer-inner">
+            <a class="brand-mark" asp-area="" asp-controller="Home" asp-action="Index">serein<span>.</span></a>
+            <p>Comfortable, considered footwear.</p>
+            <small>© @DateTime.Now.Year Serein · Demo storefront</small>
+        </div>
+    </footer>
+
+    @Html.AntiForgeryToken()
+    <div class="toast-message" id="cart-toast" role="status" aria-live="polite"></div>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @section Scripts {
+        <script src="/js/Products/Products.js" asp-append-version="true"></script>
+    }
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

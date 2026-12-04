@@ -1,0 +1,126 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\InterfaceExamples\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3A0E8C75-A40F-4885-9D4F-07C89C748297}|InterfaceExamples\\InterfaceExamples.csproj|c:\\users\\hp\\desktop\\.net\\c#\\oop example\\interfaceexamples\\interfaceexamples\\science.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A0E8C75-A40F-4885-9D4F-07C89C748297}|InterfaceExamples\\InterfaceExamples.csproj|solutionrelative:interfaceexamples\\science.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A0E8C75-A40F-4885-9D4F-07C89C748297}|InterfaceExamples\\InterfaceExamples.csproj|c:\\users\\hp\\desktop\\.net\\c#\\oop example\\interfaceexamples\\interfaceexamples\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A0E8C75-A40F-4885-9D4F-07C89C748297}|InterfaceExamples\\InterfaceExamples.csproj|solutionrelative:interfaceexamples\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A0E8C75-A40F-4885-9D4F-07C89C748297}|InterfaceExamples\\InterfaceExamples.csproj|c:\\users\\hp\\desktop\\.net\\c#\\oop example\\interfaceexamples\\interfaceexamples\\iscience.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A0E8C75-A40F-4885-9D4F-07C89C748297}|InterfaceExamples\\InterfaceExamples.csproj|solutionrelative:interfaceexamples\\iscience.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A0E8C75-A40F-4885-9D4F-07C89C748297}|InterfaceExamples\\InterfaceExamples.csproj|c:\\users\\hp\\desktop\\.net\\c#\\oop example\\interfaceexamples\\interfaceexamples\\ichemistry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A0E8C75-A40F-4885-9D4F-07C89C748297}|InterfaceExamples\\InterfaceExamples.csproj|solutionrelative:interfaceexamples\\ichemistry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A0E8C75-A40F-4885-9D4F-07C89C748297}|InterfaceExamples\\InterfaceExamples.csproj|c:\\users\\hp\\desktop\\.net\\c#\\oop example\\interfaceexamples\\interfaceexamples\\ibiology.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A0E8C75-A40F-4885-9D4F-07C89C748297}|InterfaceExamples\\InterfaceExamples.csproj|solutionrelative:interfaceexamples\\ibiology.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A0E8C75-A40F-4885-9D4F-07C89C748297}|InterfaceExamples\\InterfaceExamples.csproj|c:\\users\\hp\\desktop\\.net\\c#\\oop example\\interfaceexamples\\interfaceexamples\\iphysics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A0E8C75-A40F-4885-9D4F-07C89C748297}|InterfaceExamples\\InterfaceExamples.csproj|solutionrelative:interfaceexamples\\iphysics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Science.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\InterfaceExamples\\InterfaceExamples\\Science.cs",
+              "RelativeDocumentMoniker": "InterfaceExamples\\Science.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\InterfaceExamples\\InterfaceExamples\\Science.cs",
+              "RelativeToolTip": "InterfaceExamples\\Science.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T11:49:58.563Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IScience.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\InterfaceExamples\\InterfaceExamples\\IScience.cs",
+              "RelativeDocumentMoniker": "InterfaceExamples\\IScience.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\InterfaceExamples\\InterfaceExamples\\IScience.cs",
+              "RelativeToolTip": "InterfaceExamples\\IScience.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T11:46:40.072Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IBiology.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\InterfaceExamples\\InterfaceExamples\\IBiology.cs",
+              "RelativeDocumentMoniker": "InterfaceExamples\\IBiology.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\InterfaceExamples\\InterfaceExamples\\IBiology.cs",
+              "RelativeToolTip": "InterfaceExamples\\IBiology.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T11:45:09.399Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IChemistry.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\InterfaceExamples\\InterfaceExamples\\IChemistry.cs",
+              "RelativeDocumentMoniker": "InterfaceExamples\\IChemistry.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\InterfaceExamples\\InterfaceExamples\\IChemistry.cs",
+              "RelativeToolTip": "InterfaceExamples\\IChemistry.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T11:44:52.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IPhysics.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\InterfaceExamples\\InterfaceExamples\\IPhysics.cs",
+              "RelativeDocumentMoniker": "InterfaceExamples\\IPhysics.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\InterfaceExamples\\InterfaceExamples\\IPhysics.cs",
+              "RelativeToolTip": "InterfaceExamples\\IPhysics.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T11:41:42.798Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\InterfaceExamples\\InterfaceExamples\\Program.cs",
+              "RelativeDocumentMoniker": "InterfaceExamples\\Program.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\.net\\C#\\OOP Example\\InterfaceExamples\\InterfaceExamples\\Program.cs",
+              "RelativeToolTip": "InterfaceExamples\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T11:40:48.461Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

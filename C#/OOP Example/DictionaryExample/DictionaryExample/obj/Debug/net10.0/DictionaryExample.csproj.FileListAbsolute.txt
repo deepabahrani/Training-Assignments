@@ -1,0 +1,15 @@
+C:\Users\hp\Desktop\.net\C#\OOP Example\DictionaryExample\DictionaryExample\bin\Debug\net10.0\DictionaryExample.exe
+C:\Users\hp\Desktop\.net\C#\OOP Example\DictionaryExample\DictionaryExample\bin\Debug\net10.0\DictionaryExample.deps.json
+C:\Users\hp\Desktop\.net\C#\OOP Example\DictionaryExample\DictionaryExample\bin\Debug\net10.0\DictionaryExample.runtimeconfig.json
+C:\Users\hp\Desktop\.net\C#\OOP Example\DictionaryExample\DictionaryExample\bin\Debug\net10.0\DictionaryExample.dll
+C:\Users\hp\Desktop\.net\C#\OOP Example\DictionaryExample\DictionaryExample\bin\Debug\net10.0\DictionaryExample.pdb
+C:\Users\hp\Desktop\.net\C#\OOP Example\DictionaryExample\DictionaryExample\obj\Debug\net10.0\DictionaryExample.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Desktop\.net\C#\OOP Example\DictionaryExample\DictionaryExample\obj\Debug\net10.0\DictionaryExample.AssemblyInfoInputs.cache
+C:\Users\hp\Desktop\.net\C#\OOP Example\DictionaryExample\DictionaryExample\obj\Debug\net10.0\DictionaryExample.AssemblyInfo.cs
+C:\Users\hp\Desktop\.net\C#\OOP Example\DictionaryExample\DictionaryExample\obj\Debug\net10.0\DictionaryExample.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\.net\C#\OOP Example\DictionaryExample\DictionaryExample\obj\Debug\net10.0\DictionaryExample.dll
+C:\Users\hp\Desktop\.net\C#\OOP Example\DictionaryExample\DictionaryExample\obj\Debug\net10.0\refint\DictionaryExample.dll
+C:\Users\hp\Desktop\.net\C#\OOP Example\DictionaryExample\DictionaryExample\obj\Debug\net10.0\DictionaryExample.pdb
+C:\Users\hp\Desktop\.net\C#\OOP Example\DictionaryExample\DictionaryExample\obj\Debug\net10.0\DictionaryExample.genruntimeconfig.cache
+C:\Users\hp\Desktop\.net\C#\OOP Example\DictionaryExample\DictionaryExample\obj\Debug\net10.0\ref\DictionaryExample.dll
+C:\Users\hp\Desktop\.net\C#\OOP Example\DictionaryExample\DictionaryExample\obj\Debug\net10.0\Dictiona.02A346BC.Up2Date
